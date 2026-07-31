@@ -16,7 +16,7 @@ share-your-desktop-remotely
 access-a-remote-desktop
 start-an-application-at-login
 keyboard-navigation-shortcuts
-Install NVIDIA drivers <install-nvidia-drivers>
 what-is-the-menu-key
+gpu-drivers/index
 troubleshoot/index
 ```
