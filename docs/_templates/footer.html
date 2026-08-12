@@ -1,9 +1,11 @@
+{# ru-fu: copied from Furo, with modifications as stated below. Modifications are marked 'mod:'. #}
+
 <div class="related-pages">
   {# mod: Per-page navigation #}
   {% if meta %}
     {% if 'sequential_nav' in meta %}
       {% set sequential_nav = meta.sequential_nav %}
-    {% endif %}
+    {% endif %}  
   {% endif %}
   {# mod: Conditional wrappers to control page navigation buttons #}
   {% if sequential_nav != "none" -%}
@@ -60,18 +62,11 @@
       {%- endtrans -%}
     </div>
     {%- endif %}
-
-    {%- if show_source and has_source and sourcename %}
-    <div class="show-source">
-      <a class="muted-link" href="{{ pathto('_sources/' + sourcename, true)|e }}"
-         rel="nofollow">Show source</a>
-    </div>
-    {%- endif %}
   </div>
   <div>
-   {% if has_contributor_listing and display_contributors and pagename and page_source_suffix %}
-       {% set contributors = get_contributors_for_file(pagename, page_source_suffix) %}
-       {% if contributors %}
+    {% if github_url and github_folder and pagename and page_source_suffix and display_contributors %}
+        {% set contributors = get_contribs(github_url, github_folder, pagename, page_source_suffix, display_contributors_since) %}
+        {% if contributors %}
           {% if contributors | length > 1 %}
               <a class="display-contributors">Thanks to the {{ contributors |length }} contributors!</a>
           {% else %}
@@ -81,12 +76,47 @@
           <ul class="all-contributors">
               {% for contributor in contributors %}
                   <li>
-                      <a href="{{ contributor[1] }}" class="contributor">{{ contributor[0] }}</a>
+                      <a href="{{ contributor['github_page'] }}" class="contributor">{{ contributor['name'] }}</a>
                   </li>
               {% endfor %}
           </ul>
-       {% endif %}
-   {% endif %}
+        {% endif %}
+    {% endif %}
   </div>
-  <div class="right-details"><a href="" class="js-revoke-cookie-manager muted-link">Manage your tracker settings</a></div>
+  <div class="right-details">
+
+    {# mod: replaced RTD icons with our links #}
+
+    {% if discourse %}
+    <div class="ask-discourse">
+      <a class="muted-link" href="{{ discourse }}">Ask a question on Discourse</a>
+    </div>
+    {% endif %}
+
+    {% if matrix %}
+    <div class="ask-matrix">
+      <a class="muted-link" href="{{ matrix }}">Ask a question on Matrix</a>
+    </div>
+    {% endif %}
+
+    {% if github_url and repo_default_branch and repo_folder and page_source_suffix %}
+
+    {% if github_issues %}
+    <div class="issue-github">
+      <a class="muted-link" href="{{ github_url }}/issues/new?template=feedback.yml">Open a GitHub issue for this page</a>
+    </div>
+    {% endif %}
+
+    <div class="edit-github">
+      <a class="muted-link" href="{{ github_url }}/edit/{{ repo_default_branch }}/{{ repo_folder }}{{ pagename }}{{ page_source_suffix }}">Edit this page on GitHub</a>
+    </div>
+    
+    <div class="view-page-source">
+      <a class="muted-link" href="{{ pathto('_sources/' + pagename + page_source_suffix + '.txt', true)|e }}" rel="nofollow">View page source</a>
+    </div>
+    {% endif %}
+
+
+    </div>
+  </div>
 </div>

@@ -3,18 +3,17 @@ import os
 import textwrap
 import yaml
 
-# Configuration for the Sphinx documentation builder.
-# All configuration specific to your project should be done in this file.
-#
-# If you're new to Sphinx and don't want any advanced or custom features,
-# just go through the items marked 'TODO'.
-#
-# A complete list of built-in Sphinx configuration values:
-# https://www.sphinx-doc.org/en/master/usage/configuration.html
-#
-# The Sphinx Stack uses the Canonical Sphinx theme to keep all documentation consistent
-# and on brand:
-# https://github.com/canonical/canonical-sphinx
+"""
+Configuration for the Sphinx documentation builder.
+
+All configuration specific to your project should be done in this file.
+
+A complete list of built-in Sphinx configuration values:
+- https://www.sphinx-doc.org/en/master/usage/configuration.html
+
+The Sphinx Stack uses the Canonical Sphinx theme to keep all documentation consistent and on brand:
+- https://github.com/canonical/canonical-sphinx
+"""
 
 #######################
 # Project information #
@@ -42,19 +41,19 @@ ogp_site_name = project
 # Preview image URL
 ogp_image = "https://assets.ubuntu.com/v1/cc828679-docs_illustration.svg"
 
-# Product favicon; shown in bookmarks, browser tabs, etc.
-# TODO: To customise the favicon, uncomment and update the next line.
+# Tell the Open Graph extension to use the standard HTML meta description
+ogp_enable_meta_description = True
+
+# Product favicon; shown in bookmarks, browser tabs, etc. Only uncomment if you need a custom favicon.
 # html_favicon = "_static/favicon.png"
 
 # Dictionary of values to pass into the Sphinx context for all pages:
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#confval-html_context
 html_context = {
     # Product page URL; can be different from product docs URL
-    # TODO: Change to your product website URL, dropping the 'https://' prefix (e.g., 'ubuntu.com/lxd'). If there's no such website, remove the {{ product_page }} link from the _templates/header.html file.
     "product_page": "ubuntu.com",
 
     # Product tag image; the orange part of your logo, shown in the page header
-    # TODO: To add a tag image, uncomment and update as needed.
     # 'product_tag': '_static/tag.png',
 
     # Your Discourse instance URL
@@ -62,13 +61,13 @@ html_context = {
     "discourse": "https://discourse.ubuntu.com",
 
     # Your Mattermost channel URL
-    "mattermost": "",
+    # "mattermost": "",
 
     # Your Matrix channel URL
     "matrix": "https://matrix.to/#/#community:ubuntu.com",
 
-    # Your documentation GitHub repository URL If set, links for viewing the documentation source files and creating GitHub issues are added at the bottom of each page.
-    # NOTE: If set, links for viewing the documentation source files and creating GitHub issues are added at the bottom of each page.
+    # Your documentation GitHub repository URL.
+    # If set, links for viewing the documentation source files and creating GitHub issues are added at the bottom of each page.
     "github_url": "https://github.com/canonical/ubuntu-os-documentation",
 
     # Docs branch in the repo; used in links for viewing the source files
@@ -118,6 +117,11 @@ html_theme_options = {
 # If your documentation is hosted on https://documentation.ubuntu.com/,  uncomment and set to the RTD slug.
 slug = "ubuntu-os"
 
+# By default, the documentation includes a feedback button at the top. 
+# We disable it because we have a custom feedback button that works with our issue template.
+disable_feedback_button = True
+
+
 #######################
 # Sitemap configuration: https://sphinx-sitemap.readthedocs.io/
 #######################
@@ -150,6 +154,8 @@ sitemap_excludes = [
     "en/_tags/",
 ]
 
+sitemap_filename = "doc-sitemap.xml"
+
 #######################
 # Template and asset locations
 #######################
@@ -161,12 +167,23 @@ templates_path = ["_templates"]
 # Redirects #
 #############
 
+# To set up redirects to external projects:
+# https://documatt.gitlab.io/sphinx-reredirects/usage.html
+# For example: "explanation/old-name.html": "../how-to/prettify.html",
+
+# NOTE: If undefined, set to None, or empty, the sphinx_reredirects extension will be disabled.
+redirects = {
+    "how-to/containers/lxc-containers": "https://linuxcontainers.org/lxc/documentation/",
+    "reference/backups/basic-backup-shell-script": "https://discourse.ubuntu.com/t/basic-backup-shell-script/36419"
+}
+
 # Add redirects to the 'redirects.txt' file
 # https://sphinxext-rediraffe.readthedocs.io/en/latest/
 
 # To set up redirects in the Read the Docs project dashboard:
 # https://docs.readthedocs.io/en/stable/guides/redirects.html
 
+rediraffe_branch = "main"
 rediraffe_redirects = "redirects.txt"
 
 # Strips '/index.html' from destination URLs when building with 'dirhtml'
@@ -199,28 +216,77 @@ linkcheck_ignore = [
     "http://127.0.0.1:8000",
     "https://github.com",
     # The link checker tries to treat the part after # as an anchor and fails.
-    r"https://matrix\.to/.*",
+    "https://matrix.to/.*",
     "https://example.com",
     # SourceForge domains often block linkcheck
-    r"https://.*\.sourceforge\.(net|io)/.*",
+    "https://.*\.sourceforge\.(net|io)/.*",
     # Rate-limited domains that cause delays
-    r"http://www\.gnu\.org/software/.*",
-    r"https://github\.com/.*/blob/.*",
+    "http://www\.gnu\.org/software/.*",
+    "https://github\.com/.*/blob/.*",
+    "http://127.0.0.1:8000",
+    "https://manpages.ubuntu.com/*",
+    "https://calendar.google.com/*",
+    "http://localhost:3000",
+    "http://prometheus:9090",
+    "http://dnssec-failed.org",
+    "https://dev.mysql.com/*",
+    "https://en.wikipedia.org/*",
+    "https://en.wikibooks.org/",
+    "https://matrix.to/#/*",
+    "https://linux.die.net/*",
+    "https://www.mysql.com/*",
+    "https://www.youtube.com/*",
+    "https://www.icann.org/*",
+    "https://www.java.com/*",
+    "https://wiki.samba.org/*",
+    "https://github.com/*",
+    "https://gitlab.com/*",
+    "https://www.samba.org/*",
+    "https://www.freedesktop.org/*",
+    "https://community.openvpn.net/*",
+    "https://openvpn.net/*",
+    "https://krbdev.mit.edu/*",
+    "https://www.cyberciti.biz/*",
+    "https://nfs.sourceforge.net/*",
+    "https://sourceforge.net/*",
+    "https://ubuntu.com/blog/*",
+    "https://help.ubuntu.com/*",
+    "https://git.launchpad.net/*",
+    "https://linuxcontainers.org/*",
+    "https://wiki.syslinux.org/*",
+    "https://www.openstack.org/*",
+    "https://web.archive.org/web/20241130024605/http://networktimesecurity.org/",
+    "https://www.intel.com/*",
+    "https://www.packtpub.com/*",
+    "https://www.redbooks.ibm.com/*",
+    "http://www.gnu.org/software/*",
+    "https://github.com./*",
+    "https://ubuntu.com/*",
+    "https://docs.ubuntu.com/*",
+    "https://snapcraft.io/*",
+    "https://people.freedesktop.org/*",
+    "https://www.squid-cache.org/Doc/config/",
+    "https://tunnelblick.net/*",
+    "https://graylog.org/",
+    "https://www.dedoimedo.com/computers/crash-analyze.html",
+    "https://askubuntu.com/*",
+    "https://docs.aws.amazon.com/*",
+    "https://docs.nvidia.com/*",
+    "https://docs.amd.com",
+    "https://www.rapid7.com/products/siem/",
 ]
 
 # A regex list of URLs where anchors are ignored by 'make linkcheck'
 linkcheck_anchors_ignore_for_url = [r"https://github\.com/.*"]
 
-# How long the link checker will wait for a response for each request
-# TODO: Decrease to improve run time or increase if links frequently time out.
-linkcheck_timeout = 15
-
 # Give linkcheck multiple tries on failure
+linkcheck_timeout = 15
 linkcheck_retries = 2
 
 # Number of parallel workers for linkcheck (default is 5)
 # Higher values work well for network I/O-bound tasks
 linkcheck_workers = 20
+
 
 ########################
 # Configuration extras #
@@ -283,40 +349,56 @@ exclude_patterns = [
     "doc-cheat-sheet*",
     ".venv*",
     "_dev*",
+    "_build",
+    ".github/*.md",
+    "README.md",
 ]
 
 # Adds custom CSS files, located remotely or in 'html_static_path'.
 html_css_files = [
-#     "https://assets.ubuntu.com/v1/d86746ef-cookie_banner.css",
     # For Google Analytics:
+    # "https://assets.ubuntu.com/v1/d86746ef-cookie_banner.css",
     "cookie-banner.css",
+    # GitHub issue template linked to feedback button
+    "css/github_issue_links.css",
+    "css/header.css",
+    "css/custom.css",
+    "css/footer.css",
+    "css/furo_colors.css",
 ]
 
 # Adds custom JavaScript files, located remotely or in 'html_static_path'.
 html_js_files = [
-#     "https://assets.ubuntu.com/v1/287a5e8f-bundle.js",
+    # For Google Analytics:
+    # "https://assets.ubuntu.com/v1/287a5e8f-bundle.js",
     "js/bundle.js",
+    # GitHub issue template linked to feedback button    
+    "js/github_issue_links.js",
     "js/overwrite_links.js",
+    "js/url_overwrite.js",
+    "js/footer.js",
 ]
-
-
-# Appends extra markup to the end of every document written in reST
-rst_epilog = """
-.. include:: /reuse/links.txt
-.. include:: /reuse/substitutions.txt
-"""
 
 # Feedback button at the top; enabled by default
 # TODO: Disable the button if your project is unsuitable for public feedback.
 # disable_feedback_button = True
 
-# Your manpage URL
-# TODO: To enable manpage links, uncomment and replace {codename} with required
-#       release, preferably an LTS release (e.g. noble). Do *not* substitute
-#       {section} or {page}; these will be replaced by sphinx at build time
-#
-# NOTE: If set, adding ':manpage:' to an .rst file
-#       adds a link to the corresponding man section at the bottom of the page.
+myst_heading_anchors = 3
+
+source_suffix = {
+    ".md": "markdown",
+}
+# Suppress specific warnings
+suppress_warnings = [
+    'myst.glossary',  # Suppress glossary-related warnings from MyST parser
+]
+
+#########################
+# Manpages auto-linking #
+#########################
+
+# To enable manpage links, uncomment and replace {codename} with required release, preferably an LTS release (e.g. noble). Do *not* substitute {section} or {page}; these will be replaced by sphinx at build time
+# NOTE: If set, adding ':manpage:' to an .rst file adds a link to the corresponding man section at the bottom of the page.
 
 stable_distro = "resolute"
 
@@ -341,13 +423,17 @@ rst_prolog = """
     :class: vale-ignore
 """
 
+# Appends extra markup to the end of every document written in reST
+rst_epilog = """
+.. include:: /reuse/links.txt
+.. include:: /reuse/substitutions.txt
+"""
+
 # Workaround for substitutions.yaml
 
 if os.path.exists("./reuse/substitutions.yaml"):
     with open("./reuse/substitutions.yaml", "r") as fd:
         myst_substitutions = yaml.safe_load(fd.read())
-
-myst_heading_anchors = 3
 
 # Prevent copying of continuation prompts in code blocks
 copybutton_selector = "span.copybutton, div:not(.terminal-code) > div.highlight > pre"
@@ -393,3 +479,19 @@ tags_create_badges = True
 # tags_badge_colors = {
 #    "*": "light",  # Used as a default value
 # }
+
+# Override canonical_sphinx extension defaults
+# The canonical_sphinx extension sets html_copy_source = False by default.
+# We need to enable it for "View page source" links to work.
+html_copy_source = True
+html_show_sourcelink = True
+
+# Force html_copy_source to be True after all extensions have loaded
+def force_copy_source(app, config):
+    """Override canonical_sphinx's html_copy_source setting."""
+    config.html_copy_source = True
+    config.html_show_sourcelink = True
+
+def setup(app):
+    """Custom setup to ensure source files are copied."""
+    app.connect('config-inited', force_copy_source)
