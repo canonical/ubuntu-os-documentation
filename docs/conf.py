@@ -21,7 +21,6 @@ import yaml
 #######################
 
 # Project name
-
 project = "Ubuntu OS"
 
 # Author name; used in the default copyright statement in the page footer
@@ -37,7 +36,6 @@ html_title = project + " documentation"
 # Documentation website URL
 ogp_site_url = "https://documentation.ubuntu.com/ubuntu-os/latest/"
 
-
 # Preview name of the documentation website
 ogp_site_name = project
 
@@ -52,49 +50,49 @@ ogp_image = "https://assets.ubuntu.com/v1/cc828679-docs_illustration.svg"
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#confval-html_context
 html_context = {
     # Product page URL; can be different from product docs URL
-    # TODO: Change to your product website URL, dropping the 'https://' prefix (e.g.,
-    #       'ubuntu.com/lxd'). If there's no such website, remove the {{ product_page }}
-    #       link from the _templates/header.html file.
-    "product_page": "ubuntu.com/os",
+    # TODO: Change to your product website URL, dropping the 'https://' prefix (e.g., 'ubuntu.com/lxd'). If there's no such website, remove the {{ product_page }} link from the _templates/header.html file.
+    "product_page": "ubuntu.com",
+
     # Product tag image; the orange part of your logo, shown in the page header
     # TODO: To add a tag image, uncomment and update as needed.
     # 'product_tag': '_static/tag.png',
+
     # Your Discourse instance URL
-    #
-    # NOTE: If set, adding ':discourse: 123' to an .rst file
-    #       will add a link to Discourse topic 123 at the bottom of the page.
-    "discourse": "https://discourse.ubuntu.com/c/project/desktop/",
+    # NOTE: If set, adding ':discourse: 123' to an .rst file will add a link to Discourse topic 123 at the bottom of the page.
+    "discourse": "https://discourse.ubuntu.com",
+
     # Your Mattermost channel URL
-    "mattermost": "https://chat.canonical.com/canonical/channels/desktop",
+    "mattermost": "",
+
     # Your Matrix channel URL
-    # TODO: Change to your Matrix channel URL or leave empty.
     "matrix": "https://matrix.to/#/#community:ubuntu.com",
-    # Your documentation GitHub repository URL If set, links for viewing the
-    # documentation source files and creating GitHub issues are added at the bottom of
-    # each page.
-    # TODO: Change to your documentation GitHub repository URL or leave empty.
-    #
-    # NOTE: If set, links for viewing the documentation source files
-    #       and creating GitHub issues are added at the bottom of each page.
+
+    # Your documentation GitHub repository URL If set, links for viewing the documentation source files and creating GitHub issues are added at the bottom of each page.
+    # NOTE: If set, links for viewing the documentation source files and creating GitHub issues are added at the bottom of each page.
     "github_url": "https://github.com/canonical/ubuntu-os-documentation",
+
     # Docs branch in the repo; used in links for viewing the source files
     "repo_default_branch": "main",
+
     # Docs location in the repo; used in links for viewing the source files
     "repo_folder": "/docs/",
+
     # TODO: To enable or disable the Previous / Next buttons at the bottom of pages
     # Valid options: none, prev, next, both
     # "sequential_nav": "both",
+
     # TODO: To enable listing contributors on individual pages, set to True
     "display_contributors": False,
+
     # Required for feedback button
     "github_issues": "enabled",
+
     # Passes the top-level 'author' value to the theme
     "author": author,
+
     # Documentation license information
+    # For the name, we recommend using the standard shorthand identifier from https://spdx.org/licenses
     "license": {
-        # TODO: Specify your project's license.
-        # For the name, we recommend using the standard shorthand identifier from
-        # https://spdx.org/licenses
         "name": "CC-BY-SA-4.0",
         # TODO: Link directly to your project's license statement.
         "url": "",
@@ -104,8 +102,6 @@ html_context = {
     "ubuntu_docs": [
         {"title": "Ubuntu release notes",  "url": "https://documentation.ubuntu.com/release-notes/"},
         {"title": "Ubuntu security",       "url": "https://documentation.ubuntu.com/security/"},
-        {"title": "Ubuntu Desktop",        "url": "https://ubuntu.com/desktop/docs"},
-        {"title": "Ubuntu Server",         "url": "https://ubuntu.com/server/docs/"},
         {"title": "Ubuntu on WSL",         "url": "https://documentation.ubuntu.com/wsl/latest/"},
         {"title": "Ubuntu for developers", "url": "https://documentation.ubuntu.com/ubuntu-for-developers/"},
         {"title": "Ubuntu project",        "url": "https://ubuntu.com/project/docs"},
@@ -113,21 +109,14 @@ html_context = {
     ],
 }
 
-# TODO: To enable the edit button on pages, uncomment and change the link to a
-# public repository on GitHub or Launchpad. Any of the following link domains
-# are accepted:
-# - https://github.com/example-org/example"
-# - https://launchpad.net/example
-# - https://git.launchpad.net/example
-#
+# To enable the edit button on pages, uncomment and change the link to a  public repository on GitHub or Launchpad.
 html_theme_options = {
     "source_edit_link": "https://github.com/canonical/ubuntu-os-documentation",
 }
 
 # Project slug
-# TODO: If your documentation is hosted on https://documentation.ubuntu.com/,
-#       uncomment and set to the RTD slug.
-slug = "desktop/docs"
+# If your documentation is hosted on https://documentation.ubuntu.com/,  uncomment and set to the RTD slug.
+slug = "ubuntu-os"
 
 #######################
 # Sitemap configuration: https://sphinx-sitemap.readthedocs.io/
@@ -138,18 +127,18 @@ slug = "desktop/docs"
 # html_baseurl = os.environ.get("READTHEDOCS_CANONICAL_URL", "/")
 rtd_version = f"{os.environ.get('READTHEDOCS_VERSION', 'local')}"
 rtd_language = f"{os.environ.get('READTHEDOCS_LANGUAGE', 'local')}"
-html_baseurl = f"https://ubuntu.com/desktop/docs/{rtd_language}/{rtd_version}/"
+html_baseurl = os.environ.get("READTHEDOCS_CANONICAL_URL", "/")
 
 # sphinx-sitemap uses html_baseurl to generate the full URL for each page:
-sitemap_url_scheme = '{link}'
+#sitemap_url_scheme = '{link}'
+
 # This was used before the domain migration:
-# sitemap_url_scheme = "{lang}{version}{link}"
+sitemap_url_scheme = "{version}{link}"
 
 # Include `lastmod` dates in the sitemap:
 sitemap_show_lastmod = True
 
-# TODO: Exclude pages that aren't user-facing from the sitemap (e.g., module pages
-# generated by autodoc).
+# TODO: Exclude pages that aren't user-facing from the sitemap (e.g., module pages generated by autodoc).
 # Pages excluded from the sitemap:
 sitemap_excludes = [
     "404/",
@@ -166,8 +155,7 @@ sitemap_excludes = [
 #######################
 
 html_static_path = ["_static"]
-templates_path = [".sphinx/_templates"]
-
+templates_path = ["_templates"]
 
 #############
 # Redirects #
@@ -184,7 +172,6 @@ rediraffe_redirects = "redirects.txt"
 # Strips '/index.html' from destination URLs when building with 'dirhtml'
 rediraffe_dir_only = True
 
-
 ############################
 # sphinx-llm configuration #
 ############################
@@ -195,7 +182,7 @@ rediraffe_dir_only = True
 # <first sentence of home page>".
 llms_txt_description = textwrap.dedent(
     """\
-    This is the documentation for Ubuntu, an open-source operating system powering millions of PCs laptops and servers around the world.
+    This is the documentation for Ubuntu, an open-source operating system powering millions of PCs, laptops, and servers around the world.
     """
 )
 
@@ -245,6 +232,7 @@ linkcheck_workers = 20
 #   - substitution
 #   - deflist
 #   - linkify
+
 myst_enable_extensions = {
     "colon_fence",
     "dollarmath",
@@ -294,6 +282,7 @@ extensions = [
 exclude_patterns = [
     "doc-cheat-sheet*",
     ".venv*",
+    "_dev*",
 ]
 
 # Adds custom CSS files, located remotely or in 'html_static_path'.
