@@ -7,7 +7,7 @@ myst:
 ```{tags} Explanation
 ```
 
-(introduction-to-network-user-authentication-with-sssd)=
+(intro-to-sssd)=
 # Introduction to network user authentication with SSSD
 
 The [System Security Services Daemon (SSSD)](https://sssd.io/) is a collection of daemons that handle authentication, authorisation, and user and group information from a variety of network sources. It's a useful tool for administrators of Linux and UNIX-based systems, particularly if enterprise systems need to integrate with other directory, access control and authentication services. 

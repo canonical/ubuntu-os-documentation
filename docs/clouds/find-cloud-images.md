@@ -7,7 +7,7 @@ myst:
 ```{tags} Explanation
 ```
 
-(cloud-images)=
+(find-cloud-images)=
 # Cloud images
 
 

@@ -7,8 +7,8 @@ myst:
 ```{tags} How-to guide
 ```
 
-(upgrade-your-release)=
-# How to upgrade your Ubuntu release
+(upgrade-ubuntu-server)=
+# How to upgrade your Ubuntu Server release
 
 In this page we show how to upgrade an Ubuntu Server or Ubuntu cloud image to the next major release. This is different from your regular software updates.
 

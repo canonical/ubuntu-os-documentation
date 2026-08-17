@@ -7,7 +7,7 @@ myst:
 ```{tags} Index
 ```
 
-(how-to-mail-services)=
+(mail-services)=
 # Mail services
 
 Sending email from one person to another over a network or the Internet requires:

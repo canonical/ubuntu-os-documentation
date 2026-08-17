@@ -7,7 +7,7 @@ myst:
 ```{tags} How-to guide
 ```
 
-(using-the-vpn-as-the-default-gateway)=
+(vpn-as-the-default-gateway)=
 # Using the VPN as the default gateway
 
 WireGuard can be set up to route all traffic through the VPN, and not just specific remote networks. There could be many reasons to do this, but mostly they are related to privacy.

@@ -7,7 +7,7 @@ myst:
 ```{tags} Explanation
 ```
 
-(introduction-to-security)=
+(intro-to-security)=
 # Introduction to security
 
 Security should always be considered when you install, deploy, and use an

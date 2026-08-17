@@ -10,7 +10,7 @@ myst:
 (configuring-multipath)=
 # Multipath configuration options and overview
 
-It is recommended that you first read the [device mapper multipathing introduction](introduction-to-multipath) if you are unfamiliar with the concepts and terms. For consistency, we refer to device mapper multipathing as **multipath**.
+It is recommended that you first read the {ref}`device mapper multipathing introduction <intro-to-multipath>` if you are unfamiliar with the concepts and terms. For consistency, we refer to device mapper multipathing as **multipath**.
 
 Multipath usually works out-of-the-box with most common storage. This doesn't mean the default configuration variables should be used in production: they don't treat important parameters your storage might need.
 

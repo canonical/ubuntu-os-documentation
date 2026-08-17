@@ -16,10 +16,10 @@ Time sync with timedatectl and timesyncd <timedatectl-and-timesyncd>
 Serving time with chrony <serve-ntp-with-chrony>
 ```
 
-* {ref}`About time synchronisation <about-time-synchronisation>` discusses the Network Time Protocol (NTP) and how it works
+* {ref}`About time synchronization <about-time-synchronisation>` discusses the Network Time Protocol (NTP) and how it works
 
 ```{toctree}
 :hidden:
 
-Time synchronisation <about-time-synchronisation>
+Time synchronization <about-time-synchronization>
 ```

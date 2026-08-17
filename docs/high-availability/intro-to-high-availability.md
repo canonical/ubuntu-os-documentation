@@ -7,7 +7,7 @@ myst:
 ```{tags} Explanation
 ```
 
-(introduction-to-high-availability)=
+(intro-to-high-availability)=
 # Introduction to High Availability
 
 
