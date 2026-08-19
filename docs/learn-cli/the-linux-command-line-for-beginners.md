@@ -20,6 +20,7 @@ Let's walk through some practical exercises to become familiar with a few basic 
 
 :::{rubric} What we'll explore
 :::
+
 * How to access the command line from your own computer
 * How to perform some basic file manipulation
 * A few other useful commands
@@ -30,6 +31,7 @@ For a brief history lesson, go to {ref}`why-we-use-the-terminal-on-linux`.
 
 :::{rubric} What you'll need
 :::
+
 * A computer running Ubuntu or some other version of Linux
 
     Every Linux system includes a command line of one sort or another. This tutorial includes some specific steps for Ubuntu Desktop but most of the content should work regardless of your Linux distribution.
@@ -502,7 +504,7 @@ cd /etc ~/Desktop
 bash: cd: too many arguments
 ```
 
-Back to our new directories. The command above will have created three new subdirectories inside our folder. Let's take a look at them with the `ls` (**l**i**s**t) command:
+Back to our new directories. The command above will have created three new subdirectories inside our folder. Let's look at them with the `ls` (**l**i**s**t) command:
 
 ```{terminal}
 :copy:
@@ -1317,7 +1319,7 @@ wc -l file_list.txt
 rm file_list.txt
 ```
 
-That method works, but creating a temporary file to hold the output from `ls` only to delete it two lines later seems a little excessive. Fortunately the Unix command line provides a shortcut that avoids you having to create a temporary file, by taking the output from one command (referred to as **standard output** or STDOUT) and feeding it directly in as the input to another command (**standard input** or STDIN). It's as though you've connected a pipe between one command's output and the next command's input, so much so that this process is actually referred to as **piping** the data from one command to another. Here's how to pipe the output of our `ls` command into `wc`:
+That method works, but creating a temporary file to hold the output from `ls` only to delete it two lines later seems a little excessive. Fortunately the Unix command line provides a shortcut that avoids you having to create a temporary file, by taking the output from one command (referred to as **standard output** or STDOUT) and feeding it directly in as the input to another command (**standard input** or STDIN). It's as though you have connected a pipe between one command's output and the next command's input, so much so that this process is actually referred to as **piping** the data from one command to another. Here's how to pipe the output of our `ls` command into `wc`:
 
 ```{terminal}
 :copy:
@@ -1331,7 +1333,7 @@ ls ~ | wc -l
 
 Notice that there's no temporary file created, and no file name needed. Pipes operate entirely in memory, and most Unix command line tools will expect to receive input from a pipe if you don't specify a file for them to work on. Looking at the line above, you can see that it's two commands, `ls ~` (list the contents of the home directory) and `wc -l` (count the lines), separated by a vertical bar character (`|`). This process of piping one command into another is so commonly used that the character itself is often referred to as the *pipe* character, so if you see that term you now know it just means the vertical bar.
 
-Note that the spaces around the pipe character aren't important, we've used them for clarity, but the following command works just as well, this time for telling us how many items are in the `/etc` directory:
+Note that the spaces around the pipe character aren't important, we used them for clarity, but the following command works just as well, this time for telling us how many items are in the `/etc` directory:
 
 ```{terminal}
 :copy:
@@ -1380,7 +1382,7 @@ This is a third test
 This is a test
 This is a second test
 This is a third test
-I've appended a line!
+I appended a line!
 ```
 
 It appears that very few, if any, of our duplicate lines are being removed. To understand why, we need to look at the **documentation** for the `uniq` command. Most command line tools come with a brief (and sometimes not-so-brief) instruction manual, accessed through the `man` (**man**ual) command. The output is automatically piped through your pager, which will typically be `less`, so you can move back and forth through the output, then press `q` when you're finished:

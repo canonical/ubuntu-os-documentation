@@ -36,7 +36,7 @@ Once the device is initialized, it is ready to accept the HCI commands. The `blu
 
 For most devices, being able to receive and send HCI commands and events is not enough to ensure appropriate functionality. A keyboard and a hands-free device for a car must perform drastically different operations and exchange different data with the host. HCI defines only the core communications that are universal for all Bluetooth devices.
 
-Bluetooth [profiles](https://www.bluez.org/profiles/) are specifications that define *specific functionality* of the device. They define the device's behavior, data formats they can use, how authentication or reconnection should work, and many other specific behaviors.
+Bluetooth profiles are specifications that define *specific functionality* of the device. They define the device's behavior, data formats they can use, how authentication or reconnection should work, and many other specific behaviors.
 
 Bluetooth profiles serve different purposes, for example HID (Human Interface Device) is a profile standard used for  keyboards, mice, and game controllers. A2DP (Advanced Audio Distribution Profile) is used for headphones and speakers. 
 
@@ -44,8 +44,12 @@ For a full list of standard profiles, see [Bluetooth specifications](https://www
 
 ### Middleware 
 
-[BlueZ](https://www.bluez.org/) is a set of services, libraries, plugins, and utilities. It manages the communications with the device by translating high-level application requests into HCI commands sent through the kernel. BlueZ exposes a D-Bus API to applications, which allows applications such as *Settings* or CLI tools such as `bluetoothctl` to perform various operations with the device.
+BlueZ is a set of services, libraries, plugins, and utilities. It manages the communications with the device by translating high-level application requests into HCI commands sent through the kernel. BlueZ exposes a D-Bus API to applications, which allows applications such as *Settings* or CLI tools such as `bluetoothctl` to perform various operations with the device.
 
-BlueZ also handles device profiles: it identifies profiles associated with the devices, loads appropriate plugins that provide support for the profiles, and register devices in the `/dev/` directory. `/dev/` is a collection of files that represent the devices.  See [BlueZ supported profiles](https://www.bluez.org/profiles/) to learn which Bluetooth profiles BlueZ supports.
+BlueZ also handles device profiles: it identifies profiles associated with the devices, loads appropriate plugins that provide support for the profiles, and register devices in the `/dev/` directory. `/dev/` is a collection of files that represent the devices.
 
 Once a device has been successfully identified by BlueZ, registered and a corresponding plugin has been loaded, it is fully functional.
+
+## Further reading
+
+* [BlueZ](https://bluez.github.io/)

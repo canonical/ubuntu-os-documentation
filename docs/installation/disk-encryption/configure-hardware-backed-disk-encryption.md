@@ -19,6 +19,7 @@ To learn when you might want to enable the PIN or passphrase, see {ref}`tpm-fde-
 ::::{tab-set}
 :::{tab-item} Graphical interface
 :sync: gui
+
 1. Open the Security Center app.
 1. Go to the Disk Encryption tab.
 1. Click {guilabel}`Add PIN` or {guilabel}`Add passphrase`.

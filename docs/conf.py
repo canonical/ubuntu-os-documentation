@@ -272,8 +272,10 @@ linkcheck_ignore = [
     "https://askubuntu.com/*",
     "https://docs.aws.amazon.com/*",
     "https://docs.nvidia.com/*",
-    "https://docs.amd.com",
-    "https://www.rapid7.com/products/siem/",
+    "https://docs.amd.com/*",
+    "https://www.rapid7.com/products/siem/*",
+    "https://gitlab.freedesktop.org/*",
+    "https://www.markdownguide.org/*",
 ]
 
 # A regex list of URLs where anchors are ignored by 'make linkcheck'

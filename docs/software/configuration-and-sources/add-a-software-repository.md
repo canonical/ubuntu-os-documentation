@@ -80,6 +80,7 @@ For other use cases, we recommend that you install confined {ref}`snap packages 
     :dir:
     sudo apt update
     ```
+
 :::
 ::::
 

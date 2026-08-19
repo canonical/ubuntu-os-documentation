@@ -15,7 +15,7 @@ A definition of high availability clusters [from Wikipedia:](https://en.wikipedi
 
 ## High Availability clusters
 
-> **High-availability clusters**  (also known as  **{term}`HA` clusters**  ,  **{term}`failover` clusters**  or  **Metroclusters Active/Active** ) are groups of [computers](https://en.wikipedia.org/wiki/Computer) that support [server](https://en.wikipedia.org/wiki/Server_(computing)) [applications](https://en.wikipedia.org/wiki/Application_software) that can be reliably utilised with [a minimum amount of down-time](https://en.wikipedia.org/wiki/High_availability).<P>They operate by using [high availability software](https://en.wikipedia.org/wiki/High_availability_software) to harness [redundant](https://en.wikipedia.org/wiki/Redundancy_(engineering)) computers in groups or [clusters](https://en.wikipedia.org/wiki/Computer_cluster) that provide continued service when system components fail. <P>Without clustering, if a server running a particular application crashes, the application will be unavailable until the crashed server is fixed. HA clustering remedies this situation by detecting hardware/software faults, and immediately restarting the application on another system without requiring administrative intervention, a process known as [failover](https://en.wikipedia.org/wiki/Failover). <P>As part of this process, clustering software may configure the node before starting the application on it. For example, appropriate file systems may need to be imported and mounted, network hardware may have to be configured, and some supporting applications may need to be running as well.
+> **High-availability clusters**  (also known as  **{term}`HA` clusters**  ,  **{term}`failover` clusters**  or  **MetroClusters Active/Active** ) are groups of [computers](https://en.wikipedia.org/wiki/Computer) that support [server](https://en.wikipedia.org/wiki/Server_(computing)) [applications](https://en.wikipedia.org/wiki/Application_software) that can be reliably utilised with [a minimum amount of down-time](https://en.wikipedia.org/wiki/High_availability).<P>They operate by using [high availability software](https://en.wikipedia.org/wiki/High_availability_software) to harness [redundant](https://en.wikipedia.org/wiki/Redundancy_(engineering)) computers in groups or [clusters](https://en.wikipedia.org/wiki/Computer_cluster) that provide continued service when system components fail. <P>Without clustering, if a server running a particular application crashes, the application will be unavailable until the crashed server is fixed. HA clustering remedies this situation by detecting hardware/software faults, and immediately restarting the application on another system without requiring administrative intervention, a process known as [failover](https://en.wikipedia.org/wiki/Failover). <P>As part of this process, clustering software may configure the node before starting the application on it. For example, appropriate file systems may need to be imported and mounted, network hardware may have to be configured, and some supporting applications may need to be running as well.
 >
 >HA clusters are often used for critical [databases](https://en.wikipedia.org/wiki/Database_management_system), file sharing on a network, business applications, and customer services such as [electronic commerce](https://en.wikipedia.org/wiki/Electronic_commerce) [websites](https://en.wikipedia.org/wiki/Websites).
 
@@ -39,11 +39,12 @@ Fencing protects your data from being corrupted, and prevents your application f
 
 In cases where a clustered service cannot be stopped, a cluster can use fencing to force the whole node offline, making it safe to start the service elsewhere. The most popular example of fencing is cutting a host’s power.
 Key benefits:
+
 - An active counter-measure taken by a functioning host to isolate a misbehaving (usually dead) host from shared data.
 
 - Fencing is the **most critical** part of a cluster using Storage Area Network (SAN) or other shared storage technology (*Ubuntu HA Clusters can only be supported if the fencing mechanism is configured*).
 
-- Required by OCFS2, {term}`GFS2`, `clvmd` (before Ubuntu 20.04), `lvmlockd` (from 20.04 and beyond).
+- Required by OCFS2, {term}`GFS2`, `clvmd` (before Ubuntu 20.04 LTS), `lvmlockd` (from Ubuntu 20.04 LTS and onward).
 
 ## Linux High Availability projects
 
@@ -140,10 +141,10 @@ Packages in this list aren't necessarily **HA** related packages, but they play 
 
 * **LVM2** in a Shared-Storage Cluster Scenario
 
-  **CLVM** - supported before **Ubuntu 20.04**
+  **CLVM** - supported before **Ubuntu 20.04 LTS**
 
   A distributed lock manager (DLM) is used to broker concurrent {term}`LVM` metadata accesses. Whenever a cluster node needs to modify the LVM metadata, it must secure permission from its local  `clvmd` , which is in constant contact with other  `clvmd`  daemons in the cluster and can communicate a need to lock a particular set of objects.
-  **{manpage}`lvmlockd(8)`** - supported after **Ubuntu 20.04**
+  **{manpage}`lvmlockd(8)`** - supported after **Ubuntu 20.04 LTS**
   As of 2017, a stable LVM component that is designed to replace  `clvmd` by making the locking of LVM objects transparent to the rest of LVM, without relying on a distributed lock manager.
   The `lvmlockd` benefits over `clvm` are:
 
