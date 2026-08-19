@@ -96,6 +96,7 @@ If you want to upgrade from an LTS release to an interim release, see {ref}`swit
         :dir:
         systemctl reboot
         ```
+
     :::
     ::::
 

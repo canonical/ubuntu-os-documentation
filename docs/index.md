@@ -135,6 +135,7 @@ TODO:
   {ref}`why-we-use-the-terminal-on-linux` •
   {ref}`change-the-default-terminal` •
   {ref}`terminal-multiplexers`
+
 <!-- TODO:
 * Switching to Ubuntu from other systems: Windows • Macintosh • RedHat • etc
 -->

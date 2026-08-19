@@ -35,6 +35,7 @@ To check the version of your currently running driver:
 ::::{tab-set}
 :::{tab-item} Graphical interface
 :sync: gui
+
 1. Open the Additional Drivers app.
 
     If you can't find the app on your system, you can install it from the `software-properties-gtk` package.
@@ -92,6 +93,7 @@ For the generic desktop use and gaming, we package the **Unified Driver Architec
 ::::{tab-set}
 :::{tab-item} Graphical interface
 :sync: gui
+
 1. Open the Additional Drivers app.
 
     If you can't find the app on your system, you can install it from the `software-properties-gtk` package.
@@ -113,6 +115,7 @@ For the generic desktop use and gaming, we package the **Unified Driver Architec
 
 :::{tab-item} Command line
 :sync: terminal
+
 1. Check the available drivers for your hardware:
 
     ```{terminal}

@@ -50,6 +50,7 @@ If you're currently using an LTS release such as Ubuntu 26.04 LTS, you can confi
 ::::{tab-set}
 :::{tab-item} Graphical interface
 :sync: gui
+
 1. Install the Software & Updates application, which is available from the `software-properties-gtk` Deb package.
 
 1. Open the Software & Updates application.

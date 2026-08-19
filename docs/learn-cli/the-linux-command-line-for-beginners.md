@@ -20,6 +20,7 @@ Let's walk through some practical exercises to become familiar with a few basic 
 
 :::{rubric} What we'll explore
 :::
+
 * How to access the command line from your own computer
 * How to perform some basic file manipulation
 * A few other useful commands
@@ -30,6 +31,7 @@ For a brief history lesson, go to {ref}`why-we-use-the-terminal-on-linux`.
 
 :::{rubric} What you'll need
 :::
+
 * A computer running Ubuntu or some other version of Linux
 
     Every Linux system includes a command line of one sort or another. This tutorial includes some specific steps for Ubuntu Desktop but most of the content should work regardless of your Linux distribution.

@@ -13,6 +13,7 @@ myst:
 ## Before you begin
 
 This guide makes several assumptions about the OpenLDAP setup:
+
  * Working OpenLDAP server: it is assumed you are starting with a working OpenLDAP server, with a hostname of `ldap-server.example.com`. If not, follow this guide {ref}`Install and configure OpenLDAP<install-openldap>` to set it up.
  * Working Kerberos realm: it is also assumed that the `EXAMPLE.COM` realm is set up, and the Kerberos client tools (krb5-user) are installed on the LDAP server. You will need to create an Ubuntu principal. See {ref}`How to install a Kerberos server <install-a-kerberos-server>`.
  * Working {term}`TLS` setup for OpenLDAP: since simple binds and clear text passwords are involved, the OpenLDAP server must have a working TLS setup, and connections to it must be using TLS. Refer to {ref}`ldap-and-tls` to set it up.
@@ -37,9 +38,10 @@ Here is a diagram showing how all the different pieces work together:
 The diagram shows the overall picture of how passthrough authentication can be used with OpenLDAP.
 
 It also highlights where the password is used in clear text format:
- * Between the application and OpenLDAP, since it's a simple bind, the connection must be protected via {term}`TLS` (see {ref}`ldap-and-tls`).
- * Between OpenLDAP and saslauthd, the credentials are passed via a UNIX local socket and protected via normal filesystem permissions. It's still clear text and localhost (the traffic doesn't go over the network), but only the root user, or the user under which saslauthd runs, can read that data.
- * Between saslauthd and the authentication mechanism that is chosen, it will depend on the mechanism. Here in this documentation, since we are using Kerberos, the traffic is not clear text, so there is nothing else to do.
+
+* Between the application and OpenLDAP, since it's a simple bind, the connection must be protected via {term}`TLS` (see {ref}`ldap-and-tls`).
+* Between OpenLDAP and saslauthd, the credentials are passed via a UNIX local socket and protected via normal filesystem permissions. It's still clear text and localhost (the traffic doesn't go over the network), but only the root user, or the user under which saslauthd runs, can read that data.
+* Between saslauthd and the authentication mechanism that is chosen, it will depend on the mechanism. Here in this documentation, since we are using Kerberos, the traffic is not clear text, so there is nothing else to do.
 
 ## Package installation
 
