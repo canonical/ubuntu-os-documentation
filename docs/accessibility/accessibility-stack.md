@@ -131,3 +131,7 @@ To be able to work on Desktop, a device must:
 ## See also
 
 * {ref}`troubleshoot-bluetooth`
+
+## Further reading
+
+* [BlueZ](https://bluez.github.io/)

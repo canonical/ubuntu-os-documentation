@@ -49,3 +49,7 @@ BlueZ is a set of services, libraries, plugins, and utilities. It manages the co
 BlueZ also handles device profiles: it identifies profiles associated with the devices, loads appropriate plugins that provide support for the profiles, and register devices in the `/dev/` directory. `/dev/` is a collection of files that represent the devices.
 
 Once a device has been successfully identified by BlueZ, registered and a corresponding plugin has been loaded, it is fully functional.
+
+## Further reading
+
+* [BlueZ](https://bluez.github.io/)
