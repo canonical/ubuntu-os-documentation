@@ -398,7 +398,7 @@ atspi-constants.h:
 
 12 - ATSPI_ROLE_DATE_EDITOR: An object which allows entry of a date.
 
-13 - ATSPI_ROLE_DESKTOP_ICON: An inconified internal frame within a
+13 - ATSPI_ROLE_DESKTOP_ICON: An iconified internal frame within a
 DESKTOP_PANE.
 
 14 - ATSPI_ROLE_DESKTOP_FRAME: A pane that supports internal frames and
@@ -598,7 +598,7 @@ objects.
 
 62 - ATSPI_ROLE_TOGGLE_BUTTON: A specialized push button that can be checked or
 
-:   unchecked, but does not procide a separate indicator for the current
+:   unchecked, but does not provide a separate indicator for the current
     state.
 
 63 - ATSPI_ROLE_TOOL_BAR: A bar or palette usually composed of push buttons or
@@ -609,7 +609,7 @@ objects.
 
 :   object.
 
-65 - ATSPI_ROLE_TREE: An object used to repsent hierarchical information to the
+65 - ATSPI_ROLE_TREE: An object used to represent hierarchical information to the
 
 :   user.
 
@@ -701,7 +701,7 @@ toolbar.
 83 - ATSPI_ROLE_HEADING: The object serves as a heading for content which
 
 :   follows it in a document. The \'heading level\' of the heading, if
-    availabe, may be obtained by querying the object\'s attributes.
+    available, may be obtained by querying the object\'s attributes.
 
 84 - ATSPI_ROLE_PAGE: The object is a containing instance which encapsulates a
 
