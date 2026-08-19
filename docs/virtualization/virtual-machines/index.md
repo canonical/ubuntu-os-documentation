@@ -29,6 +29,7 @@ qemu
 ```{toctree}
 enable-nested-virtualization
 qemu-microvm
-upgrading-the-machine-type-of-your-vm
+qemu-machine-types
+live-migration
 ```
 

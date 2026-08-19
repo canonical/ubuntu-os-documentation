@@ -208,7 +208,8 @@ Features
   {ref}`cloud-image-vms-with-uvtool` •
   {ref}`lxd` •
   {ref}`qemu` •
-  {ref}`upgrading-the-machine-type-of-your-vm` •
+  {ref}`qemu-machine-types` •
+  {ref}`live-migration` •
   {ref}`qemu-microvm` •
   {ref}`enable-nested-virtualization`
 * **Containers:**
