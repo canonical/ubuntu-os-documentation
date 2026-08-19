@@ -30,11 +30,11 @@ If you want to use your smart card in a different way:
 
 ### What you'll need
 
-- Ubuntu 20.04 or newer
+- Ubuntu 20.04 LTS or newer
 - A smart card and a smart card reader (sometimes the reader is embedded in the card itself as for YubiKey)
 - Smart card module supported by [`p11-kit`](https://p11-glue.github.io/p11-glue/p11-kit.html), in this guide we use cards supported by [OpenSC](https://github.com/OpenSC/OpenSC/wiki).
 - The smart card certificate's certificate authority certificate in PEM format
-- The `libpam-sss` package installed (it is already the case in versions newer than Ubuntu 20.04).
+- The `libpam-sss` package installed (it is already the case in versions newer than Ubuntu 20.04 LTS).
 
 ## Prerequisites
 
@@ -250,7 +250,7 @@ pam_cert_db_path = /etc/ssl/certs/ca-certificates.crt
 
 Card certificate verification can be simulated using SSSD tools directly, by using the command SSSD's `p11_child`:
 
-* In Ubuntu 20.04:
+* In Ubuntu 20.04 LTS:
 
     ```{terminal}
     :copy:
@@ -260,7 +260,7 @@ Card certificate verification can be simulated using SSSD tools directly, by usi
     sudo /usr/libexec/sssd/p11_child --pre -d 10 --debug-fd=2 --nssdb=/etc/sssd/pki/sssd_auth_ca_db.pem
     ```
 
-* In Ubuntu 22.04 and later versions:
+* In Ubuntu 22.04 LTS and later versions:
 
     ```{terminal}
     :copy:
@@ -344,7 +344,7 @@ Note that the section where the `matchrule` regex is, should be in the form `[ce
 
 #### Troubleshooting
 
-User mapping can be tested working in versions newer than Ubuntu 20.04 with:
+User mapping can be tested working in versions newer than Ubuntu 20.04 LTS with:
 
 ```{terminal}
 :copy:
