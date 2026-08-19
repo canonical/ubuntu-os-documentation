@@ -188,6 +188,7 @@ journaling
 KDC's
 KDCs
 kdump
+ke
 keepalive
 Kerberized
 Kerberos
@@ -460,6 +461,7 @@ Valgrind
 validator
 vCPU
 vCPUs
+ve
 Ventoy
 veth
 VFs
