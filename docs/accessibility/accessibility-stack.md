@@ -126,7 +126,7 @@ To be able to work on Desktop, a device must:
 
 - be HCI-compliant
 - have a corresponding firmware provided by the manufacturer as part of the `linux-firmware` package
-- use the [profiles supported by BlueZ](https://www.bluez.org/profiles/).
+- use the profiles supported by BlueZ
 
 ## See also
 
