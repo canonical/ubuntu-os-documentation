@@ -7,7 +7,7 @@ myst:
 ```{tags} Explanation, Windows
 ```
 
-(introduction-to-active-directory-integration)=
+(intro-to-ad-integration)=
 # Introduction to Active Directory integration
 
 ![Active Directory](../../images/ad_integration.png)

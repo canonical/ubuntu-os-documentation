@@ -7,7 +7,7 @@ myst:
 ```{tags} Reference
 ```
 
-(command-line-cheat-sheet)=
+(cli-cheatsheet)=
 # Command-line cheat sheet
 
 This page lists the most common commands in the Ubuntu command line.

@@ -27,7 +27,7 @@ qemu
 ## Using VMS
 
 ```{toctree}
-enable-nested-virtualisation
+enable-nested-virtualization
 qemu-microvm
 upgrading-the-machine-type-of-your-vm
 ```

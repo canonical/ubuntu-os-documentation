@@ -7,7 +7,7 @@ myst:
 ```{tags} Index
 ```
 
-(how-to-backups-and-version-control)=
+(backups-and-version-control)=
 # Backups and version control
 
 It's important to back up your Ubuntu installation so you can recover quickly if you experience data loss. You can create redundancy by using multiple back-up methods. Redundant data is useful if the primary back-up fails. 

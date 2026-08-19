@@ -7,7 +7,7 @@ myst:
 ```{tags} How-to guide
 ```
 
-(introduction-to-ebpf)=
+(ebpf)=
 # Introduction to eBPF
 
 [eBPF](https://ebpf.io/) is a powerful tool for server and system

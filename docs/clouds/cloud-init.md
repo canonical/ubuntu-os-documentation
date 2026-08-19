@@ -7,7 +7,7 @@ myst:
 ```{tags} Explanation
 ```
 
-(introduction-to-cloud-init)=
+(cloud-init)=
 
 # Introduction to cloud-init
 

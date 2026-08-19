@@ -7,7 +7,7 @@ myst:
 ```{tags} Index
 ```
 
-(how-to-network-user-authentication-with-sssd)=
+(network-user-authentication-with-sssd)=
 # Network user authentication with SSSD
 
 ## Introduction

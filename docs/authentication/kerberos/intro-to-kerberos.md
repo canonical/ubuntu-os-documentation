@@ -7,7 +7,7 @@ myst:
 ```{tags} Explanation
 ```
 
-(introduction-to-kerberos)=
+(intro-to-kerberos)=
 # Introduction to Kerberos
 
 

@@ -7,7 +7,7 @@ myst:
 ```{tags} How-to guide
 ```
 
-(enable-nested-virtualisation)=
+(enable-nested-virtualization)=
 # How to enable nested virtualization
 
 The nested virtualization capability allows a guest virtual machine (also referred to as `level 1` or `L1`) that runs on a physical host (`level 0` or `L0`) acting as a hypervisor to create its own guest virtual machines (`L2`).

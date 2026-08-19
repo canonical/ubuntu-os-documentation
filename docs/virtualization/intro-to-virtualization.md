@@ -7,7 +7,7 @@ myst:
 ```{tags} Explanation
 ```
 
-(introduction-to-virtualization)=
+(intro-to-virtualization)=
 # Introduction to virtualization
 
 Virtualization is a technology that allows you to create safe, isolated environments on your server. Developers can use virtualization to create self-contained sandboxes for development and testing that cannot negatively affect the host machine. System administrators can use virtualization to scale network resources to meet changing demand, giving greater control and flexibility in managing infrastructure.

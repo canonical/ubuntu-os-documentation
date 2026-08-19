@@ -7,7 +7,7 @@ myst:
 ```{tags} Explanation
 ```
 
-(introduction-to-wireguard-vpn)=
+(intro-to-wireguard-vpn)=
 # Introduction to WireGuard VPN
 
 WireGuard is a simple, fast and modern VPN implementation. It is widely deployed and can be used cross-platform.

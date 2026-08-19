@@ -7,7 +7,7 @@ myst:
 ```{tags} How-to guide
 ```
 
-(create-vms-with-multipass)=
+(multipass)=
 # How to create a VM with Multipass
 
 [Multipass](https://canonical.com/multipass) is the recommended method for creating Ubuntu VMs on Ubuntu. It's designed for developers who want a fresh Ubuntu environment with a single command, and it works on Linux, Windows and macOS.

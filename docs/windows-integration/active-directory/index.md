@@ -7,7 +7,7 @@ myst:
 ```{tags} Index, Windows
 ```
 
-(how-to-active-directory-integration)=
+(active-directory-integration)=
 # Active Directory integration
 
 If you have a Microsoft Active Directory domain set up, you can join your Ubuntu Server to it. There are a number of choices you need to make about your setup before you can begin, so you may want to refer to the Configuration section first.
@@ -18,7 +18,7 @@ If you have a Microsoft Active Directory domain set up, you can join your Ubuntu
 ```{toctree}
 :titlesonly:
 
-intro-to-AD-integration
+intro-to-ad-integration
 ```
 
 ## Configuration
