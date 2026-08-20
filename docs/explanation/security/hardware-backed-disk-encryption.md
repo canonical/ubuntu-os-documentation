@@ -93,6 +93,8 @@ Optionally, you can set a PIN or passphrase. You enter them every time your comp
 
 You can enable, change and disable the PIN or passphrase in the Security Center app.
 
+If your system doesn't provide a hardware root of trust, the Ubuntu installer requires that you set a PIN or passphrase to ensure a level of security. You can disable it after installation.
+
 ### PIN and passphrase protection
 
 Both the PIN and passphrase can provide additional security, depending on your use case:
