@@ -1,10 +1,12 @@
 ---
 myst:
   html_meta:
-    description: Understanding virtualization and containers on Ubuntu Server including VMs, OpenStack, Docker, LXD, and ROCK images.
+    description: Understanding virtualization and containers on Ubuntu including VMs, OpenStack, Docker, LXD, and ROCK images.
 ---
 
-```{tags} Index
+```{tags}
+Index,
+Virtualization
 ```
 
 # Virtual machine tooling

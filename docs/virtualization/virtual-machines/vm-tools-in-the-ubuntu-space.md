@@ -1,10 +1,12 @@
 ---
 myst:
   html_meta:
-    description: "Explore virtualization tools available on Ubuntu Server, including QEMU, KVM, libvirt, and other VM management technologies."
+    description: "Explore virtualization tools available on Ubuntu, including QEMU, KVM, libvirt, and other VM management technologies."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Virtualization
 ```
 
 (vm-tools-in-the-ubuntu-space)=

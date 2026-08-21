@@ -1,10 +1,12 @@
 ---
 myst:
   html_meta:
-    description: Create and manage virtual machines on Ubuntu Server using Multipass, UVtool, QEMU, libvirt, and virt-manager with these comprehensive guides.
+    description: Create and manage virtual machines on Ubuntu using Multipass, UVtool, QEMU, libvirt, and virt-manager with these comprehensive guides.
 ---
 
-```{tags} Index
+```{tags}
+Index,
+Virtualization
 ```
 
 # Virtual machines

@@ -4,7 +4,9 @@ myst:
     description: Installing the hardware enablement (HWE) virtualization stack.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Virtualization
 ```
 
 (virt-hwe)=

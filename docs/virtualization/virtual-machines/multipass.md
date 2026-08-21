@@ -4,7 +4,11 @@ myst:
     description: Install and use Multipass to quickly create Ubuntu VMs with a single command on Linux, Windows, and macOS using snap packages.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Windows,
+macOS,
+Virtualization
 ```
 
 (multipass)=

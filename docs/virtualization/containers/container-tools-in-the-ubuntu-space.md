@@ -1,10 +1,12 @@
 ---
 myst:
   html_meta:
-    description: "Explore container tools available on Ubuntu Server, including Docker, LXD, and other containerization technologies."
+    description: "Explore container tools available on Ubuntu, including Docker, LXD, and other containerization technologies."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Virtualization
 ```
 
 (container-tools-in-the-ubuntu-space)=

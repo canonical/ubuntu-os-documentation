@@ -4,7 +4,10 @@ myst:
     description: "Learn about QEMU microvm, a lightweight virtualization option optimized for fast boot times and minimal resource usage on Ubuntu Server."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Server,
+Virtualization
 ```
 
 (qemu-microvm)=
