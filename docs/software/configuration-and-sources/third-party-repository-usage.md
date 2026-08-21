@@ -1,10 +1,14 @@
 ---
 myst:
   html_meta:
-    description: "Learn about using third-party repositories on Ubuntu Server, including security considerations and best practices."
+    description: "Learn about using third-party repositories on Ubuntu, including security considerations and best practices."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Desktop,
+Server,
+Software
 ```
 
 (third-party-repository-usage)=

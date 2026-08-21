@@ -4,7 +4,9 @@ myst:
     description: Manage nginx dynamically loaded modules for programming languages, security, and extended web server functionality on Ubuntu.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server
 ```
 
 (use-nginx-modules)=

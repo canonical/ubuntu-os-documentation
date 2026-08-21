@@ -4,7 +4,9 @@ myst:
     description: Install and configure the legacy isc-dhcp-server DHCP daemon on Ubuntu. Note - This software is no longer vendor-supported; use Kea instead.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Networking
 ```
 
 (install-isc-dhcp-server)=

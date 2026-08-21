@@ -4,7 +4,9 @@ myst:
     description: Configure GPU virtualization with QEMU/KVM including graphics frontends, backends, 3D acceleration, and advanced passthrough options.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Virtualization
 ```
 
 (gpu-virtualization-with-qemu-kvm)=

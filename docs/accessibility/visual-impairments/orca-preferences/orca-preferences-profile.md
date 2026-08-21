@@ -1,5 +1,7 @@
-
-```{tags} Reference
+```{tags}
+Reference,
+Desktop,
+Accessibility
 ```
 
 # Profiles 

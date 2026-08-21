@@ -4,7 +4,10 @@ myst:
     description: Configure and analyze kernel crash dumps on Ubuntu Server using kdump and kexec to diagnose kernel panics and system failures.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Performance,
+System management
 ```
 
 (kernel-crash-dump)=

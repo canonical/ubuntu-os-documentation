@@ -1,4 +1,8 @@
-```{tags} Installation, Reference
+```{tags}
+Reference,
+Desktop,
+Security,
+Installation
 ```
 
 (advanced-disk-setup-features)=

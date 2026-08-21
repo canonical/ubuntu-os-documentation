@@ -4,7 +4,9 @@ myst:
     description: Install and configure ISC Kea DHCP server on Ubuntu 23.04+, the modern replacement for isc-dhcp designed for contemporary networks.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Networking
 ```
 
 (install-isc-kea)=

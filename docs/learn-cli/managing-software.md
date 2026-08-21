@@ -4,7 +4,12 @@ myst:
     description: Complete tutorial on managing software in Ubuntu Server - learn about Debian packages, snaps, APT commands, repositories, and package management.
 ---
 
-```{tags} Tutorial
+```{tags}
+Tutorial,
+Desktop,
+Server,
+Command line,
+Software
 ```
 
 (managing-software)=

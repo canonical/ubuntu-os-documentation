@@ -4,7 +4,9 @@ myst:
     description: Install and configure rsnapshot for incremental, scheduled backups of local and remote filesystems using rsync with hard links.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Storage
 ```
 
 (install-rsnapshot)=

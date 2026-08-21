@@ -1,6 +1,7 @@
-
-
-```{tags} Reference
+```{tags}
+Reference,
+Desktop,
+Accessibility
 ```
 
 # Text attributes preferences

@@ -4,7 +4,9 @@ myst:
     description: Backup solutions for Ubuntu Server including Bacula, rsnapshot, shell scripts, and etckeeper for version control.
 ---
 
-```{tags} Index
+```{tags}
+Index,
+Storage
 ```
 
 (backups-and-version-control)=

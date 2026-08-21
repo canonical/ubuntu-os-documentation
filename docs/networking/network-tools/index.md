@@ -1,4 +1,6 @@
-```{tags} Index
+```{tags}
+Index,
+Networking
 ```
 
 (network-tools)=

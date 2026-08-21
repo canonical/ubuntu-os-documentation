@@ -4,7 +4,9 @@ myst:
     description: Install and configure an OpenLDAP server with slapd on Ubuntu.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Authentication
 ```
 
 (install-openldap)=

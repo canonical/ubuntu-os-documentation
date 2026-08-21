@@ -4,7 +4,9 @@ myst:
     description: "Understand Docker storage drivers, networking modes, and logging configuration options on Ubuntu Server."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Virtualization
 ```
 
 (docker-storage-networking-and-logging)=

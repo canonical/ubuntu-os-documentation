@@ -4,7 +4,11 @@ myst:
     description: Install Ubuntu Server on IBM Power (ppc64el) using a virtual CD-ROM with Petitboot and ipmitool for remote installation.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server,
+ppc64el,
+Installation
 ```
 
 (how-to-start-a-live-server-installation-on-ibm-power-ppc64el-with-a-virtual-cd-rom-and-petitboot)=

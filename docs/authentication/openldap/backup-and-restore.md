@@ -4,7 +4,9 @@ myst:
     description: Back up and restore OpenLDAP configuration and data using slapcat and systemd timers.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Authentication
 ```
 
 (ldap-backup-and-restore)=

@@ -1,10 +1,12 @@
 ---
 myst:
   html_meta:
-    description: Introduction to database systems on Ubuntu Server comparing MySQL and PostgreSQL features, use cases, and configuration options.
+    description: Introduction to database systems on Ubuntu comparing MySQL and PostgreSQL features, use cases, and configuration options.
 ---
 
-```{tags} Index
+```{tags}
+Index,
+Storage
 ```
 
 (introduction-to-databases)=

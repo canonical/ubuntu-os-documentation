@@ -1,4 +1,6 @@
-```{tags} Customization, How-to guide
+```{tags}
+How-to,
+Desktop
 ```
 
 (start-an-application-at-login)=

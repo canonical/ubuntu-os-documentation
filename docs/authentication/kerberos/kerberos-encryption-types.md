@@ -4,7 +4,9 @@ myst:
     description: Configure Kerberos encryption algorithms and key types for server-side database security and client-side principal authentication.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Authentication
 ```
 
 (kerberos-encryption-types)=

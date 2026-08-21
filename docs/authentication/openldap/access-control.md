@@ -4,7 +4,9 @@ myst:
     description: Configure OpenLDAP access control lists (ACLs) to manage read, write, and authentication permissions.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Authentication
 ```
 
 (ldap-access-control)=

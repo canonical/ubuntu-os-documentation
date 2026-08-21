@@ -4,7 +4,9 @@ myst:
     description: Manage local and remote virtual machines using virt-manager GUI with tools like virt-install, virt-clone, and virt-viewer on Ubuntu.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Virtualization
 ```
 
 (virtual-machine-manager)=

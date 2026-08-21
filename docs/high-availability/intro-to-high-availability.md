@@ -4,7 +4,10 @@ myst:
     description: Introduction to High Availability concepts including redundancy, failover mechanisms, and distributed systems for minimal downtime.
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Server,
+High Availability
 ```
 
 (intro-to-high-availability)=

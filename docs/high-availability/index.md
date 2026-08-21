@@ -4,7 +4,10 @@ myst:
     description: Understanding High Availability concepts including redundancy, failover, load balancing, and DRBD for minimal downtime in Ubuntu Server.
 ---
 
-```{tags} Index
+```{tags}
+Index,
+Server,
+High Availability
 ```
 
 (high-availability)=

@@ -5,7 +5,10 @@ myst:
     description: Install NVIDIA drivers on Ubuntu using the ubuntu-drivers tool for UDA desktop drivers or ERD server drivers with Fabric Manager.
 ---
 
-```{tags} How-to guide, Graphics
+```{tags}
+How-to,
+Desktop,
+Server
 ```
 
 (nvidia-driver-packages)=

@@ -1,10 +1,14 @@
 ---
 myst:
   html_meta:
-    description: "Learn about modifying package files on Ubuntu Server, including handling configuration files and package management best practices."
+    description: "Learn about modifying package files on Ubuntu, including handling configuration files and package management best practices."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Desktop,
+Server,
+Software
 ```
 
 (changing-package-files)=

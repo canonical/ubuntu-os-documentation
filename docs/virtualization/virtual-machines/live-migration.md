@@ -4,6 +4,11 @@ myst:
     description: Understand QEMU/libvirt live migration.
 ---
 
+```{tags}
+Explanation,
+Virtualization
+```
+
 (live-migration)=
 # Live migration with libvirt/QEMU
 

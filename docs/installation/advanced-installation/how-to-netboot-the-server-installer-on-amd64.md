@@ -4,7 +4,11 @@ myst:
     description: Network boot the Ubuntu Server installer on amd64 systems using PXE in UEFI or legacy BIOS mode with DHCP, TFTP, and PXELINUX configuration.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server,
+AMD,
+Installation
 ```
 
 (how-to-netboot-the-server-installer-on-amd64)=

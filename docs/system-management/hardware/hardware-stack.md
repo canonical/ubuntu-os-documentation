@@ -1,4 +1,7 @@
-```{tags} Explanation
+```{tags}
+Explanation,
+Desktop,
+System management
 ```
 
 (hardware-stack)=

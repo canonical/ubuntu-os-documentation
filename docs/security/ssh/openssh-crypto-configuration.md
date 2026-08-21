@@ -4,7 +4,10 @@ myst:
     description: "Understand OpenSSH cryptographic configuration options on Ubuntu Server, including cipher selection and security hardening."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Security,
+Cryptography
 ```
 
 (openssh-crypto-configuration)=

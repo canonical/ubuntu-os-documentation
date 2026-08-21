@@ -1,10 +1,14 @@
 ---
 myst:
   html_meta:
-    description: "Learn how apt upgrade and phased updates work on Ubuntu Server, including rollout strategies and update management."
+    description: "Learn how apt upgrade and phased updates work on Ubuntu, including rollout strategies and update management."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Desktop,
+Server,
+Software
 ```
 
 (about-apt-upgrade-and-phased-updates)=

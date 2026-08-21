@@ -4,7 +4,9 @@ myst:
     description: Set up NFS on Ubuntu to share files over a network, including optional Kerberos authentication.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Networking
 ```
 
 (install-nfs)=

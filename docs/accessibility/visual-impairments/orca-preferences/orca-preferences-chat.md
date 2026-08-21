@@ -1,4 +1,7 @@
-```{tags} Reference
+```{tags}
+Reference,
+Desktop,
+Accessibility
 ```
 
 # Chat preferences

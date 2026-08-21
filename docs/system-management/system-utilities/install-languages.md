@@ -1,4 +1,6 @@
-```{tags} Software, Customization, How-to guide
+```{tags}
+How-to,
+System management
 ```
 
 (install-languages)=

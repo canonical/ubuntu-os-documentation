@@ -4,7 +4,9 @@ myst:
     description: "Learn about CPU governors and the cpupower tool for managing CPU frequency scaling and power management on Ubuntu Server."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Performance
 ```
 
 (perf-tune-cpupower)=

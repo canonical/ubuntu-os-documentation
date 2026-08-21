@@ -1,4 +1,6 @@
-```{tags} Index
+```{tags}
+Index,
+Installation
 ```
 
 (autoinstallation)=

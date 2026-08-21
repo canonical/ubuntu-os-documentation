@@ -4,7 +4,11 @@ myst:
     description: Automated Ubuntu Server installation on IBM Z LPAR (s390x) using autoinstall with zFCP storage and VLAN network configuration.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server,
+s390x,
+Installation
 ```
 
 (non-interactive-ibm-z-lpar-autoinstall-s390x)=

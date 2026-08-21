@@ -1,4 +1,7 @@
-```{tags} Security, How-to guide
+```{tags}
+How-to,
+Authentication,
+Security
 ```
 
 (enable-smart-cards-in-snapped-browsers)=

@@ -4,7 +4,9 @@ myst:
     description: Learn how to configure a Linux system as a Kerberos client for workstation authentication using SSSD with local user information.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Authentication
 ```
 
 (basic-workstation-authentication)=

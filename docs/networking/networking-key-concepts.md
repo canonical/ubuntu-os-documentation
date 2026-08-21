@@ -4,7 +4,9 @@ myst:
     description: "Understand essential networking concepts including TCP/IP, routing, DNS, and other fundamental protocols for Ubuntu Server networking."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Networking
 ```
 
 (networking-key-concepts)=

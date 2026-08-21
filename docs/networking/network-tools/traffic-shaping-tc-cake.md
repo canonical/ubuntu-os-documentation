@@ -4,7 +4,10 @@ myst:
     description: Set up traffic shaping on Ubuntu using tc and the CAKE qdisc to reduce bufferbloat and prioritize low-latency traffic.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Networking,
+Performance
 ```
 
 (traffic-shaping-tc-cake)=

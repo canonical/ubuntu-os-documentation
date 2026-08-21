@@ -4,7 +4,9 @@ myst:
     description: "Learn about rock images, Ubuntu's OCI-compliant container images designed for secure, minimal, and production-ready deployments."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Virtualization
 ```
 
 (about-rock-images)=

@@ -4,7 +4,9 @@ myst:
     description: Install and configure the Common UNIX Printing System (CUPS) on Ubuntu for managing print jobs, queues, and network printers.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Networking
 ```
 
 (cups-print-server)=

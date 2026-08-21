@@ -2,7 +2,10 @@
 sequential_nav: both
 ---
 
-```{tags} Accessibility, Tutorial
+```{tags}
+Tutorial,
+Desktop,
+Accessibility
 ```
 
 (get-started-with-the-screen-reader)=

@@ -1,4 +1,6 @@
-```{tags} Index, Windows
+```{tags}
+Index,
+Windows
 ```
 
 (windows-integration)=

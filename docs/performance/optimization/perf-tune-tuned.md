@@ -4,7 +4,9 @@ myst:
     description: "Learn about TuneD for automatic system tuning and performance optimization using profiles on Ubuntu Server."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Performance
 ```
 
 (perf-tune-tuned)=

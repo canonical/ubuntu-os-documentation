@@ -2,7 +2,10 @@
 relatedlinks: "[BCDBoot &#32 Command-Line &#32 Options](https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/bcdboot-command-line-options-techref-di)"
 ---
 
-```{tags} Installation, Windows, How-to guide
+```{tags}
+How-to,
+Windows,
+Installation
 ```
 
 (reconfigure-windows-to-use-ahci)=

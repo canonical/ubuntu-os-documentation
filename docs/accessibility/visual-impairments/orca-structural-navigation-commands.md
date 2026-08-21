@@ -1,4 +1,7 @@
-```{tags} Accessibility, Reference
+```{tags}
+Reference,
+Desktop,
+Accessibility
 ```
 
 (orca-structural-navigation-commands)=

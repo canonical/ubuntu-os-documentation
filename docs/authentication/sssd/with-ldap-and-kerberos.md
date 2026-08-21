@@ -4,7 +4,10 @@ myst:
     description: Set up SSSD with OpenLDAP for users and groups combined with Kerberos authentication in an Active Directory-like configuration.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server,
+Authentication
 ```
 
 (sssd-with-ldap-and-kerberos)=

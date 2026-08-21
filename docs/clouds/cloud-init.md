@@ -4,7 +4,11 @@ myst:
     description: Introduction to cloud-init - the industry standard tool for provisioning and configuring cloud instances across multiple providers.
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Server,
+Clouds,
+Virtualization
 ```
 
 (cloud-init)=

@@ -4,7 +4,9 @@ myst:
     description: Configure Docker storage, networking, and logging with practical examples using Docker CLI for system administrators on Ubuntu.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Virtualization
 ```
 
 (docker-for-system-admins)=

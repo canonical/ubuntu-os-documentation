@@ -4,7 +4,9 @@ myst:
     description: Introduction to the concepts of virtualization and containers on Ubuntu Server.
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Virtualization
 ```
 
 (intro-to-virtualization)=

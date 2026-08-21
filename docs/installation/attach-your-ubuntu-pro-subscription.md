@@ -4,7 +4,12 @@ myst:
     description: Step-by-step guide to attaching Ubuntu Pro subscription for enterprise lifecycle support, livepatch, FIPS packages, and security compliance.
 ---
 
-```{tags} Tutorial
+```{tags}
+Tutorial,
+Desktop,
+Server,
+Security,
+Installation
 ```
 
 (attach-your-ubuntu-pro-subscription)=

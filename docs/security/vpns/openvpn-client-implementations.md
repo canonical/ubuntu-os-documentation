@@ -4,7 +4,9 @@ myst:
     description: "Explore different OpenVPN client implementations providing GUI options to Ubuntu and connectivity to OpenVPN from other operating systems."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Security
 ```
 
 (openvpn-client-implementations)=

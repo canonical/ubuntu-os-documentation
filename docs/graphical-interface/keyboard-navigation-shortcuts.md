@@ -1,4 +1,7 @@
-```{tags} Keyboard, Reference
+```{tags}
+Reference,
+Desktop,
+Server
 ```
 
 (keyboard-navigation-shortcuts)=

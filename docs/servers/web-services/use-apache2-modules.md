@@ -4,7 +4,9 @@ myst:
     description: Install and manage Apache2 modules to extend web server functionality with dynamic loading, WSGI, and custom features on Ubuntu.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server
 ```
 
 (use-apache2-modules)=

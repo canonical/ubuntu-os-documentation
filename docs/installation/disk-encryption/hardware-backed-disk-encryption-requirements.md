@@ -1,4 +1,8 @@
-```{tags} Installation, Security, Reference
+```{tags}
+Reference,
+Desktop,
+Security,
+Installation
 ```
 
 (hardware-backed-disk-encryption-requirements)=

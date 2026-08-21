@@ -4,7 +4,9 @@ myst:
     description: Set up peer-to-site WireGuard VPN on an internal system when router installation isn't possible using NAT port forwarding.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Security
 ```
 
 (wireguard-on-an-internal-system)=

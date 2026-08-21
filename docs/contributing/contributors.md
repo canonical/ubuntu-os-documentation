@@ -5,7 +5,6 @@ myst:
 ---
 
 (contributors)=
-
 # Our contributors
 
 Curious about what our contributors have been doing? As you can see from the

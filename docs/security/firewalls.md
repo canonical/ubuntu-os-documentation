@@ -4,7 +4,10 @@ myst:
     description: Configure Ubuntu Server firewalls using ufw (Uncomplicated Firewall) to manage iptables rules and control network traffic.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Security,
+Networking
 ```
 
 (firewalls)=

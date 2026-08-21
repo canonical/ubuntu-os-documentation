@@ -1,10 +1,12 @@
 ---
 myst:
   html_meta:
-    description: "Learn about Logical Volume Management (LVM) on Ubuntu Server for flexible disk storage management and dynamic volume resizing."
+    description: "Learn about Logical Volume Management (LVM) on Ubuntu for flexible disk storage management and dynamic volume resizing."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Storage
 ```
 
 (about-lvm)=

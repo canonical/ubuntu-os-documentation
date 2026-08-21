@@ -4,7 +4,10 @@ myst:
     description: "Reference guide for migrating Pacemaker cluster management from crmsh to pcs on Ubuntu Server."
 ---
 
-```{tags} Reference
+```{tags}
+Reference,
+Server,
+High Availability
 ```
 
 (migrate-from-crmsh-to-pcs)=

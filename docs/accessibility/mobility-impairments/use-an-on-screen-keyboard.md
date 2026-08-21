@@ -1,4 +1,7 @@
-```{tags} Accessibility, Keyboard, How-to guide
+```{tags}
+How-to,
+Desktop,
+Accessibility
 ```
 
 (use-an-on-screen-keyboard)=

@@ -1,4 +1,8 @@
-```{tags} Security, How-to guide
+```{tags}
+How-to,
+Desktop,
+Authentication,
+Security
 ```
 
 (log-in-using-a-smart-card)=

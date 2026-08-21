@@ -4,6 +4,11 @@ myst:
     description: Understand QEMU machine types on Ubuntu, and how to upgrade the machine type of an existing guest.
 ---
 
+```{tags}
+Explanation,
+Virtualization
+```
+
 (qemu-machine-types)=
 # QEMU Machine types
 

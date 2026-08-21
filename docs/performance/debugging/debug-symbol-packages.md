@@ -4,7 +4,9 @@ myst:
     description: "Understand debug symbol packages on Ubuntu Server for debugging applications with detailed symbol information."
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Performance
 ```
 
 (debug-symbol-packages)=

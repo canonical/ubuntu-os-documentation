@@ -1,4 +1,8 @@
-```{tags} Updates, Support, How-to guide
+```{tags}
+How-to,
+Desktop,
+Server,
+System management
 ```
 
 (switch-between-an-lts-and-interim-release)=

@@ -4,7 +4,9 @@ myst:
     description: Introduction to WireGuard VPN including concepts, architecture, peer-to-site, site-to-site configurations, and security features.
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Security
 ```
 
 (intro-to-wireguard-vpn)=

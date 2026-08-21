@@ -4,7 +4,9 @@ myst:
     description: "Learn about common multipath storage tasks and procedures for managing redundant storage paths on Ubuntu Server."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Storage
 ```
 
 (common-multipath-tasks-and-procedures)=

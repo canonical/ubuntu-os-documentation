@@ -4,7 +4,11 @@ myst:
     description: Introductory tutorial on the Ubuntu terminal. Understand what the terminal is, then use it to navigate the file system, work with files, and manage permissions.
 ---
 
-```{tags} Tutorial
+```{tags}
+Tutorial,
+Desktop,
+Server,
+Command line
 ```
 
 (welcome-to-the-terminal)=

@@ -4,7 +4,10 @@ myst:
     description: "Learn about Pacemaker fence agents for managing node fencing in high-availability clusters on Ubuntu Server."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Server,
+High Availability
 ```
 
 (pacemaker-fence-agents)=

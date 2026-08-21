@@ -1,4 +1,7 @@
-```{tags} Accessibility, Customization, How-to guide
+```{tags}
+How-to,
+Desktop,
+Accessibility
 ```
 
 (adjust-the-double-click-speed)=

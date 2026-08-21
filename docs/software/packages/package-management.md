@@ -4,7 +4,10 @@ myst:
     description: Install and manage Debian packages on Ubuntu Server using APT and Aptitude command-line tools for installing, upgrading, and removing software.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server,
+Software
 ```
 
 (package-management)=

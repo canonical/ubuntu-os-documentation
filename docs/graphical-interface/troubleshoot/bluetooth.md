@@ -1,4 +1,6 @@
-```{tags} How-to guide
+```{tags}
+How-to,
+Desktop
 ```
 
 (troubleshoot-bluetooth)=

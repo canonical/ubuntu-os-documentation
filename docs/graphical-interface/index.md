@@ -1,4 +1,6 @@
-```{tags} Index
+```{tags}
+Index,
+Desktop
 ```
 
 (graphical-interface)=
@@ -10,7 +12,7 @@ These guides accompany you through the complete Ubuntu Desktop operations life c
 :titlesonly:
 
 about-ubuntu-desktop
-
+change-the-default-terminal
 record-the-screen
 share-your-desktop-remotely
 access-a-remote-desktop

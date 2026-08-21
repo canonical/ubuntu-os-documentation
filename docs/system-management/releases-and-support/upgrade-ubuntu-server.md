@@ -4,7 +4,10 @@ myst:
     description: Upgrade Ubuntu Server to the next major LTS release with this comprehensive guide covering a pre-upgrade checklist and the do-release-upgrade procedure.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server,
+System management
 ```
 
 (upgrade-ubuntu-server)=

@@ -4,7 +4,9 @@ myst:
     description: Introduction to configuring OpenLDAP passthrough authentication using SASL library and saslauthd daemon for external password storage.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Authentication
 ```
 
 (ldap-saslauthd-authentication-intro)=

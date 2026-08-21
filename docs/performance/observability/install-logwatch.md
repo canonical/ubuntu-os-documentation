@@ -4,7 +4,9 @@ myst:
     description: Install and configure Logwatch to monitor server logs and automatically email reports about flagged items of interest on Ubuntu.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Performance
 ```
 
 (install-logwatch)=

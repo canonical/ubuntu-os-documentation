@@ -4,7 +4,10 @@ myst:
     description: Install and configure DRBD (Distributed Replicated Block Device) for transparent block device mirroring between multiple Ubuntu hosts.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server,
+High Availability
 ```
 
 (install-drbd)=
