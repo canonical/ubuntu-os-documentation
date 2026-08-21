@@ -1,4 +1,6 @@
-```{tags} Explanation
+```{tags}
+Explanation,
+Command line
 ```
 
 (why-we-use-the-terminal-on-linux)=

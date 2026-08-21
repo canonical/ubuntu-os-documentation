@@ -2,7 +2,10 @@
 sequential_nav: both
 ---
 
-```{tags} Tutorial
+```{tags}
+Tutorial,
+Desktop,
+Command line
 ```
 
 (the-linux-command-line-for-beginners)=

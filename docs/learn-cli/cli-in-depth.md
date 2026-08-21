@@ -4,7 +4,11 @@ myst:
     description: Tutorial on the Ubuntu terminal. Understand concepts like standard streams, piping, command chaining, and shell variables.
 ---
 
-```{tags} Tutorial
+```{tags}
+Tutorial,
+Desktop,
+Server,
+Command line
 ```
 
 (cli-in-depth)=

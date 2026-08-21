@@ -4,7 +4,11 @@ myst:
     description: Quick reference sheet for common Ubuntu command-line commands.
 ---
 
-```{tags} Reference
+```{tags}
+Reference,
+Desktop,
+Server,
+Command line
 ```
 
 (cli-cheatsheet)=
