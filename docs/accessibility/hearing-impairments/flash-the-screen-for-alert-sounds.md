@@ -1,4 +1,7 @@
-```{tags} Accessibility, How-to guide
+```{tags}
+How-to,
+Desktop,
+Accessibility
 ```
 
 (flash-the-screen-for-alert-sounds)=

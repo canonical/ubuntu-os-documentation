@@ -1,4 +1,7 @@
-```{tags} Accessibility, How-to guide
+```{tags}
+How-to,
+Desktop,
+Accessibility
 ```
 
 (read-documents-and-web-pages-using-the-screen-reader)=

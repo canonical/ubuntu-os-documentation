@@ -1,4 +1,7 @@
-```{tags} Accessibility, How-to guide
+```{tags}
+How-to,
+Desktop,
+Accessibility
 ```
 
 (turn-on-slow-keys)=

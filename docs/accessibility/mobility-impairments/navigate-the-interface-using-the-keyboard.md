@@ -1,4 +1,7 @@
-```{tags} Accessibility, Keyboard, How-to guide
+```{tags}
+How-to,
+Desktop,
+Accessibility
 ```
 
 (navigate-the-interface-using-the-keyboard)=

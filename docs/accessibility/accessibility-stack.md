@@ -1,4 +1,7 @@
-```{tags} Accessibility, Explanation
+```{tags}
+Explanation,
+Desktop,
+Accessibility
 ```
 
 (accessibility-stack)=

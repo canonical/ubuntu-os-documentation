@@ -1,4 +1,7 @@
-```{tags} Accessibility, Index
+```{tags}
+Index,
+Desktop,
+Accessibility
 ```
 
 (accessibility)=

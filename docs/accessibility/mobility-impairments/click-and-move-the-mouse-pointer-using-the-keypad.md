@@ -1,4 +1,7 @@
-```{tags} Accessibility, How-to guide
+```{tags}
+How-to,
+Desktop,
+Accessibility
 ```
 
 (click-and-move-the-mouse-pointer-using-the-keypad)=
