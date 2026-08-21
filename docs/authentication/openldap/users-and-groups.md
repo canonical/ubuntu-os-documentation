@@ -4,7 +4,9 @@ myst:
     description: Manage LDAP users and groups with ldapscripts package and integrate with SSSD for UNIX user information storage in OpenLDAP.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Authentication
 ```
 
 (ldap-users-and-groups)=

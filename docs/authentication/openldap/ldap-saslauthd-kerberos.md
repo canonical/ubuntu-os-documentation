@@ -4,7 +4,9 @@ myst:
     description: Configure OpenLDAP with SASL passthrough authentication using Kerberos for simple bind authentication over TLS connections.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Authentication
 ```
 
 (ldap-saslauthd-kerberos)=

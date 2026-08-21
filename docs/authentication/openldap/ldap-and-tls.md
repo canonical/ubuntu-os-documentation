@@ -4,7 +4,9 @@ myst:
     description: Secure OpenLDAP connections with Transport Layer Security (TLS).
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Authentication
 ```
 
 (ldap-and-tls)=
