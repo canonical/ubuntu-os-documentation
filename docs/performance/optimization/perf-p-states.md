@@ -4,7 +4,9 @@ myst:
     description: "Learn about Energy Performance Preference (EPP) settings for optimizing power consumption and performance on Ubuntu Server."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Performance
 ```
 
 (perf-p-states)=

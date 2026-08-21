@@ -4,7 +4,9 @@ myst:
     description: Install and configure Nagios Core 3 for availability monitoring of essential servers and services across multiple Ubuntu systems.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Performance
 ```
 
 (install-nagios)=
