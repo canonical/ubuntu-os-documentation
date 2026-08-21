@@ -4,9 +4,6 @@ myst:
     description: "Learn how to contribute to Ubuntu OS documentation, including guidelines for writing, submitting, and reviewing content."
 ---
 
-```{tags} Index
-```
-
 (contribute)=
 # Contribute to this documentation
 
