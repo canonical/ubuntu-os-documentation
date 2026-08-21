@@ -4,7 +4,11 @@ myst:
     description: Configure smart card authentication on Ubuntu Server 20.04+ using SSSD, pcscd, and PIV/CAC drivers for two-factor security.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server,
+Authentication,
+Security
 ```
 
 (smart-card-authentication)=
@@ -13,7 +17,7 @@ myst:
 One of the most popular uses for smart cards is to control access to computer systems. The owner must physically *have* the smart card, and they must know the PIN to unlock it. This provides a higher degree of security than single-factor authentication (such as just using a password). In this page, we describe how to enable smart card authentication on Ubuntu.
 
 :::{note}
-This guide is meant for Ubuntu Server 20.04 and newer. If you want to configure a desktop installation refer to the [desktop guide](https://ubuntu.com/tutorials/how-to-use-smart-card-authentication-in-ubuntu-desktop#2-overview).
+This guide is meant for Ubuntu Server 20.04 and newer. If you want to configure a desktop installation refer to the {ref}`desktop guide <log-in-using-a-smart-card>`.
 :::
 
 ## Software requirements

@@ -4,7 +4,11 @@ myst:
     description: Configure SSSD with Active Directory provider to authenticate AD users on Ubuntu systems with group membership and policy support.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server,
+Windows,
+Authentication
 ```
 
 (sssd-with-active-directory)=

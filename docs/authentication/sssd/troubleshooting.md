@@ -4,7 +4,10 @@ myst:
     description: Troubleshoot SSSD issues by adjusting debug levels, checking configuration, and using diagnostic tools like sssctl for problem resolution.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server,
+Authentication
 ```
 
 (troubleshooting-sssd)=

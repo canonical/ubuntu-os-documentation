@@ -1,4 +1,7 @@
-```{tags} Index
+```{tags}
+Index,
+Authentication,
+Security
 ```
 
 (smart-cards)=

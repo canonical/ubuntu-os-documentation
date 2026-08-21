@@ -4,7 +4,10 @@ myst:
     description: Configure network user authentication with SSSD on Ubuntu Server for Active Directory, LDAP, and Kerberos integration.
 ---
 
-```{tags} Index
+```{tags}
+Index,
+Server,
+Authentication
 ```
 
 (network-user-authentication-with-sssd)=
