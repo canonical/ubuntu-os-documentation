@@ -4,7 +4,9 @@ myst:
     description: Create and manage LVM logical volumes, physical volumes, and volume groups for flexible disk partition management on Ubuntu.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Storage
 ```
 
 (manage-logical-volumes)=

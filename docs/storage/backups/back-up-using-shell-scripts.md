@@ -4,7 +4,9 @@ myst:
     description: Create automated backups using shell scripts with tar to archive files; Optionally do so to NFS-mounted file systems, file rotation and tape.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Storage
 ```
 
 (back-up-using-shell-scripts)=

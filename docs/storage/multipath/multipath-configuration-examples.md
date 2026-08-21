@@ -4,7 +4,9 @@ myst:
     description: "Explore practical multipath configuration examples for different storage scenarios on Ubuntu Server."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Storage
 ```
 
 (multipath-configuration-examples)=

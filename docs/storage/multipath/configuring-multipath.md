@@ -4,7 +4,9 @@ myst:
     description: "Understand multipath configuration options and settings for device mapper multipathing on Ubuntu Server."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Storage
 ```
 
 (configuring-multipath)=
