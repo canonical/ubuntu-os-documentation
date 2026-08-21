@@ -41,15 +41,12 @@ Performance </performance/index>
 Contributing </contributing/index>
 :::
 
-<!--
 :::{toctree}
-:caption: Content by topics
 :hidden:
 :maxdepth: 2
 :titlesonly:
 _tags/tagsindex
 :::
--->
 
 ## In this documentation
 
