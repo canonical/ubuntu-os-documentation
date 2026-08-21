@@ -4,7 +4,10 @@ myst:
     description: Run Ubuntu virtual machines on Windows Hyper-V hypervisor for development, testing, and Linux software access without dual-booting.
 ---
 
-```{tags} How-to guide, Windows
+```{tags}
+How-to,
+Virtualization,
+Windows
 ```
 
 (ubuntu-on-hyper-v)=

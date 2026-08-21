@@ -4,7 +4,9 @@ myst:
     description: Bootstrap and provision a Samba Active Directory Domain Controller for authentication services without file or print sharing.
 ---
 
-```{tags} How-to guide, Windows
+```{tags}
+How-to,
+Windows
 ```
 
 (provision-samba-ad-controller)=
