@@ -7,12 +7,33 @@ Storage
 # Storage on Ubuntu
 
 :::{toctree}
-:maxdepth: 2
+:titlesonly:
 
 about-lvm
 manage-logical-volumes
 iscsi-initiator-or-client
+:::
+
+## Backups
+
+:::{toctree}
+:titlesonly:
+
 backups/index
+:::
+
+## Databases
+
+:::{toctree}
+:titlesonly:
+
 databases/index
+:::
+
+## Device mapper multipathing
+
+:::{toctree}
+:titlesonly:
+
 multipath/index
 :::

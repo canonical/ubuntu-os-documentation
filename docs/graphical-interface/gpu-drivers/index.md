@@ -10,7 +10,7 @@ Server
 You can configure your graphics card (GPU), install drivers and monitor your GPU's performance.
 
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 install-nvidia-drivers
 nvidia-driver-packages

@@ -9,7 +9,7 @@ Installation
 Placeholder for Subiquity docs
 :::{toctree}
 :hidden:
-:maxdepth: 2
+:titlesonly:
 
 :::
 

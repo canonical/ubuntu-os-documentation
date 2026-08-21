@@ -8,7 +8,7 @@ Accessibility
 # Hearing impairments
 
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 flash-the-screen-for-alert-sounds
 :::

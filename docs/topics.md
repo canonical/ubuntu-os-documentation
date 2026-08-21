@@ -17,7 +17,7 @@ In theory, I could also add the orphan configuration directly into _tags/tagsind
 -->
 
 ```{toctree}
-:maxdepth: 2
+:titlesonly:
 :titlesonly:
 
 _tags/tagsindex.md

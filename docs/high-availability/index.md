@@ -17,20 +17,22 @@ High Availability is a way to ensure minimal downtime if and when system failure
 
 ## Introduction
 
-* {ref}`Introduction to High Availability <introduction-to-high-availability>`
+```{toctree}
+:titlesonly:
+
+Introduction to High Availability <intro-to-high-availability>
+```
+
 
 ## Key concepts
 
-* {ref}`Pacemaker resource agents <pacemaker-resource-agents>`
-* {ref}`Pacemaker fence agents <pacemaker-fence-agents>`
-
 ```{toctree}
-:hidden:
+:titlesonly:
 
-Introduction to HA <intro-to-high-availability>
 Pacemaker resource agents <pacemaker-resource-agents>
 Pacemaker fence agents <pacemaker-fence-agents>
 ```
+
 
 ## `crmsh` migration
 
@@ -48,10 +50,8 @@ Migrate from crmsh to pcs <migrate-from-crmsh-to-pcs>
 
 Distributed Replicated Block Device (DRBD) mirrors block devices between multiple hosts. This guide shows how to install and configure a DRBD.
 
-* {ref}`Install a Distributed Replicated Block Device <install-drbd>`
-
 ```{toctree}
 :titlesonly:
 
-Distributed Replicated Block Device (DRBD) <install-drbd>
+Install a Distributed Replicated Block Device (DRBD) <install-drbd>
 ```

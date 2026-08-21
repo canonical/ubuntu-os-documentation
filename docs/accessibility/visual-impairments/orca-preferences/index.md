@@ -41,7 +41,7 @@ Orca preferences can be configured globally or on the application level. Applica
 ## General preferences and profiles
 
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 orca-preferences-general
 orca-preferences-profile
@@ -52,7 +52,7 @@ orca-preferences-profile
 Orca's keyboard shortcuts. 
 
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 orca-preferences-key-binding
 :::
@@ -62,7 +62,7 @@ orca-preferences-key-binding
 Configure the voice used by Orca, what gets spoken, and what gets spoken as you type.
  
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 orca-preferences-voice
 orca-preferences-speech
@@ -76,7 +76,7 @@ See also {ref}`add-dictionary-entries`.
 Configure Orca's braille display support.
  
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 orca-preferences-braille
 :::
@@ -85,7 +85,7 @@ orca-preferences-braille
 
 
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 orca-preferences-text-attributes
 orca-preferences-table-navigation
 orca-preferences-spellcheck
@@ -97,7 +97,7 @@ orca-preferences-spellcheck
 Configure how Orca behaves when providing access to instant messaging and internet relay chat clients. 
 
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 orca-preferences-chat
 :::

@@ -19,6 +19,20 @@ access-a-remote-desktop
 start-an-application-at-login
 keyboard-navigation-shortcuts
 what-is-the-menu-key
+```
+
+## GPU drivers
+
+```{toctree}
+:maxdepth: 1
+
 gpu-drivers/index
+```
+
+## Troubleshooting
+
+```{toctree}
+:maxdepth: 1
+
 troubleshoot/index
 ```

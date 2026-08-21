@@ -7,12 +7,36 @@ Virtualization
 # Virtualization and containers on Ubuntu
 
 :::{toctree}
-:maxdepth: 2
+:titlesonly:
 
 intro-to-virtualization
+:::
+
+
+## Virtual machines
+
+:::{toctree}
+:maxdepth: 1
+
 virtual-machines/index
-vm-tooling/index
+:::
+
+
+## Containers
+
+:::{toctree}
+:maxdepth: 1
+
 containers/index
+:::
+
+
+## VM tooling
+
+:::{toctree}
+:maxdepth: 1
+
+vm-tooling/index
 :::
 
 ## Virtual GPU
@@ -20,9 +44,7 @@ containers/index
 A virtual GPU (vGPU) partitions a physical GPU to enable GPU-accelerated workloads in virtualized environments.
 
 ```{toctree}
-:hidden:
+:titlesonly:
 
 vGPU with QEMU/KVM <gpu-virtualization-with-qemu-kvm>
 ```
-
-* {ref}`Virtual GPU (vGPU) with QEMU/KVM <gpu-virtualization-with-qemu-kvm>`

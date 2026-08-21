@@ -7,7 +7,7 @@ System management
 # Ubuntu releases and support
 
 :::{toctree}
-:maxdepth: 2
+:titlesonly:
 
 upgrade-ubuntu-desktop
 upgrade-ubuntu-server

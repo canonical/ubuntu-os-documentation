@@ -9,7 +9,7 @@ Installation
 
 :::{toctree}
 :hidden:
-:maxdepth: 2
+:titlesonly:
 
 hardware-backed-disk-encryption
 encrypt-your-disk-with-tpm

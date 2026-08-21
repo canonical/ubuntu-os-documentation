@@ -7,7 +7,7 @@ Security
 # WireGuard VPN
 
 :::{toctree}
-:maxdepth: 2
+:titlesonly:
 
 intro-to-wireguard-vpn
 peer-to-site
