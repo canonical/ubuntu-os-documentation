@@ -4,7 +4,9 @@ myst:
     description: Introduction to Kerberos network authentication protocol including KDC, principals, realms, and ticket-based authentication concepts.
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Authentication
 ```
 
 (intro-to-kerberos)=
