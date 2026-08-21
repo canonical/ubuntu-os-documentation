@@ -4,7 +4,9 @@ myst:
     description: Set up Ruby on Rails web framework on Ubuntu with Apache2 and MySQL for database-backed application development.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server
 ```
 
 (install-ruby-on-rails)=

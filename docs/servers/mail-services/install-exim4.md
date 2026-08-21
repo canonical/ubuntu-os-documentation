@@ -4,7 +4,9 @@ myst:
     description: Install and configure Exim4 mail transfer agent using the interactive dpkg-reconfigure wizard for email server setup on Ubuntu, using saslauthd or the exim4 user database.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server
 ```
 
 (install-exim4)=

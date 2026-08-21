@@ -4,7 +4,9 @@ myst:
     description: Install and configure Squid proxy server on Ubuntu for web traffic filtering, caching, and bandwidth optimization.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server
 ```
 
 (install-a-squid-server)=

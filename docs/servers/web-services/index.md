@@ -1,4 +1,6 @@
-```{tags} Index
+```{tags}
+Index,
+Server
 ```
 
 (explanation-web-services)=
@@ -11,7 +13,7 @@ Web servers are used to serve web pages when requested by client computers.
 ```{toctree}
 :titlesonly:
 
-intro-to-web-servers
+intro-to-web-services
 ```
 
 ## Key concepts

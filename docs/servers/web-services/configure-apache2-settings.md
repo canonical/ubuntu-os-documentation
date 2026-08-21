@@ -4,7 +4,9 @@ myst:
     description: Configure Apache2 virtual hosts and server directives to customize web server settings for single or multiple sites on Ubuntu.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server
 ```
 
 (configure-apache2-settings)=

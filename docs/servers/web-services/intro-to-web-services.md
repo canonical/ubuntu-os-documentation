@@ -4,10 +4,12 @@ myst:
     description: Introduction to web services on Ubuntu including Apache2, nginx, and proxy servers for hosting websites and web applications.
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Server
 ```
 
-(introduction-to-web-services)=
+(intro-to-web-services)=
 # Introduction to web services
 
 Web servers are used to serve web pages requested by client computers. Clients typically request and view web pages using web browser applications such as Firefox, Opera, Chromium, or Internet Explorer.

@@ -181,7 +181,7 @@ Features
 ### Services
 
 * **Web services:**
-  {ref}`introduction-to-web-services` •
+  {ref}`intro-to-web-services` •
   {ref}`about-web-servers` •
   {ref}`about-squid-proxy-servers` •
   {ref}`install-a-squid-server` •
