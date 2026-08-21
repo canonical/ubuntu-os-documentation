@@ -4,7 +4,11 @@ myst:
     description: Step-by-step interactive Ubuntu Server installation guide for IBM Z LPAR (s390x) using the live server installer with Hardware Management Console.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server,
+s390x,
+Installation
 ```
 
 (interactive-live-server-installation-on-ibm-z-lpar-s390x)=

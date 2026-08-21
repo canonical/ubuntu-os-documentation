@@ -1,4 +1,8 @@
-```{tags} Installation, Security, How-to guide
+```{tags}
+How-to,
+Desktop,
+Security,
+Installation
 ```
 
 (configure-hardware-backed-disk-encryption)=

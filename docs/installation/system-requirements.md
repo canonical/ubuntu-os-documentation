@@ -4,7 +4,10 @@ myst:
     description: "Minimum and suggested resource requirements for installing or deploying Ubuntu Server."
 ---
 
-```{tags} Reference
+```{tags}
+Reference,
+Server,
+Installation
 ```
 
 (system-requirements)=

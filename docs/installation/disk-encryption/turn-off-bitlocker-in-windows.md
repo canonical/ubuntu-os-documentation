@@ -1,4 +1,8 @@
-```{tags} Installation, Security, Windows, How-to guide
+```{tags}
+How-to,
+Windows,
+Security,
+Installation
 ```
 
 (turn-off-bitlocker-in-windows)=

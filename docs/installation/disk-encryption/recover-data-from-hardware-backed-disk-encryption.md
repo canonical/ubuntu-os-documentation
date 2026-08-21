@@ -1,4 +1,8 @@
-```{tags} Security, How-to guide
+```{tags}
+How-to,
+Desktop,
+Security,
+Installation
 ```
 
 (recover-data-from-hardware-backed-disk-encryption)=

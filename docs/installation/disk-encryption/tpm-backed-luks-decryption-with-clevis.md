@@ -4,7 +4,11 @@ myst:
     description: Learn how to integrate Clevis with Dracut for automated TPM-backed LUKS decryption on Ubuntu Server.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server,
+Security,
+Installation
 ```
 
 (tpm-backed-luks-decryption-with-clevis)=

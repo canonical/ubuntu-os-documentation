@@ -2,7 +2,10 @@
 sequential_nav: both
 ---
 
-```{tags} Introduction, Tutorial
+```{tags}
+Tutorial,
+Desktop,
+Installation
 ```
 
 (try-ubuntu-desktop)=

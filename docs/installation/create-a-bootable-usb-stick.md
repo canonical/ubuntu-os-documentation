@@ -1,4 +1,8 @@
-```{tags} Installation, Windows, macOS, How-to guide
+```{tags}
+How-to,
+Desktop,
+Server,
+Installation
 ```
 
 (create-a-bootable-usb-stick)=
