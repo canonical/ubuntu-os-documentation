@@ -1,4 +1,7 @@
-```{tags} Accessibility, Reference
+```{tags}
+Index,
+Desktop,
+Accessibility
 ```
 
 (at-spi-dbus-xml-interfaces)=
