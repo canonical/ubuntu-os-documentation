@@ -4,7 +4,9 @@ myst:
     description: Set up OpenVPN server on Ubuntu with PKI authentication to create secure SSL/TLS VPN connections for remote access.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Security
 ```
 
 (install-openvpn)=

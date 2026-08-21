@@ -4,11 +4,16 @@ myst:
     description: "Understand cryptographic algorithm selection for DNSSEC in BIND 9, including supported algorithms and security considerations."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Security,
+Cryptography,
+Networking
 ```
 
 (bind-9-dnssec-cryptography-selection)=
 # BIND 9 DNSSEC cryptography selection
+
 Domain Name System Security Extensions (DNSSEC), which provides a set of security features to {term}`DNS`, is a broad topic. In this article, we will briefly show DNSSEC validation happening on a `bind9` DNS server, and then introduce the topic of how we can disable certain cryptographic algorithms from being used in this validation.
 
 ## DNSSEC validation

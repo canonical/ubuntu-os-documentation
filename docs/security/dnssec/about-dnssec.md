@@ -4,7 +4,10 @@ myst:
     description: "Learn about DNS Security Extensions (DNSSEC) for securing DNS queries and protecting against DNS spoofing on Ubuntu Server."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Security,
+Networking,
 ```
 
 (about-dnssec)=

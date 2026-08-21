@@ -4,7 +4,11 @@ myst:
     description: "Learn about Network Security Services (NSS) cryptographic library configuration and usage on Ubuntu Server."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Security,
+Cryptography,
+Networking
 ```
 
 (network-security-services-nss)=

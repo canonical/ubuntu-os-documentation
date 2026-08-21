@@ -4,7 +4,10 @@ myst:
     description: "Learn how to troubleshoot TLS/SSL issues on Ubuntu Server, including certificate problems and connection errors."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Security,
+Cryptography
 ```
 
 (troubleshooting-tls-ssl)=

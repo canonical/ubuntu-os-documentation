@@ -4,7 +4,9 @@ myst:
     description: Route all internet traffic through WireGuard VPN for privacy on untrusted networks like airports, coffee shops, and public WiFi.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Security
 ```
 
 (vpn-as-the-default-gateway)=

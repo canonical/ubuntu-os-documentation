@@ -4,7 +4,9 @@ myst:
     description: Control WireGuard VPN interfaces with systemd, enable automatic startup, and manage VPN connections using systemctl commands.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Security
 ```
 
 (common-tasks-in-wireguard-vpn)=

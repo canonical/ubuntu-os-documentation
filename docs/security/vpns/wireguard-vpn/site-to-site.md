@@ -4,7 +4,9 @@ myst:
     description: Connect two distinct networks over the internet using site-to-site WireGuard VPN tunnel for secure inter-site communications.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Security
 ```
 
 (wireguard-vpn-site-to-site)=

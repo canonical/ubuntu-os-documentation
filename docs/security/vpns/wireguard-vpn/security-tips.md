@@ -4,7 +4,9 @@ myst:
     description: Security best practices for WireGuard VPN including bidirectional traffic considerations, firewall rules, and PreSharedKey configuration.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Security
 ```
 
 (security-tips-for-wireguard-vpn)=

@@ -4,7 +4,10 @@ myst:
     description: "Understand Java cryptography configuration on Ubuntu Server, including security policies and algorithm selection."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Security,
+Cryptography
 ```
 
 (java-cryptography-configuration)=

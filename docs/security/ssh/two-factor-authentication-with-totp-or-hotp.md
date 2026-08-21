@@ -4,7 +4,10 @@ myst:
     description: Implement TOTP/HOTP two-factor authentication on Ubuntu Server using time-based or HMAC-based one-time passwords with public keys.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Security,
+Authentication
 ```
 
 (two-factor-authentication-with-totp-or-hotp)=

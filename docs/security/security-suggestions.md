@@ -4,7 +4,9 @@ myst:
     description: "Understand security best practices and recommendations for hardening and protecting Ubuntu Server deployments."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Security
 ```
 
 (security-suggestions)=

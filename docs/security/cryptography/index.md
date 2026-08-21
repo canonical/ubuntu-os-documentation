@@ -1,4 +1,7 @@
-```{tags} Index
+```{tags}
+Index,
+Security,
+Cryptography
 ```
 
 (cryptography)=

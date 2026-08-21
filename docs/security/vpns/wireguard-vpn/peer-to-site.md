@@ -4,7 +4,9 @@ myst:
     description: Introduction to WireGuard peer-to-site VPN configuration for connecting single systems to remote networks securely over the internet.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Security
 ```
 
 (wireguard-vpn-peer-to-site)=
