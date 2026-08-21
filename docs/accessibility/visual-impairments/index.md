@@ -14,7 +14,7 @@ Orca is screen reading software suitable for vision impaired and blind users.
 Orca is an assistive technology for people with visual impairments. Using various combinations of speech synthesis and Braille, Orca helps provide access to applications and toolkits that support the assistive technology service provider interface (AT-SPI), e.g. the GNOME desktop.
 
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 get-started-with-the-screen-reader
 read-screen-aloud
@@ -29,7 +29,7 @@ orca-structural-navigation-commands
 ## Low vision
 
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 adjust-the-contrast
 change-text-size-on-the-screen

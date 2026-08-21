@@ -10,7 +10,7 @@ Accessibility
 ## Mouse movement
 
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 adjust-the-speed-of-the-mouse-and-touchpad
 click-and-move-the-mouse-pointer-using-the-keypad
@@ -19,7 +19,7 @@ click-and-move-the-mouse-pointer-using-the-keypad
 ## Clicking and dragging
 
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 adjust-the-double-click-speed
 simulate-a-right-mouse-click
@@ -29,7 +29,7 @@ simulate-clicking-by-hovering
 ## Keyboard use
 
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 navigate-the-interface-using-the-keyboard
 manage-repeated-key-presses

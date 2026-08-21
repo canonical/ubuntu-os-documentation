@@ -8,7 +8,7 @@ Software
 
 
 :::{toctree}
-:maxdepth: 2
+:titlesonly:
 
 automatic-updates
 snapshot-service

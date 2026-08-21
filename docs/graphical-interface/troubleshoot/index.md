@@ -10,7 +10,7 @@ These documents provide practical guides on troubleshooting and fixing common pr
 ## Hardware
 
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 bluetooth
 :::
@@ -19,7 +19,7 @@ bluetooth
 ## Screen reader
 
 :::{toctree}
-:maxdepth: 1
+:titlesonly:
 
 improve-screen-reader-usability
 :::

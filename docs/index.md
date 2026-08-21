@@ -10,7 +10,7 @@ Your feedback is incredibly valuable to us. If you find any issues while looking
 
 :::{toctree}
 :hidden:
-:maxdepth: 2
+:titlesonly:
 
 Installation </installation/index>
 Learn the command line </learn-cli/index>
@@ -36,7 +36,7 @@ Performance </performance/index>
 
 :::{toctree}
 :hidden:
-:maxdepth: 2
+:titlesonly:
 
 Contributing </contributing/index>
 :::
@@ -45,7 +45,7 @@ Contributing </contributing/index>
 :::{toctree}
 :caption: Content by topics
 :hidden:
-:maxdepth: 2
+:titlesonly:
 :titlesonly:
 _tags/tagsindex
 :::

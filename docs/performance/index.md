@@ -12,10 +12,29 @@ Performance
 (performance)=
 # Performance
 
-```{toctree}
-:hidden:
+
+## Observability
+
+:::{toctree}
+:maxdepth: 1
+
+observability/index
+:::
+
+
+## Optimization
+
+:::{toctree}
+:maxdepth: 1
 
 optimization/index
-observability/index
+:::
+
+
+## Debugging
+
+:::{toctree}
+:maxdepth: 1
+
 debugging/index
-```
+:::

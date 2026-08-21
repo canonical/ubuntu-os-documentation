@@ -7,7 +7,7 @@ Software
 # Software packages
 
 :::{toctree}
-:maxdepth: 2
+:titlesonly:
 
 snap-and-deb-packages
 package-management

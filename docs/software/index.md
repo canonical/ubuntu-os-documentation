@@ -8,9 +8,24 @@ Software
 
 
 :::{toctree}
-:maxdepth: 2
+:maxdepth: 1
 
 packages/index
+:::
+
+
+## Configuration and sources
+
+:::{toctree}
+:maxdepth: 1
+
 configuration-and-sources/index
+:::
+
+## Software and system updates
+
+:::{toctree}
+:maxdepth: 1
+
 updates/index
 :::

@@ -7,7 +7,7 @@ Software
 # Configuring your software
 
 :::{toctree}
-:maxdepth: 2
+:titlesonly:
 
 config-managers
 changing-package-files

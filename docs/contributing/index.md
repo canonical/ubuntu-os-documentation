@@ -92,7 +92,7 @@ Lastly, we would like to thank you for spending your time to help make the Ubunt
 Check out what {ref}`our contributors <contributors>` have been working on!
 
 ```{toctree}
-:maxdepth: 1
+:titlesonly:
 :hidden:
 
 self
