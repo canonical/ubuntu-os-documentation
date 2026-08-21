@@ -4,7 +4,9 @@ myst:
     description: Configure timedatectl and timesyncd for time synchronization on Ubuntu as an alternative to chrony for network time protocol services.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Networking
 ```
 
 (timedatectl-and-timesyncd)=

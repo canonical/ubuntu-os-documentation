@@ -4,7 +4,10 @@ myst:
     description: Install and configure Open vSwitch with DPDK support on Ubuntu for high-performance networking with libvirt and qemu-kvm integration.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Networking,
+Performance
 ```
 
 (dpdk-with-open-vswitch)=
