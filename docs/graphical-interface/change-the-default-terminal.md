@@ -1,4 +1,7 @@
-```{tags} Customization, How-to guide
+```{tags}
+How-to,
+Desktop,
+Server
 ```
 
 (change-the-default-terminal)=

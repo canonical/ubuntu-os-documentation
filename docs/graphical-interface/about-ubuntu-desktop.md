@@ -1,4 +1,6 @@
-```{tags} Explanation
+```{tags}
+Explanation,
+Desktop
 ```
 
 (about-ubuntu-desktop)=

@@ -1,4 +1,6 @@
-```{tags} Accessibility, How-to guide
+```{tags}
+How-to,
+Desktop
 ```
 
 (improve-screen-reader-usability)=

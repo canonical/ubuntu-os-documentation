@@ -1,3 +1,9 @@
+```{tags}
+Index,
+Desktop,
+Server
+```
+
 (gpu-drivers)=
 # GPU drivers
 

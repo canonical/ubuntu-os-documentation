@@ -1,4 +1,6 @@
-```{tags} Keyboard, Explanation
+```{tags}
+Explanation,
+Desktop
 ```
 
 (what-is-the-menu-key)=
