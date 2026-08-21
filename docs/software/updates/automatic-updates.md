@@ -1,10 +1,14 @@
 ---
 myst:
   html_meta:
-    description: Configure automatic security updates on Ubuntu Server with unattended-upgrades including reboot options, update sources, and blocking specific packages.
+    description: Configure automatic security updates on Ubuntu with unattended-upgrades including reboot options, update sources, and blocking specific packages.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Desktop,
+Server,
+Software
 ```
 
 (automatic-updates)=

@@ -1,4 +1,7 @@
-```{tags} Software, How-to guide
+```{tags}
+How-to,
+Desktop,
+Software
 ```
 
 (install-an-application)=

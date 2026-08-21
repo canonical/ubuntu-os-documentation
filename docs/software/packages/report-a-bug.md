@@ -4,7 +4,10 @@ myst:
     description: Report bugs in Ubuntu Server using apport-cli to file detailed bug reports on Launchpad with system information.
 ---
 
-```{tags} How-to guide
+```{tags}
+How-to,
+Server,
+Software
 ```
 
 (report-a-bug)=

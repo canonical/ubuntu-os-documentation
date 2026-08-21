@@ -4,7 +4,10 @@ myst:
     description: "Understand configuration management tools like Ansible and Puppet, for automating Ubuntu Server configuration and deployment."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Server,
+Software
 ```
 
 (config-managers)=

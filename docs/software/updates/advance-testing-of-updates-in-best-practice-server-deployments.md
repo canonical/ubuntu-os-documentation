@@ -4,7 +4,10 @@ myst:
     description: "Understand strategies for testing Ubuntu Server proposed updates in advance using best practices for enterprise deployment environments."
 ---
 
-```{tags} Explanation
+```{tags}
+Explanation,
+Server,
+Software
 ```
 
 (advance-testing-of-updates-in-best-practice-server-deployments)=
