@@ -15,8 +15,6 @@ install-ubuntu-desktop
 install-ubuntu-server
 attach-your-ubuntu-pro-subscription
 system-requirements
-intel-rst-during-ubuntu-installation
-reconfigure-windows-to-use-ahci
 :::
 
 ## Disk encryption
@@ -42,4 +40,12 @@ autoinstallation/index
 :titlesonly:
 
 advanced-installation/index
+:::
+
+## Dual boot
+
+:::{toctree}
+:titlesonly:
+
+dual-boot/index
 :::

@@ -79,7 +79,6 @@ You can run Ubuntu on your existing system without installing anything - try the
 * **Dual-booting:**
   {ref}`Bitlocker and Windows <bitlocker-during-ubuntu-installation>` •
   {ref}`Reconfigure Windows to use AHCI <reconfigure-windows-to-use-ahci>`
-* **Other installation concerns:**
   {ref}`Intel RST <intel-rst-during-ubuntu-installation>`
 
 
