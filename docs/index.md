@@ -120,6 +120,11 @@ TODO:
   {ref}`keyboard-navigation-shortcuts` •
   {ref}`cli-cheatsheet`
 * **Accessibility:**
+  {ref}`visual-impairments` •
+  {ref}`hearing-impairments` •
+  {ref}`mobility-impairments` •
+  {ref}`accessibility-stack` •
+  {ref}`at-spi-dbus-xml-interfaces`
 * **Graphical interface:**
   {ref}`about-ubuntu-desktop` •
   {ref}`record-the-screen` •
