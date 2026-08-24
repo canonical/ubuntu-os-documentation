@@ -115,16 +115,6 @@ TODO:
 
 ### Getting started with Ubuntu
 
-* **Key resources:**
-  {ref}`glossary` •
-  {ref}`keyboard-navigation-shortcuts` •
-  {ref}`cli-cheatsheet`
-* **Accessibility:**
-  {ref}`visual-impairments` •
-  {ref}`hearing-impairments` •
-  {ref}`mobility-impairments` •
-  {ref}`accessibility-stack` •
-  {ref}`at-spi-dbus-xml-interfaces`
 * **Graphical interface:**
   {ref}`about-ubuntu-desktop` •
   {ref}`record-the-screen` •
@@ -134,12 +124,22 @@ TODO:
   {ref}`troubleshooting`
 * **Command line interface:**
   {ref}`welcome-to-the-terminal` •
+  {ref}`why-we-use-the-terminal-on-linux` •
   {ref}`cli-in-depth` •
   {ref}`the-linux-command-line-for-beginners` •
 * **Terminals:**
-  {ref}`why-we-use-the-terminal-on-linux` •
   {ref}`change-the-default-terminal` •
   {ref}`terminal-multiplexers`
+* **Accessibility:**
+  {ref}`visual-impairments` •
+  {ref}`hearing-impairments` •
+  {ref}`mobility-impairments` •
+  {ref}`accessibility-stack` •
+  {ref}`at-spi-dbus-xml-interfaces`
+* **Key references:**
+  {ref}`glossary` •
+  {ref}`keyboard-navigation-shortcuts` •
+  {ref}`cli-cheatsheet`
 
 <!-- TODO:
 * Switching to Ubuntu from other systems: Windows • Macintosh • RedHat • etc
