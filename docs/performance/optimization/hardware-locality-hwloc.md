@@ -9,8 +9,8 @@ Explanation,
 Performance
 ```
 
-(perf-tune-hwloc)=
-# hwloc
+(hardware-locality-hwloc)=
+# Hardware Locality (hwloc)
 
 :::{note}
 System tuning tools are either about better understanding the system's

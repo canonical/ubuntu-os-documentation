@@ -9,7 +9,7 @@ Explanation,
 Performance
 ```
 
-(perf-tune-cpupower)=
+(the-cpupower-tool)=
 # The cpupower tool
 
 :::{note}
@@ -20,7 +20,7 @@ some generally applicable considerations about that.
 :::
 
 This page is about the `cpupower` tool, which can be handy to inspect and manage
-the CPU power settings. This is mostly controlled via {ref}`perf-p-states`
+the CPU power settings. This is mostly controlled via {ref}`cpu-power-states`
 which are important to be understood before taking action.
 
 ## Monitor CPU frequency

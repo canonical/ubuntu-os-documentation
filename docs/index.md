@@ -393,11 +393,11 @@ Quality
 ### Performance
 
 * **Optimization:**
-  {ref}`perf-pgo` •
-  {ref}`perf-tune-hwloc` •
-  {ref}`perf-p-states` •
-  {ref}`perf-tune-cpupower` •
-  {ref}`perf-tune-tuned`
+  {ref}`profile-guided-optimization` •
+  {ref}`hardware-locality-hwloc` •
+  {ref}`cpu-power-states` •
+  {ref}`the-cpupower-tool` •
+  {ref}`tuned-profiles`
 * **Observability:**
   {ref}`set-up-your-lma-stack` •
   {ref}`install-logwatch` •

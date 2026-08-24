@@ -9,7 +9,7 @@ Explanation,
 Performance
 ```
 
-(perf-p-states)=
+(cpu-power-states)=
 # CPU Power states
 
 :::{note}

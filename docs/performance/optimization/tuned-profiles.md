@@ -9,8 +9,8 @@ Explanation,
 Performance
 ```
 
-(perf-tune-tuned)=
-# TuneD
+(tuned-profiles)=
+# TuneD profiles
 
 :::{note}
 System tuning tools are either about better understanding the system's

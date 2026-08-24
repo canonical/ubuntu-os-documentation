@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: "Understand Profile-Guided Optimization (PGO) for improving application performance on Ubuntu Server through profiling-based compilation."
+    description: "Understand Profile-guided optimization (PGO) for improving application performance on Ubuntu Server through profiling-based compilation."
 ---
 
 ```{tags}
@@ -9,9 +9,8 @@ Explanation,
 Performance
 ```
 
-(perf-pgo)=
-
-# Profile-Guided Optimization
+(profile-guided-optimization)=
+# Profile-guided optimization
 
 [Profile-guided optimization](https://en.wikipedia.org/wiki/Profile-guided_optimization) (PGO) or feedback-driven optimization (FDO) are synonyms for the same concept.  The idea is that a binary is compiled with built-in instrumentation which, when executed, will generate a profile.  This profile can be used as input for the compiler in a subsequent build of the same binary, and it will serve as a guide for further optimizations.
 
