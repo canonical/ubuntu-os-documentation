@@ -1,7 +1,3 @@
----
-relatedlinks: "[Extra &#32 software &#32 - &#32 Ubuntu &#32 Server &#32 documentation](https://ubuntu.com/server/docs/how-to/software/package-management/#extra-repositories), https://ubuntu.com/server/docs/explanation/software/third-party-repository-usage/"
----
-
 <!--
 Previously linked: https://help.ubuntu.com/community/Repositories/Ubuntu, https://help.ubuntu.com/community/Repositories/CommandLine
 -->
@@ -115,3 +111,9 @@ Before you enable a third-party repository, we recommend that you check if the s
 1. Close the Software & Updates window. App Center will then check your software sources for new software.
 
 1. Check if the repository provides a signing key (GPG key) to be able to verify downloaded packages. Follow possible instructions on how to download and install the signing key.
+
+
+## Further reading
+
+* {ref}`Extra software <package-management>`
+* {ref}`third-party-repository-usage`

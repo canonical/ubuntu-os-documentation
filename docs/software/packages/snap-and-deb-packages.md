@@ -1,7 +1,3 @@
----
-relatedlinks: "[Get &#32; started &#32; with &#32; snaps](https://snapcraft.io/docs/tutorials/get-started/), [Install &#32; and &#32; manage &#32; deb &#32; packages](https://ubuntu.com/server/docs/how-to/software/package-management/)"
----
-
 ```{tags}
 Explanation,
 Desktop,
@@ -148,3 +144,9 @@ Package managers
 If an app is available both as a snap and a deb, we generally recommend installing the snap version, especially if the app comes from a third-party developer.
 
 The snap usually provides a more recent version of the app and ensures stronger security.
+
+
+## Further reading
+
+* [Get started with snaps](https://snapcraft.io/docs/tutorials/get-started/)
+* {ref}`Install and manage deb packages <package-management>`
