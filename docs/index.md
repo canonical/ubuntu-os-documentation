@@ -77,9 +77,10 @@ You can run Ubuntu on your existing system without installing anything - try the
   {ref}`hardware-backed-disk-encryption` •
   {ref}`tpm-backed-luks-decryption-with-clevis`
 * **Dual-booting:**
-  {ref}`Bitlocker and Windows <bitlocker-during-ubuntu-installation>` •
+  {ref}`BitLocker and Windows <bitlocker-during-ubuntu-installation>` •
+  {ref}`Turn off BitLocker <turn-off-bitlocker-in-windows>` •
+  {ref}`Intel RST <intel-rst-during-ubuntu-installation>` •
   {ref}`Reconfigure Windows to use AHCI <reconfigure-windows-to-use-ahci>`
-  {ref}`Intel RST <intel-rst-during-ubuntu-installation>`
 
 
 ### Advanced installation and options
