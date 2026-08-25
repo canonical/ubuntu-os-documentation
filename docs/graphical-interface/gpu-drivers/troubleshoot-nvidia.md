@@ -1,7 +1,8 @@
 ```{tags}
 How-to,
 Desktop,
-Server
+Server,
+Graphics
 ```
 
 (troubleshoot-your-nvidia-gpu-and-drivers)=
