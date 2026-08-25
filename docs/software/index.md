@@ -10,6 +10,7 @@ Software
 :::{toctree}
 :maxdepth: 1
 
+Tutorial <managing-software>
 packages/index
 :::
 

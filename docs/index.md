@@ -40,6 +40,7 @@ Performance </performance/index>
 :hidden:
 :titlesonly:
 
+glossary
 Contributing </contributing/index>
 :::
 
@@ -125,32 +126,15 @@ TODO:
   {ref}`Non-interactive IBM Z LPAR autoinstall (s390x) <non-interactive-ibm-z-lpar-autoinstall-s390x>`
 
 
-### Getting started with Ubuntu
+### Learn the command line
 
-* **Graphical interface:**
-  {ref}`about-ubuntu-desktop` •
-  {ref}`record-the-screen` •
-  {ref}`share-your-desktop-remotely` •
-  {ref}`access-a-remote-desktop` •
-  {ref}`start-an-application-at-login` •
-  {ref}`troubleshooting`
-* **Command line interface:**
+* **Getting started:**
   {ref}`welcome-to-the-terminal` •
   {ref}`why-we-use-the-terminal-on-linux` •
+  {ref}`the-linux-command-line-for-beginners`
+* **Going further:**
   {ref}`cli-in-depth` •
-  {ref}`the-linux-command-line-for-beginners` •
-* **Terminals:**
-  {ref}`change-the-default-terminal` •
-  {ref}`terminal-multiplexers`
-* **Accessibility:**
-  {ref}`visual-impairments` •
-  {ref}`hearing-impairments` •
-  {ref}`mobility-impairments` •
-  {ref}`accessibility-stack` •
-  {ref}`at-spi-dbus-xml-interfaces`
-* **Key references:**
-  {ref}`glossary` •
-  {ref}`keyboard-navigation-shortcuts` •
+  {ref}`terminal-multiplexers` •
   {ref}`cli-cheatsheet`
 
 <!-- TODO:
@@ -160,6 +144,24 @@ TODO:
 <!--
 Essential layers
 ------------------>
+
+### Graphical interface
+
+* **Graphical interface:**
+  {ref}`about-ubuntu-desktop` •
+  {ref}`record-the-screen` •
+  {ref}`share-your-desktop-remotely` •
+  {ref}`access-a-remote-desktop` •
+  {ref}`start-an-application-at-login` •
+  {ref}`change-the-default-terminal` •
+  {ref}`keyboard-navigation-shortcuts` •
+  {ref}`troubleshooting`
+* **Accessibility:**
+  {ref}`visual-impairments` •
+  {ref}`hearing-impairments` •
+  {ref}`mobility-impairments` •
+  {ref}`accessibility-stack` •
+  {ref}`at-spi-dbus-xml-interfaces`
 
 ### Software management
 
