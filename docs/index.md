@@ -103,7 +103,7 @@ TODO: placeholder for Subiquity docs
   [Autoinstall quickstart](https://canonical-subiquity.readthedocs-hosted.com/en/latest/howto/autoinstall-quickstart.html) •
   [Autoinstall quickstart on s390x](https://canonical-subiquity.readthedocs-hosted.com/en/latest/howto/autoinstall-quickstart-s390x.html)
 
-#### Netboot installation
+#### Advanced installation
 
 <!--
 TODO:
