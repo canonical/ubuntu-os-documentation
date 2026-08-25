@@ -10,7 +10,6 @@ Installation
 :titlesonly:
 
 create-a-bootable-usb-stick
-try-ubuntu-desktop
 install-ubuntu-desktop
 install-ubuntu-server
 attach-your-ubuntu-pro-subscription
@@ -25,6 +24,13 @@ system-requirements
 disk-encryption/index
 :::
 
+## Dual boot
+
+:::{toctree}
+:titlesonly:
+
+dual-boot/index
+:::
 
 ## Autoinstallation
 
@@ -40,12 +46,4 @@ autoinstallation/index
 :titlesonly:
 
 advanced-installation/index
-:::
-
-## Dual boot
-
-:::{toctree}
-:titlesonly:
-
-dual-boot/index
 :::
