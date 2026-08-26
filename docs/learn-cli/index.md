@@ -17,6 +17,4 @@ the-linux-command-line-for-beginners
 cli-in-depth
 cli-cheatsheet
 terminal-multiplexers
-managing-software
-glossary
 ```

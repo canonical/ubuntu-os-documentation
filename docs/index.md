@@ -12,6 +12,8 @@ Your feedback is incredibly valuable to us. If you find any issues while looking
 :hidden:
 :titlesonly:
 
+Try Ubuntu </installation/try-ubuntu-desktop>
+
 Installation </installation/index>
 Learn the command line </learn-cli/index>
 
@@ -38,6 +40,7 @@ Performance </performance/index>
 :hidden:
 :titlesonly:
 
+glossary
 Contributing </contributing/index>
 :::
 
@@ -59,82 +62,80 @@ Point of entry
 
 ### Try Ubuntu
 
-You can run Ubuntu on your existing system without installing anything - try the {ref}`Ubuntu live system <try-ubuntu-desktop>`
+You can run Ubuntu on your existing system without installing anything: try the {ref}`Ubuntu live system <try-ubuntu-desktop>`.
 
-### Standard installation
+### Installation
 
-* **Installation:** <!-- TODO: {ref}`Overview of options -->
+* **Basic installation:** <!-- TODO: {ref}`Overview of options -->
   {ref}`create-a-bootable-usb-stick` •
   {ref}`install-ubuntu-desktop` •
   {ref}`install-ubuntu-server` •
   {ref}`attach-your-ubuntu-pro-subscription` •
   {ref}`system-requirements`
 * **Disk encryption:**
+  {ref}`hardware-backed-disk-encryption` •
   {ref}`encrypt-your-disk-with-tpm` •
   {ref}`configure-hardware-backed-disk-encryption` •
-  {ref}`recover-data-from-hardware-backed-disk-encryption` •
   {ref}`hardware-backed-disk-encryption-requirements` •
-  {ref}`hardware-backed-disk-encryption` •
+  {ref}`recover-data-from-hardware-backed-disk-encryption` •
   {ref}`tpm-backed-luks-decryption-with-clevis`
 * **Dual-booting:**
-  {ref}`Bitlocker and Windows <bitlocker-during-ubuntu-installation>` •
+  {ref}`BitLocker and Windows <bitlocker-during-ubuntu-installation>` •
+  {ref}`Turn off BitLocker <turn-off-bitlocker-in-windows>` •
+  {ref}`Intel RST <intel-rst-during-ubuntu-installation>` •
   {ref}`Reconfigure Windows to use AHCI <reconfigure-windows-to-use-ahci>`
-* **Other installation concerns:**
-  {ref}`Intel RST <intel-rst-during-ubuntu-installation>`
 
-
-### Advanced installation and options
 
 <!--
+#### Installation styles
+
 TODO:
 * **Installation styles:** overview
 -->
+
+#### Automatic installation
+
 <!--
 TODO: placeholder for Subiquity docs
-* **Automatic installation:** 
 -->
+* **Introduction:**
+  [Introduction to Automated Server installer](https://canonical-subiquity.readthedocs-hosted.com/en/latest/intro-to-autoinstall.html)
+* **Quickstart:**
+  [Autoinstall quickstart](https://canonical-subiquity.readthedocs-hosted.com/en/latest/howto/autoinstall-quickstart.html) •
+  [Autoinstall quickstart on s390x](https://canonical-subiquity.readthedocs-hosted.com/en/latest/howto/autoinstall-quickstart-s390x.html)
+
+#### Advanced installation
+
 <!--
 TODO:
 * **Netboot: overview •
 -->
-* **Advanced install:**
-  * **AMD:**
-    {ref}`amd64 netboot install <how-to-netboot-the-server-installer-on-amd64>`
-  * **ARM:**
-    {ref}`arm64 netboot install <netboot-the-server-installer-via-uefi-pxe-on-arm-aarch64-arm64-and-x86-64-amd64>` •
-    {ref}`choosing-between-the-arm64-and-arm64-largemem-installer-options`
-  * **ppc64el:**
-    {ref}`ppc64el netboot install <netboot-the-live-server-installer-on-ibm-power-ppc64el-with-petitboot>` •
-    {ref}`Virtual CD-ROM and Petitboot install on ppc64el <how-to-start-a-live-server-installation-on-ibm-power-ppc64el-with-a-virtual-cd-rom-and-petitboot>`
-  * **s390x:**
-    {ref}`s390x install via z/VM <interactive-live-server-installation-on-ibm-z-vm-s390x>` •
-    {ref}`Non-interactive IBM z/VM autoinstall (s390x) <non-interactive-ibm-z-vm-autoinstall-s390x>` •
-    {ref}`s390x install via LPAR <interactive-live-server-installation-on-ibm-z-lpar-s390x>` •
-    {ref}`Non-interactive IBM Z LPAR autoinstall (s390x) <non-interactive-ibm-z-lpar-autoinstall-s390x>`
+
+* **AMD:**
+  {ref}`amd64 netboot install <how-to-netboot-the-server-installer-on-amd64>`
+* **ARM:**
+  {ref}`arm64 netboot install <netboot-the-server-installer-via-uefi-pxe-on-arm-aarch64-arm64-and-x86-64-amd64>` •
+  {ref}`choosing-between-the-arm64-and-arm64-largemem-installer-options`
+* **ppc64el:**
+  {ref}`ppc64el netboot install <netboot-the-live-server-installer-on-ibm-power-ppc64el-with-petitboot>` •
+  {ref}`Virtual CD-ROM and Petitboot install on ppc64el <how-to-start-a-live-server-installation-on-ibm-power-ppc64el-with-a-virtual-cd-rom-and-petitboot>`
+* **s390x:**
+  {ref}`s390x install via z/VM <interactive-live-server-installation-on-ibm-z-vm-s390x>` •
+  {ref}`Non-interactive IBM z/VM autoinstall (s390x) <non-interactive-ibm-z-vm-autoinstall-s390x>` •
+  {ref}`s390x install via LPAR <interactive-live-server-installation-on-ibm-z-lpar-s390x>` •
+  {ref}`Non-interactive IBM Z LPAR autoinstall (s390x) <non-interactive-ibm-z-lpar-autoinstall-s390x>`
 
 
-### Getting started with Ubuntu
+### Learn the command line
 
-* **Key resources:**
-  {ref}`glossary` •
-  {ref}`keyboard-navigation-shortcuts` •
-  {ref}`cli-cheatsheet`
-* **Accessibility:**
-* **Graphical interface:**
-  {ref}`about-ubuntu-desktop` •
-  {ref}`record-the-screen` •
-  {ref}`share-your-desktop-remotely` •
-  {ref}`access-a-remote-desktop` •
-  {ref}`start-an-application-at-login` •
-  {ref}`troubleshooting`
-* **Command line interface:**
+* **Getting started:**
   {ref}`welcome-to-the-terminal` •
-  {ref}`cli-in-depth` •
-  {ref}`the-linux-command-line-for-beginners` •
-* **Terminals:**
   {ref}`why-we-use-the-terminal-on-linux` •
-  {ref}`change-the-default-terminal` •
-  {ref}`terminal-multiplexers`
+  {ref}`the-linux-command-line-for-beginners`
+* **Going further:**
+  {ref}`cli-in-depth` •
+  {ref}`terminal-multiplexers` •
+  {ref}`cli-cheatsheet`
 
 <!-- TODO:
 * Switching to Ubuntu from other systems: Windows • Macintosh • RedHat • etc
@@ -143,6 +144,24 @@ TODO:
 <!--
 Essential layers
 ------------------>
+
+### Graphical interface
+
+* **Graphical interface:**
+  {ref}`about-ubuntu-desktop` •
+  {ref}`record-the-screen` •
+  {ref}`share-your-desktop-remotely` •
+  {ref}`access-a-remote-desktop` •
+  {ref}`start-an-application-at-login` •
+  {ref}`change-the-default-terminal` •
+  {ref}`keyboard-navigation-shortcuts` •
+  {ref}`troubleshooting`
+* **Accessibility:**
+  {ref}`visual-impairments` •
+  {ref}`hearing-impairments` •
+  {ref}`mobility-impairments` •
+  {ref}`accessibility-stack` •
+  {ref}`at-spi-dbus-xml-interfaces`
 
 ### Software management
 

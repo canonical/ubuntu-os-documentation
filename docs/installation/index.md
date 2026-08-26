@@ -10,13 +10,10 @@ Installation
 :titlesonly:
 
 create-a-bootable-usb-stick
-try-ubuntu-desktop
 install-ubuntu-desktop
 install-ubuntu-server
 attach-your-ubuntu-pro-subscription
 system-requirements
-intel-rst-during-ubuntu-installation
-reconfigure-windows-to-use-ahci
 :::
 
 ## Disk encryption
@@ -27,6 +24,13 @@ reconfigure-windows-to-use-ahci
 disk-encryption/index
 :::
 
+## Dual boot
+
+:::{toctree}
+:titlesonly:
+
+dual-boot/index
+:::
 
 ## Autoinstallation
 
