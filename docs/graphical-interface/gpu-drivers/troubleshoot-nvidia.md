@@ -1,7 +1,14 @@
+---
+myst:
+  html_meta:
+    description: Monitor the state and utilization of your NVIDIA drivers on Ubuntu and resolve common driver issues.
+---
+
 ```{tags}
 How-to,
 Desktop,
-Server
+Server,
+Graphics
 ```
 
 (troubleshoot-your-nvidia-gpu-and-drivers)=
