@@ -312,6 +312,7 @@ Percona's
 performant
 Petitboot
 photophobia
+PIDs
 pingable
 plantuml
 Pluggable
