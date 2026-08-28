@@ -62,7 +62,7 @@ Point of entry
 
 ### Try Ubuntu
 
-You can run Ubuntu on your existing system without installing anything: try the {ref}`Ubuntu live system <try-ubuntu-desktop>`.
+* **{ref}`The Ubuntu live system <try-ubuntu-desktop>`** enables you to run Ubuntu on your existing system without installing anything.
 
 ### Installation
 
