@@ -45,4 +45,3 @@ dbus/index
 ## Additional resources
 
 * {ref}`what-is-the-menu-key`
-* {ref}`accessibility-stack`

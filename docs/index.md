@@ -158,12 +158,6 @@ Essential layers
   {ref}`change-the-default-terminal` •
   {ref}`keyboard-navigation-shortcuts` •
   {ref}`troubleshooting`
-* **Accessibility:**
-  {ref}`visual-impairments` •
-  {ref}`hearing-impairments` •
-  {ref}`mobility-impairments` •
-  {ref}`accessibility-stack` •
-  {ref}`at-spi-dbus-xml-interfaces`
 
 ### Software management
 
@@ -353,6 +347,54 @@ Resources and interfaces
 <!--
 Quality
 --------->
+
+### Accessibility
+
+#### Visual impairments
+
+* **Blindness:**
+  {ref}`get-started-with-the-screen-reader` •
+  {ref}`read-screen-aloud` •
+  {ref}`read-screen-in-braille` •
+  {ref}`navigate-the-screen-using-the-screen-reader` •
+  {ref}`read-documents-and-web-pages-using-the-screen-reader` •
+  {ref}`add-dictionary-entries` •
+  {ref}`orca-preferences` •
+  {ref}`orca-structural-navigation-commands`
+
+* **Low vision:**
+  {ref}`adjust-the-contrast` •
+  {ref}`change-text-size-on-the-screen` •
+  {ref}`magnify-a-screen-area` •
+  {ref}`make-the-keyboard-cursor-blink`
+
+#### Hearing impairments
+
+* **Alerts:**
+  {ref}`flash-the-screen-for-alert-sounds`
+
+#### Mobility impairments
+
+* **Mouse movement:**
+  {ref}`adjust-the-speed-of-the-mouse-and-touchpad` •
+  {ref}`click-and-move-the-mouse-pointer-using-the-keypad`
+
+* **Clicking and dragging:**
+  {ref}`adjust-the-double-click-speed` •
+  {ref}`simulate-a-right-mouse-click` •
+  {ref}`simulate-clicking-by-hovering`
+
+* **Keyboard use:**
+  {ref}`navigate-the-interface-using-the-keyboard` •
+  {ref}`manage-repeated-key-presses` •
+  {ref}`turn-on-bounce-keys` •
+  {ref}`turn-on-slow-keys` •
+  {ref}`turn-on-sticky-keys` •
+  {ref}`use-an-on-screen-keyboard`
+
+* **Development reference:**
+  {ref}`accessibility-stack` •
+  {ref}`at-spi-dbus-xml-interfaces`
 
 ### Security
 
