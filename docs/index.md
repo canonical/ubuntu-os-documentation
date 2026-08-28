@@ -218,17 +218,6 @@ Essential layers
   {ref}`configuring-multipath` •
   {ref}`multipath-configuration-examples` •
   {ref}`common-multipath-tasks-and-procedures`
-* **OpenLDAP:**
-  {ref}`intro-to-openldap` •
-  {ref}`install-openldap` •
-  {ref}`ldap-access-control` •
-  {ref}`ldap-replication` •
-  {ref}`ldap-users-and-groups` •
-  {ref}`ldap-and-tls` •
-  {ref}`ldap-backup-and-restore` •
-  {ref}`ldap-saslauthd-authentication-intro` •
-  {ref}`ldap-saslauthd-kerberos` •
-  {ref}`ldap-client`
 * **Databases:**
   {ref}`introduction-to-databases` •
   {ref}`install-mysql` •
@@ -333,6 +322,17 @@ Resources and interfaces
   {ref}`smart-card-authentication-with-ssh` •
   {ref}`log-in-using-a-smart-card` •
   {ref}`enable-smart-cards-in-snapped-browsers`
+* **OpenLDAP:**
+  {ref}`intro-to-openldap` •
+  {ref}`install-openldap` •
+  {ref}`ldap-access-control` •
+  {ref}`ldap-replication` •
+  {ref}`ldap-users-and-groups` •
+  {ref}`ldap-and-tls` •
+  {ref}`ldap-backup-and-restore` •
+  {ref}`ldap-saslauthd-authentication-intro` •
+  {ref}`ldap-saslauthd-kerberos` •
+  {ref}`ldap-client`
 * **Network user authentication:**
   {ref}`intro-to-sssd` •
   {ref}`sssd-with-active-directory` •
