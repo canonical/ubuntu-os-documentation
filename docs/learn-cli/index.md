@@ -15,6 +15,7 @@ welcome-to-the-terminal
 why-we-use-the-terminal-on-linux
 the-linux-command-line-for-beginners
 cli-in-depth
+process-management
 cli-cheatsheet
 terminal-multiplexers
 ```
