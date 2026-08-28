@@ -166,7 +166,8 @@ Essential layers
 
 ### Software management
 
-* {ref}`Managing software tutorial <managing-software>`
+* **Introduction:**
+  {ref}`Managing software tutorial <managing-software>`
 * **Packages:**
   {ref}`snap-and-deb-packages` •
   {ref}`package-management` •
@@ -211,7 +212,8 @@ Essential layers
 
 ### Storage
 
-* {ref}`about-lvm` •
+* **Introduction:**
+  {ref}`about-lvm` •
   {ref}`manage-logical-volumes` •
   {ref}`iscsi-initiator-or-client`
 * **Multipath:**
@@ -233,7 +235,8 @@ Essential layers
 
 ### Networking
 
-* {ref}`intro-to-networking` •
+* **Introduction:**
+  {ref}`intro-to-networking` •
   {ref}`networking-key-concepts` •
   {ref}`about-netplan` •
   {ref}`configuring-networks`
@@ -292,7 +295,8 @@ Features
 
 ### Virtualization and containers in Ubuntu
 
-* {ref}`intro-to-virtualization`
+* **Introduction:**
+  {ref}`intro-to-virtualization`
 * **Virtual machines:**
   {ref}`vm-tools-in-the-ubuntu-space` •
   {ref}`multipass` •
@@ -404,7 +408,8 @@ Quality
 
 ### Security
 
-* {ref}`intro-to-security` •
+* **Introduction:**
+  {ref}`intro-to-security` •
   {ref}`security-suggestions` •
   {ref}`apparmor` •
   {ref}`firewalls` •
