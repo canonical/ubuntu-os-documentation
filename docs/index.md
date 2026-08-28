@@ -149,15 +149,21 @@ Essential layers
 
 ### Graphical interface
 
-* **Graphical interface:**
-  {ref}`about-ubuntu-desktop` •
+* **Introduction:**
+  {ref}`about-ubuntu-desktop`
+* **Desktop navigation:**
+  {ref}`keyboard-navigation-shortcuts` •
+  {ref}`what-is-the-menu-key`
+* **Screen sharing and recording:**
   {ref}`record-the-screen` •
   {ref}`share-your-desktop-remotely` •
-  {ref}`access-a-remote-desktop` •
+  {ref}`access-a-remote-desktop`
+* **Configuration:**
   {ref}`start-an-application-at-login` •
   {ref}`change-the-default-terminal` •
-  {ref}`keyboard-navigation-shortcuts` •
-  {ref}`troubleshooting`
+* **Troubleshooting:**
+  {ref}`troubleshoot-bluetooth` •
+  {ref}`improve-screen-reader-usability`
 
 ### Software management
 
