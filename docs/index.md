@@ -25,15 +25,17 @@ Networking </networking/index>
 Authentication </authentication/index>
 
 Servers </servers/index>
-Clouds <clouds/index>
 Virtualization </virtualization/index>
-High availability <high-availability/index>
 
 Windows integration </windows-integration/index>
 
 Accessibility </accessibility/index>
 Security </security/index>
 Performance </performance/index>
+
+Identity management </identity-management/index>
+Clouds <clouds/index>
+High availability <high-availability/index>
 :::
 
 :::{toctree}
@@ -230,7 +232,6 @@ Essential layers
   {ref}`install-etckeeper` •
   {ref}`install-gitolite`
 
-
 ### Networking
 
 * {ref}`intro-to-networking` •
@@ -256,7 +257,6 @@ Essential layers
   {ref}`serve-ntp-with-chrony` •
   {ref}`chrony-client` •
   {ref}`timedatectl-and-timesyncd`
-
 
 ### Authentication
 
