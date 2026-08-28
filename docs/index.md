@@ -162,8 +162,7 @@ Essential layers
   {ref}`start-an-application-at-login` •
   {ref}`change-the-default-terminal` •
 * **Troubleshooting:**
-  {ref}`troubleshoot-bluetooth` •
-  {ref}`improve-screen-reader-usability`
+  {ref}`troubleshoot-bluetooth`
 
 ### Software management
 
@@ -366,7 +365,8 @@ Quality
   {ref}`read-documents-and-web-pages-using-the-screen-reader` •
   {ref}`add-dictionary-entries` •
   {ref}`orca-preferences` •
-  {ref}`orca-structural-navigation-commands`
+  {ref}`orca-structural-navigation-commands`  •
+  {ref}`improve-screen-reader-usability`
 
 * **Low vision:**
   {ref}`adjust-the-contrast` •

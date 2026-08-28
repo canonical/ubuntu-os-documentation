@@ -14,12 +14,3 @@ These documents provide practical guides on troubleshooting and fixing common pr
 
 bluetooth
 :::
-
-
-## Screen reader
-
-:::{toctree}
-:titlesonly:
-
-improve-screen-reader-usability
-:::

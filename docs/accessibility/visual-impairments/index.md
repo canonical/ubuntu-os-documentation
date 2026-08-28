@@ -24,7 +24,9 @@ read-documents-and-web-pages-using-the-screen-reader
 add-dictionary-entries
 orca-preferences/index
 orca-structural-navigation-commands
+improve-screen-reader-usability
 :::
+
 
 ## Low vision
 
