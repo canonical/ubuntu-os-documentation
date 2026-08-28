@@ -257,6 +257,15 @@ Essential layers
   {ref}`chrony-client` •
   {ref}`timedatectl-and-timesyncd`
 
+
+### Authentication
+
+* **Smart cards:**
+  {ref}`smart-card-authentication` •
+  {ref}`smart-card-authentication-with-ssh` •
+  {ref}`log-in-using-a-smart-card` •
+  {ref}`enable-smart-cards-in-snapped-browsers`
+
 <!--
 Features
 ---------->
@@ -313,41 +322,6 @@ Features
 <!--
 Resources and interfaces
 -------------------------->
-
-
-### Authentication
-
-* **Smart cards:**
-  {ref}`smart-card-authentication` •
-  {ref}`smart-card-authentication-with-ssh` •
-  {ref}`log-in-using-a-smart-card` •
-  {ref}`enable-smart-cards-in-snapped-browsers`
-* **OpenLDAP:**
-  {ref}`intro-to-openldap` •
-  {ref}`install-openldap` •
-  {ref}`ldap-access-control` •
-  {ref}`ldap-replication` •
-  {ref}`ldap-users-and-groups` •
-  {ref}`ldap-and-tls` •
-  {ref}`ldap-backup-and-restore` •
-  {ref}`ldap-saslauthd-authentication-intro` •
-  {ref}`ldap-saslauthd-kerberos` •
-  {ref}`ldap-client`
-* **Network user authentication:**
-  {ref}`intro-to-sssd` •
-  {ref}`sssd-with-active-directory` •
-  {ref}`sssd-with-ldap` •
-  {ref}`sssd-with-ldap-and-kerberos` •
-  {ref}`troubleshooting-sssd`
-* **Kerberos:**
-  {ref}`intro-to-kerberos` •
-  {ref}`install-a-kerberos-server` •
-  {ref}`configure-service-principals` •
-  {ref}`kerberos-encryption-types` •
-  {ref}`set-up-secondary-kdc` •
-  {ref}`basic-workstation-authentication` •
-  {ref}`kerberos-with-openldap-backend`
-
 
 ### Windows integration
 
@@ -455,10 +429,44 @@ Customer/industry use-case
 
 ### Enterprise
 
-* {ref}`about-openstack`
-* **Clouds:**
+#### Identity management
+
+* **OpenLDAP:**
+  {ref}`intro-to-openldap` •
+  {ref}`install-openldap` •
+  {ref}`ldap-access-control` •
+  {ref}`ldap-replication` •
+  {ref}`ldap-users-and-groups` •
+  {ref}`ldap-and-tls` •
+  {ref}`ldap-backup-and-restore` •
+  {ref}`ldap-saslauthd-authentication-intro` •
+  {ref}`ldap-saslauthd-kerberos` •
+  {ref}`ldap-client`
+* **Kerberos:**
+  {ref}`intro-to-kerberos` •
+  {ref}`install-a-kerberos-server` •
+  {ref}`configure-service-principals` •
+  {ref}`kerberos-encryption-types` •
+  {ref}`set-up-secondary-kdc` •
+  {ref}`basic-workstation-authentication` •
+  {ref}`kerberos-with-openldap-backend`
+* **Network user authentication:**
+  {ref}`intro-to-sssd` •
+  {ref}`sssd-with-active-directory` •
+  {ref}`sssd-with-ldap` •
+  {ref}`sssd-with-ldap-and-kerberos` •
+  {ref}`troubleshooting-sssd`
+
+#### Clouds
+
+* **Cloud images:**
   {ref}`find-cloud-images` •
   {ref}`cloud-init`
+* **OpenStack:**
+  {ref}`about-openstack`
+
+#### Clusters
+
 * **High Availability:**
   {ref}`intro-to-high-availability` •
   {ref}`pacemaker-resource-agents` •
