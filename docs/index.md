@@ -193,6 +193,21 @@ Essential layers
 * **Drivers:**
   {ref}`install-nvidia-drivers`
 
+### System management
+
+* **Releases and support:**
+  {ref}`upgrade-ubuntu-desktop` •
+  {ref}`upgrade-ubuntu-server` •
+  {ref}`switch-between-an-lts-and-interim-release`
+
+* **Utilities:**
+  {ref}`sudo-rs` •
+  {ref}`pam-motd` •
+  {ref}`install-languages`
+
+* **Hardware:**
+  {ref}`hardware-stack`
+
 <!--
 Features
 ---------->
