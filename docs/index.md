@@ -93,7 +93,7 @@ TODO:
 * **Installation styles:** overview
 -->
 
-#### Automatic installation
+#### Automatic installation options
 
 <!--
 TODO: placeholder for Subiquity docs
