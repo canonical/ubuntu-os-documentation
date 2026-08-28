@@ -208,63 +208,6 @@ Essential layers
 * **Hardware:**
   {ref}`hardware-stack`
 
-<!--
-Features
----------->
-
-### Services
-
-* **Web services:**
-  {ref}`intro-to-web-services` •
-  {ref}`about-web-servers` •
-  {ref}`about-squid-proxy-servers` •
-  {ref}`install-a-squid-server` •
-  {ref}`install-apache2` •
-  {ref}`configure-apache2-settings` •
-  {ref}`use-apache2-modules` •
-  {ref}`install-nginx` •
-  {ref}`configure-nginx` •
-  {ref}`use-nginx-modules` •
-  {ref}`install-php` •
-  {ref}`install-ruby-on-rails`
-* **Mail services:**
-  {ref}`mail-services` •
-  {ref}`install-postfix` •
-  {ref}`install-exim4` •
-  {ref}`install-dovecot`
-
-### Virtualization and containers in Ubuntu
-
-* {ref}`intro-to-virtualization`
-* **Virtual machines:**
-  {ref}`vm-tools-in-the-ubuntu-space` •
-  {ref}`multipass` •
-  {ref}`cloud-image-vms-with-uvtool` •
-  {ref}`lxd` •
-  {ref}`qemu` •
-  {ref}`qemu-machine-types` •
-  {ref}`live-migration` •
-  {ref}`qemu-microvm` •
-  {ref}`enable-nested-virtualization`
-* **Containers:**
-  {ref}`container-tools-in-the-ubuntu-space` •
-  {ref}`lxd` •
-  {ref}`docker-for-system-admins` •
-  {ref}`docker-storage-networking-and-logging` •
-  {ref}`about-rock-images` •
-  {ref}`run-rocks-on-your-server`
-* **VM tooling:**
-  {ref}`sev-snp` •
-  {ref}`intel-tdx` •
-  {ref}`virt-hwe` •
-  {ref}`libvirt` •
-  {ref}`virtual-machine-manager` •
-  {ref}`gpu-virtualization-with-qemu-kvm`
-
-<!--
-Resources and interfaces
--------------------------->
-
 ### Storage
 
 * {ref}`about-lvm` •
@@ -324,6 +267,63 @@ Resources and interfaces
   {ref}`serve-ntp-with-chrony` •
   {ref}`chrony-client` •
   {ref}`timedatectl-and-timesyncd`
+
+<!--
+Features
+---------->
+
+### Services
+
+* **Web services:**
+  {ref}`intro-to-web-services` •
+  {ref}`about-web-servers` •
+  {ref}`about-squid-proxy-servers` •
+  {ref}`install-a-squid-server` •
+  {ref}`install-apache2` •
+  {ref}`configure-apache2-settings` •
+  {ref}`use-apache2-modules` •
+  {ref}`install-nginx` •
+  {ref}`configure-nginx` •
+  {ref}`use-nginx-modules` •
+  {ref}`install-php` •
+  {ref}`install-ruby-on-rails`
+* **Mail services:**
+  {ref}`mail-services` •
+  {ref}`install-postfix` •
+  {ref}`install-exim4` •
+  {ref}`install-dovecot`
+
+### Virtualization and containers in Ubuntu
+
+* {ref}`intro-to-virtualization`
+* **Virtual machines:**
+  {ref}`vm-tools-in-the-ubuntu-space` •
+  {ref}`multipass` •
+  {ref}`cloud-image-vms-with-uvtool` •
+  {ref}`lxd` •
+  {ref}`qemu` •
+  {ref}`qemu-machine-types` •
+  {ref}`live-migration` •
+  {ref}`qemu-microvm` •
+  {ref}`enable-nested-virtualization`
+* **Containers:**
+  {ref}`container-tools-in-the-ubuntu-space` •
+  {ref}`lxd` •
+  {ref}`docker-for-system-admins` •
+  {ref}`docker-storage-networking-and-logging` •
+  {ref}`about-rock-images` •
+  {ref}`run-rocks-on-your-server`
+* **VM tooling:**
+  {ref}`sev-snp` •
+  {ref}`intel-tdx` •
+  {ref}`virt-hwe` •
+  {ref}`libvirt` •
+  {ref}`virtual-machine-manager` •
+  {ref}`gpu-virtualization-with-qemu-kvm`
+
+<!--
+Resources and interfaces
+-------------------------->
 
 
 ### Authentication
