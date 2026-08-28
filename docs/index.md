@@ -160,7 +160,7 @@ Essential layers
   {ref}`access-a-remote-desktop`
 * **Configuration:**
   {ref}`start-an-application-at-login` •
-  {ref}`change-the-default-terminal` •
+  {ref}`change-the-default-terminal`
 * **Troubleshooting:**
   {ref}`troubleshoot-bluetooth`
 
