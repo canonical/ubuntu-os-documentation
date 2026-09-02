@@ -815,6 +815,10 @@ Expanded Security Maintenance
     older {term}`LTS` releases of the Ubuntu operating system after the LTS
     standard support period has ended.
 
+ESP
+EFI System Partition
+    Runs the bootloader during the hardware initialization phase of a system's boot cycle.
+
 ESXi
     A bare-metal virtualization platform created by VMWare that enables
     multiple virtual machines to operate on a single physical server.
@@ -999,6 +1003,10 @@ GNU Debugger
     Related topic(s):
     * Debugging
 
+GDM3
+GNOME Desktop Manager
+    During the boot process, GDM3 starts the display server (Wayland or X.Org) to handle graphics, and renders the graphical login screen that the user interacts with.
+
 GELF
 Graylog Extended Log Format
     GELF is a logging driver that allow logs to be forwarded in {term}`JSON`
@@ -1090,6 +1098,10 @@ GPS daemon
 
     Related topic(s):
     * Networking
+
+GPT
+GUID Partition Table
+    *Work in progress*
 
 GPU
 Graphics Processing Unit
@@ -1293,6 +1305,10 @@ Internet Messages Access Protocol
 init
 initialization
     *Work in Progress*
+
+initramfs
+Initial RAM Filesystem
+    Ephemeral filesystem used by the kernel during the boot process.
 
 Intel-TDX
 Intel Trust Domain Extensions
@@ -1606,6 +1622,10 @@ MAC address
 {spellexception}`manpage`
 manual page
     *Work in Progress*
+
+MBR
+Master Boot Record
+    In older, BIOS-based systems, the MBR stores the initial bootloader code.
 
 MCE
 Machine Check Exception
@@ -1946,6 +1966,10 @@ pockets
 POSIX
 Portable Operating System Interface (for UNIX)
     *Work in Progress*
+
+POST
+Power-On Self-Test
+    A hardware check performed, by the system firmware, after the system has been powered on.
 
 Postcopy
     *Work in Progress*

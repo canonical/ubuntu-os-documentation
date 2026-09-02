@@ -23,6 +23,8 @@ autoinstall
 autorid
 backend
 backends
+backport
+backported
 backtrace
 Bacula
 Balena
@@ -185,6 +187,7 @@ Joomla
 journald
 journaled
 journaling
+kanban
 KDC's
 KDCs
 kdump
@@ -475,6 +478,7 @@ virtualize
 virtualized
 virtualizer
 VLANs
+vmlinuz
 VM's
 VMs
 VPN
