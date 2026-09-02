@@ -127,6 +127,34 @@ TODO:
   {ref}`s390x install via LPAR <interactive-live-server-installation-on-ibm-z-lpar-s390x>` •
   {ref}`Non-interactive IBM Z LPAR autoinstall (s390x) <non-interactive-ibm-z-lpar-autoinstall-s390x>`
 
+<!--
+This is the syntax with the sphinx-structured-toc extension and MyST. It isn't quite working yet, hence disabling for now.
+
+:::{domain}
+::::{slice} Basic installation
+{doc}`installation/create-a-bootable-usb-stick`
+{doc}`installation/install-ubuntu-desktop`
+{doc}`installation/install-ubuntu-server`
+{doc}`installation/attach-your-ubuntu-pro-subscription`
+{doc}`installation/system-requirements`
+::::
+::::{slice} Disk encryption
+{doc}`installation/disk-encryption/hardware-backed-disk-encryption`
+{doc}`installation/disk-encryption/encrypt-your-disk-with-tpm`
+{doc}`installation/disk-encryption/configure-hardware-backed-disk-encryption`
+{doc}`installation/disk-encryption/hardware-backed-disk-encryption-requirements`
+{doc}`installation/disk-encryption/recover-data-from-hardware-backed-disk-encryption`
+{doc}`installation/disk-encryption/tpm-backed-luks-decryption-with-clevis`
+::::
+::::{slice} Dual-booting
+{doc}`installation/dual-boot/bitlocker-during-ubuntu-installation`
+{doc}`installation/dual-boot/turn-off-bitlocker-in-windows`
+{doc}`Intel RST <installation/dual-boot/intel-rst-during-ubuntu-installation>`
+{doc}`installation/dual-boot/reconfigure-windows-to-use-ahci`
+::::
+:::
+-->
+
 
 ### Learn the command line
 
