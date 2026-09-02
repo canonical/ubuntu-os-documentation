@@ -68,31 +68,24 @@ Point of entry
 
 ### Installation
 
-<!-- TODO: {ref}`Overview of options -->
-
-:::{domain}
-::::{slice} Basic installation
-{doc}`installation/create-a-bootable-usb-stick`
-{doc}`installation/install-ubuntu-desktop`
-{doc}`installation/install-ubuntu-server`
-{doc}`installation/attach-your-ubuntu-pro-subscription`
-{doc}`installation/system-requirements`
-::::
-::::{slice} Disk encryption
-{doc}`installation/disk-encryption/hardware-backed-disk-encryption`
-{doc}`installation/disk-encryption/encrypt-your-disk-with-tpm`
-{doc}`installation/disk-encryption/configure-hardware-backed-disk-encryption`
-{doc}`installation/disk-encryption/hardware-backed-disk-encryption-requirements`
-{doc}`installation/disk-encryption/recover-data-from-hardware-backed-disk-encryption`
-{doc}`installation/disk-encryption/tpm-backed-luks-decryption-with-clevis`
-::::
-::::{slice} Dual-booting
-{doc}`installation/dual-boot/bitlocker-during-ubuntu-installation`
-{doc}`installation/dual-boot/turn-off-bitlocker-in-windows`
-{doc}`Intel RST <installation/dual-boot/intel-rst-during-ubuntu-installation>`
-{doc}`installation/dual-boot/reconfigure-windows-to-use-ahci`
-::::
-:::
+* **Basic installation:** <!-- TODO: {ref}`Overview of options -->
+  {ref}`create-a-bootable-usb-stick` •
+  {ref}`install-ubuntu-desktop` •
+  {ref}`install-ubuntu-server` •
+  {ref}`attach-your-ubuntu-pro-subscription` •
+  {ref}`system-requirements`
+* **Disk encryption:**
+  {ref}`hardware-backed-disk-encryption` •
+  {ref}`encrypt-your-disk-with-tpm` •
+  {ref}`configure-hardware-backed-disk-encryption` •
+  {ref}`hardware-backed-disk-encryption-requirements` •
+  {ref}`recover-data-from-hardware-backed-disk-encryption` •
+  {ref}`tpm-backed-luks-decryption-with-clevis`
+* **Dual-booting:**
+  {ref}`BitLocker and Windows <bitlocker-during-ubuntu-installation>` •
+  {ref}`Turn off BitLocker <turn-off-bitlocker-in-windows>` •
+  {ref}`Intel RST <intel-rst-during-ubuntu-installation>` •
+  {ref}`Reconfigure Windows to use AHCI <reconfigure-windows-to-use-ahci>`
 
 
 <!--
