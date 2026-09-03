@@ -451,16 +451,16 @@ Quality
 * **VPNs:**
   {ref}`openvpn-client-implementations` •
   {ref}`install-openvpn`
-  * **WireGuard VPN:**
-    {ref}`intro-to-wireguard-vpn` •
-    {ref}`wireguard-vpn-peer-to-site` •
-    {ref}`wireguard-vpn-peer-to-site-on-router` •
-    {ref}`wireguard-on-an-internal-system` •
-    {ref}`wireguard-vpn-site-to-site` •
-    {ref}`vpn-as-the-default-gateway` •
-    {ref}`common-tasks-in-wireguard-vpn` •
-    {ref}`security-tips-for-wireguard-vpn` •
-    {ref}`troubleshooting-wireguard-vpn`
+* **WireGuard VPN:**
+  {ref}`intro-to-wireguard-vpn` •
+  {ref}`wireguard-vpn-peer-to-site` •
+  {ref}`wireguard-vpn-peer-to-site-on-router` •
+  {ref}`wireguard-on-an-internal-system` •
+  {ref}`wireguard-vpn-site-to-site` •
+  {ref}`vpn-as-the-default-gateway` •
+  {ref}`common-tasks-in-wireguard-vpn` •
+  {ref}`security-tips-for-wireguard-vpn` •
+  {ref}`troubleshooting-wireguard-vpn`
 * **Cryptography:**
   {ref}`intro-to-crypto-libraries` •
   {ref}`openssl` •
