@@ -101,11 +101,11 @@ Be extra careful with case when typing in the command line. Typing `PWD` instead
 
 ### A sense of location
 
-Now to the command itself. `pwd` is an abbreviation of '**p**rint **w**orking **d**irectory'. All it does is print out the shell's current working directory. But what's a **working directory**?
+Now to the command itself. `pwd` is an abbreviation of 'Print Working Directory'. All it does is print out the shell's current working directory. But what's a **working directory**?
 
 One important concept to understand is that the shell has a notion of a default location in which any file operations will take place. This is its working directory. If you try to create new files or directories, view existing files, or even delete them, the shell will assume you're looking for them in the current working directory unless you take steps to specify otherwise. So it's quite important to keep an idea of what directory the shell is "in" at any given time, after all, deleting files from the wrong directory could be disastrous. If you're ever in any doubt, the `pwd` command will tell you exactly what the current working directory is.
 
-You can change the working directory using the `cd` command, an abbreviation for '**c**hange **d**irectory'. Try typing the following:
+You can change the working directory using the `cd` command, an abbreviation for 'Change Directory'. Try typing the following:
 
 ```{terminal}
 :copy:
@@ -475,7 +475,7 @@ cd /tmp/tutorial
 
 Notice the use of an absolute path, to make sure that we create the `tutorial` directory inside `/tmp`. Without the forward slash at the start the `mkdir` command would try to find a `tmp` directory inside the current working directory, then try to create a `tutorial` directory inside that. If it couldn't find a `tmp` directory the command would fail.
 
-In case you hadn't guessed, `mkdir` is short for '**m**a**k**e **dir**ectory'. Now that we're safely inside our test area (double check with `pwd` if you're not certain), let's create a few subdirectories:
+In case you hadn't guessed, `mkdir` is short for 'make directory'. Now that we're safely inside our test area (double check with `pwd` if you're not certain), let's create a few subdirectories:
 
 ```{terminal}
 :copy:
@@ -507,7 +507,7 @@ cd /etc ~/Desktop
 bash: cd: too many arguments
 ```
 
-Back to our new directories. The command above will have created three new subdirectories inside our folder. Let's look at them with the `ls` (**l**i**s**t) command:
+Back to our new directories. The command above will have created three new subdirectories inside our folder. Let's look at them with the `ls` ('list') command:
 
 ```{terminal}
 :copy:
@@ -580,7 +580,7 @@ dir6
 cd ../..
 ```
 
-The `-p` that we used is called an **option** or a **switch** (in this case it means "create the **p**arent directories, too"). Options are used to modify the way in which a command operates, allowing a single command to behave in a variety of different ways. Unfortunately, due to quirks of history and human nature, options can take different forms in different commands. You'll often see them as single characters preceded by a hyphen (as in this case), or as longer words preceded by two hyphens. The single character form allows for multiple options to be combined, though not all commands will accept that. And to confuse matters further, some commands don't clearly identify their options at all, whether or not something is an option is dictated purely by the order of the arguments! You don't need to worry about all the possibilities, just know that options exist and they can take several different forms. For example the following all mean exactly the same thing. Don't type these in, they're just here for demonstrative purposes:
+The `-p` that we used is called an **option** or a **switch** (in this case it means "create the parent directories, too"). Options are used to modify the way in which a command operates, allowing a single command to behave in a variety of different ways. Unfortunately, due to quirks of history and human nature, options can take different forms in different commands. You'll often see them as single characters preceded by a hyphen (as in this case), or as longer words preceded by two hyphens. The single character form allows for multiple options to be combined, though not all commands will accept that. And to confuse matters further, some commands don't clearly identify their options at all, whether or not something is an option is dictated purely by the order of the arguments! You don't need to worry about all the possibilities, just know that options exist and they can take several different forms. For example the following all mean exactly the same thing. Don't type these in, they're just here for demonstrative purposes:
 
 ```{terminal}
 :copy:
@@ -827,7 +827,7 @@ dir2      folder  'folder 3'  'folder 6'   test_2.txt
 
 ### Linking text together
 
-You should `cat` each of these files to check their contents. But `cat` is more than just a file viewer -- its name comes from 'con**cat**enate', meaning "to link together". If you pass more than one filename to `cat`, it will output each of them, one after the other, as a single block of text:
+You should `cat` each of these files to check their contents. But `cat` is more than just a file viewer -- its name comes from 'concatenate', meaning "to link together". If you pass more than one filename to `cat`, it will output each of them, one after the other, as a single block of text:
 
 ```{terminal}
 :copy:
@@ -936,7 +936,7 @@ Repeat the first `cat` a few more times, using the {kbd}`Up` for convenience, an
 less combined.txt
 ```
 
-When viewing a file through `less`, you can use the {kbd}`Up`, {kbd}`Down`, {kbd}`PageUp`, {kbd}`PageDown`, {kbd}`Home` and {kbd}`End` keys to move through your file. Give them a try to see the difference between them. When you've finished viewing your file, press {kbd}`q` to **q**uit `less` and return to the command line.
+When viewing a file through `less`, you can use the {kbd}`Up`, {kbd}`Down`, {kbd}`PageUp`, {kbd}`PageDown`, {kbd}`Home` and {kbd}`End` keys to move through your file. Give them a try to see the difference between them. When you've finished viewing your file, press {kbd}`q` to quit `less` and return to the command line.
 
 
 ### A note about case
@@ -980,7 +980,7 @@ When you consider both case sensitivity and escaping, a good rule of thumb is to
 
 Now that we've got a few files, let's look at the sort of day-to-day tasks you might need to perform on them. In practice you'll still most likely use a graphical program when you want to move, rename or delete one or two files, but knowing how to do this using the command line can be useful for bulk changes, or when the files are spread among different folders. Plus, you'll learn a few more things about the command line along the way.
 
-Let's begin by putting our `combined.txt` file into our `dir1` directory, using the `mv` (**m**o**v**e) command:
+Let's begin by putting our `combined.txt` file into our `dir1` directory, using the `mv` (move) command:
 
 ```{terminal}
 :copy:
@@ -1071,7 +1071,7 @@ combined.txt
 
 Notice how our `mv` command let us move the file from one directory into another, even though our working directory is something completely different. This is a powerful property of the command line: no matter where in the file system you are, it's still possible to operate on files and folders in totally different locations.
 
-Since we seem to be using (and moving) that file a lot, perhaps we should keep a **copy** of it in our working directory. Much as the `mv` command moves files, so the `cp` command **c**o**p**ies them (again, note the space before the dot):
+Since we seem to be using (and moving) that file a lot, perhaps we should keep a **copy** of it in our working directory. Much as the `mv` command moves files, so the `cp` command copies them (again, note the space before the dot):
 
 ```{terminal}
 :copy:
@@ -1206,7 +1206,7 @@ combined.txt         dir4  folder_2  folder_5
 In this next section, we're going to start deleting files and folders. To make absolutely certain that you don't accidentally delete anything in your home folder, use the `pwd` command to double-check that you're still in the `/tmp/tutorial` directory before proceeding.
 :::
 
-Now we know how to move, copy and rename files and directories. Given that these are just test files, however, perhaps we don't really need three different copies of `combined.txt` after all. Let's tidy up a bit, using the `rm` (**r**e**m**ove) command:
+Now we know how to move, copy and rename files and directories. Given that these are just test files, however, perhaps we don't really need three different copies of `combined.txt` after all. Let's tidy up a bit, using the `rm` (remove) command:
 
 ```{terminal}
 :copy:
@@ -1233,7 +1233,7 @@ rm: cannot remove 'folder_5': Is a directory
 rm: cannot remove 'folder_6': Is a directory
 ```
 
-What happened there? Well, it turns out that `rm` does have one little safety net. Sure, you can use it to delete every single file in a directory with a single command, accidentally wiping out thousands of files in an instant, with no means to recover them. But it won't let you delete a directory. I *suppose* that does help prevent you accidentally deleting thousands *more* files, but it does seem a little petty for such a destructive command to balk at removing an empty directory. Luckily there's an `rmdir` (**r**e**m**ove **dir**ectory) command that will do the job for us instead:
+What happened there? Well, it turns out that `rm` does have one little safety net. Sure, you can use it to delete every single file in a directory with a single command, accidentally wiping out thousands of files in an instant, with no means to recover them. But it won't let you delete a directory. I *suppose* that does help prevent you accidentally deleting thousands *more* files, but it does seem a little petty for such a destructive command to balk at removing an empty directory. Luckily there's an `rmdir` (remove directory) command that will do the job for us instead:
 
 ```{terminal}
 :copy:
@@ -1276,7 +1276,7 @@ Unlike graphical interfaces, `rm` doesn't move files to a folder called "**trash
 
 You should take particular care when using wildcards, as it's easy to accidentally delete more files than you intended. An errant space character in your command can change it completely: `rm t*` means "delete all the files starting with `t`", whereas `rm t *` means "delete the file `t` as well as any file whose name consists of zero or more characters, which would be everything in the directory!
 
-If you're at all uncertain use the `-i` (**i**nteractive) option to `rm`, which will prompt you to confirm the deletion of each file; enter `Y` to delete it, `N` to keep it, and press {kbd}`Ctrl-C` to stop the operation entirely.
+If you're at all uncertain use the `-i` ('interactive') option to `rm`, which will prompt you to confirm the deletion of each file; enter `Y` to delete it, `N` to keep it, and press {kbd}`Ctrl-C` to stop the operation entirely.
 :::
 
 
@@ -1284,7 +1284,7 @@ If you're at all uncertain use the `-i` (**i**nteractive) option to `rm`, which 
 
 Today's computers and phones have the sort of graphical and audio capabilities that our 70s terminal users couldn't even begin to imagine. Yet still text prevails as a means to organize and categorize files. Whether it's the file name itself, GPS coordinates embedded in photos you take on your phone, or the metadata stored in an audio file, text still plays a vital role in every aspect of computing. It's fortunate for us that the Linux command line includes some powerful tools for manipulating text content, and ways to join those tools together to create something more capable still.
 
-Let's start with a simple question. How many lines are there in your `combined.txt` file? The `wc` (**w**ord **c**ount) command can tell us that, using the `-l` switch to tell it we only want the line count (it can also do character counts and, as the name suggests, word counts):
+Let's start with a simple question. How many lines are there in your `combined.txt` file? The `wc` ('word count') command can tell us that, using the `-l` switch to tell it we only want the line count (it can also do character counts and, as the name suggests, word counts):
 
 ```{terminal}
 :copy:
@@ -1388,7 +1388,7 @@ This is a third test
 I appended a line!
 ```
 
-It appears that very few, if any, of our duplicate lines are being removed. To understand why, we need to look at the **documentation** for the `uniq` command. Most command line tools come with a brief (and sometimes not-so-brief) instruction manual, accessed through the `man` (**man**ual) command. The output is automatically piped through your pager, which will typically be `less`, so you can move back and forth through the output, then press `q` when you're finished:
+It appears that very few, if any, of our duplicate lines are being removed. To understand why, we need to look at the **documentation** for the `uniq` command. Most command line tools come with a brief (and sometimes not-so-brief) instruction manual, accessed through the `man` ('manual') command. The output is automatically piped through your pager, which will typically be `less`, so you can move back and forth through the output, then press `q` when you're finished:
 
 ```{terminal}
 :copy:
@@ -1477,7 +1477,7 @@ If anyone asks you to enable the *root* account, or log in as *root*, be very su
 
 ### A security improvement
 
-In an effort to reduce these problems, many Linux distributions started to encourage the use of the `su` command. This is variously described as being short for '**s**uper**u**ser' or '**s**witch **u**ser', and allows you to change to another user on the machine without having to log out and in again. When used with no arguments, it assumes you want to change to the *root* user (hence the first interpretation of the name), but you can pass a username to it in order to switch to a specific user account (the second interpretation). By encouraging use of `su`, the aim was to persuade administrators to spend most of their time using a normal account, only switch to the superuser account when they needed to, and then use the `exit` command (or {kbd}`Ctrl-D` shortcut) as soon as possible to return to their user-level account.
+In an effort to reduce these problems, many Linux distributions started to encourage the use of the `su` command. This is variously described as being short for 'super user' or 'switch user', and allows you to change to another user on the machine without having to log out and in again. When used with no arguments, it assumes you want to change to the *root* user (hence the first interpretation of the name), but you can pass a username to it in order to switch to a specific user account (the second interpretation). By encouraging use of `su`, the aim was to persuade administrators to spend most of their time using a normal account, only switch to the superuser account when they needed to, and then use the `exit` command (or {kbd}`Ctrl-D` shortcut) as soon as possible to return to their user-level account.
 
 By minimizing the amount of time spent logged in as *root*, the use of `su` reduces the window of opportunity in which to make a catastrophic mistake. Despite that, human nature being what it is, many administrators have been guilty of leaving long-running terminals open in which they've used `su` to switch to the *root* account. In that respect, `su` was only a small step forward for security.
 
@@ -1492,7 +1492,7 @@ If anyone asks you to use `su`, be wary. If you're using Ubuntu, the *root* acco
 
 When using `su`, your entire terminal session is switched to the other user. Commands that don't need *root* access, something as mundane as `pwd` or `ls`, would be run under the auspices of the superuser, increasing the risk of a bug in the program causing major problems. Worse still, if you lose track of which user you're currently operating as, you might issue a command that is fairly benign when run as a user, but which could destroy the entire system if run as *root*.
 
-Better to disable the *root* account entirely and then, instead of allowing long-lived terminal sessions with dangerous powers, require the user to specifically request superuser rights on a per-command basis. The key to this approach is a command called `sudo` (as in "**s**witch **u**ser and **do** this command").
+Better to disable the *root* account entirely and then, instead of allowing long-lived terminal sessions with dangerous powers, require the user to specifically request superuser rights on a per-command basis. The key to this approach is a command called `sudo` (as in "switch user and do this command").
 
 `sudo` is used to prefix a command that has to be run with superuser privileges. A configuration file is used to define which users can use `sudo`, and which commands they can run. When running a command like this, the user is prompted for *their own* password, which is then cached for a period of time (defaulting to 15 minutes), so if they need to run multiple superuser-level commands they don't keep getting continually asked to type it in.
 
@@ -1702,7 +1702,7 @@ This is a test
 ...
 ```
 
-If you run `ls`, you'll see that the `.hidden` directory is, as you might expect, hidden. You can still list its contents using `ls .hidden`, but as it only contains a single file which is, itself, hidden you won't get much output. But you can use the `-a` (show **a**ll) switch to `ls` to make it show everything in a directory, including the hidden files and folders:
+If you run `ls`, you'll see that the `.hidden` directory is, as you might expect, hidden. You can still list its contents using `ls .hidden`, but as it only contains a single file which is, itself, hidden you won't get much output. But you can use the `-a` ('show all') switch to `ls` to make it show everything in a directory, including the hidden files and folders:
 
 ```{terminal}
 :copy:
