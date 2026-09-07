@@ -117,7 +117,7 @@ html_theme_options = {
 # If your documentation is hosted on https://documentation.ubuntu.com/,  uncomment and set to the RTD slug.
 slug = "ubuntu-os"
 
-# By default, the documentation includes a feedback button at the top. 
+# By default, the documentation includes a feedback button at the top.
 # We disable it because we have a custom feedback button that works with our issue template.
 disable_feedback_button = True
 
@@ -202,6 +202,9 @@ llms_txt_description = textwrap.dedent(
     This is the documentation for Ubuntu, an open-source operating system powering millions of PCs, laptops, and servers around the world.
     """
 )
+
+# This makes `sphinx-llm` wait until the primary build finishes before starting its markdown subprocess, preventing a race condition with `sphinx-tags`.
+llms_txt_build_parallel = False
 
 # The base URL for references built by sphinx-markdown-builder.
 if os.environ.get("READTHEDOCS"):
@@ -374,7 +377,7 @@ html_js_files = [
     # For Google Analytics:
     # "https://assets.ubuntu.com/v1/287a5e8f-bundle.js",
     "js/bundle.js",
-    # GitHub issue template linked to feedback button    
+    # GitHub issue template linked to feedback button
     "js/github_issue_links.js",
     "js/overwrite_links.js",
     "js/url_overwrite.js",
