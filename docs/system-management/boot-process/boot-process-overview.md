@@ -47,6 +47,7 @@ During the boot process, after the bootloader is done, the kernel decompresses i
 Using `initramfs` as a temporary filesystem provides the kernel with the essential components it needs to unlock and mount the real, physical root partition (`/`). After the real root filesystem is mounted, the kernel drops `initramfs` and switches over to the real disk.
 
 
+(boot-process-init-system)=
 ## The init system
 
 **Components involved:** `systemd`

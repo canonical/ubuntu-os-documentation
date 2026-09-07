@@ -6,8 +6,20 @@ System management
 (system-management)=
 # System management
 
+## The boot process
+
 :::{toctree}
-process-management
+:maxdepth: 1
+
+boot-process/index
+:::
+
+## System services
+
+:::{toctree}
+:maxdepth: 1
+
+system-services/index
 :::
 
 ## Releases and support

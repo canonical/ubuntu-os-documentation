@@ -226,6 +226,9 @@ localhost's
 Lockdown
 lockfile
 Logentries
+Logfile
+Logfiles
+Logrotate
 Logstash
 Logwatch
 Logwatch's
@@ -359,6 +362,7 @@ RRs
 rsnapshot
 rst
 Rsync
+Rsyslog
 sandboxed
 Sandboxing
 Saslauthd

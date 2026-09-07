@@ -1472,6 +1472,9 @@ Key Distribution Center
 keepalive
     *Work in Progress*
 
+kernel ring buffer
+    The kernel ring buffer is maintained by the kernel and stores information about kernel events. It can be used for troubleshooting by a system administrator, using a tool like `dmesg` to view the contents.
+
 Kerberos
     *Work in Progress*
 

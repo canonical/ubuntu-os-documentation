@@ -44,7 +44,7 @@ sudo rm /etc/default/grub.d/50-cloudimg-settings.cfg
 Then the GRUB2 configuration file can be edited with the desired config:
 
 ```{terminal}
-nano /etc/default/grub
+sudo nano /etc/default/grub
 ```
 
 As an example, we can include the following configuration options in the file:
@@ -102,12 +102,11 @@ The system now has two bootable kernel versions. To list the installed kernel pa
 ```{terminal}
 dpkg --list | grep linux-image
 
-ii  linux-image-6.11.0-42-generic    6.11.0-42.42   amd64    Signed kernel image generic
 ii  linux-image-7.0.0-30-generic     7.0.0-30.30    amd64    Signed kernel image generic
 ii  linux-image-generic-hwe-26.04    7.0.0-30.30    amd64    Generic Linux kernel image
 ```
 
-You should see two different kernel versions -- one GA and one HWE.
+You should see your installed kernel image(s) and the HWE metapackage (`linux-image-generic-hwe-26.04`).
 
 :::{note}
 Note that if you are running this soon after a new LTS has been released, the HWE kernel version may initially be the same as the GA kernel. The HWE stack only provides newer kernels once the first point release (e.g. 26.04.1) backports one from a later interim release.
