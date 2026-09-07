@@ -1626,9 +1626,11 @@ MAC address
 manual page
     *Work in Progress*
 
+<!-- vale off -->
 MBR
 Master Boot Record
     In older, BIOS-based systems, the MBR stores the initial bootloader code.
+<!-- vale on -->
 
 MCE
 Machine Check Exception
