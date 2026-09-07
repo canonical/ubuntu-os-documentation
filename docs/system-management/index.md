@@ -43,5 +43,6 @@ system-utilities/index
 :::{toctree}
 :maxdepth: 1
 
+kernel-overview
 hardware/index
 :::
