@@ -4,7 +4,7 @@ Desktop
 ```
 
 (troubleshoot-bluetooth)=
-# Bluetooth 
+# Troubleshoot Bluetooth 
 
 As the Bluetooth stack is complex, multiple reasons may cause problems with Bluetooth devices such as phones or headsets.
 

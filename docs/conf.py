@@ -347,6 +347,7 @@ extensions = [
     "sphinxext.rediraffe",
     "sphinxcontrib.mermaid",
     "sphinx_copybutton",
+    "sphinx_structured_toc",
 ]
 
 # Excludes files or directories from processing

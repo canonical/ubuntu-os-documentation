@@ -12,13 +12,13 @@ These guides accompany you through the complete Ubuntu Desktop operations life c
 :titlesonly:
 
 about-ubuntu-desktop
-change-the-default-terminal
+keyboard-navigation-shortcuts
+what-is-the-menu-key
 record-the-screen
 share-your-desktop-remotely
 access-a-remote-desktop
 start-an-application-at-login
-keyboard-navigation-shortcuts
-what-is-the-menu-key
+change-the-default-terminal
 ```
 
 ## GPU drivers

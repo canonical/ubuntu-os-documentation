@@ -25,15 +25,17 @@ Networking </networking/index>
 Authentication </authentication/index>
 
 Servers </servers/index>
-Clouds <clouds/index>
 Virtualization </virtualization/index>
-High availability <high-availability/index>
 
 Windows integration </windows-integration/index>
 
 Accessibility </accessibility/index>
 Security </security/index>
 Performance </performance/index>
+
+Identity management </identity-management/index>
+Clouds <clouds/index>
+High availability <high-availability/index>
 :::
 
 :::{toctree}
@@ -62,7 +64,7 @@ Point of entry
 
 ### Try Ubuntu
 
-You can run Ubuntu on your existing system without installing anything: try the {ref}`Ubuntu live system <try-ubuntu-desktop>`.
+* **{ref}`The Ubuntu live system <try-ubuntu-desktop>`** enables you to run Ubuntu on your existing system without installing anything.
 
 ### Installation
 
@@ -93,7 +95,7 @@ TODO:
 * **Installation styles:** overview
 -->
 
-#### Automatic installation
+#### Automatic installation options
 
 <!--
 TODO: placeholder for Subiquity docs
@@ -125,6 +127,34 @@ TODO:
   {ref}`s390x install via LPAR <interactive-live-server-installation-on-ibm-z-lpar-s390x>` •
   {ref}`Non-interactive IBM Z LPAR autoinstall (s390x) <non-interactive-ibm-z-lpar-autoinstall-s390x>`
 
+<!--
+This is the syntax with the sphinx-structured-toc extension and MyST. It isn't quite working yet, hence disabling for now.
+
+:::{domain}
+::::{slice} Basic installation
+{doc}`installation/create-a-bootable-usb-stick`
+{doc}`installation/install-ubuntu-desktop`
+{doc}`installation/install-ubuntu-server`
+{doc}`installation/attach-your-ubuntu-pro-subscription`
+{doc}`installation/system-requirements`
+::::
+::::{slice} Disk encryption
+{doc}`installation/disk-encryption/hardware-backed-disk-encryption`
+{doc}`installation/disk-encryption/encrypt-your-disk-with-tpm`
+{doc}`installation/disk-encryption/configure-hardware-backed-disk-encryption`
+{doc}`installation/disk-encryption/hardware-backed-disk-encryption-requirements`
+{doc}`installation/disk-encryption/recover-data-from-hardware-backed-disk-encryption`
+{doc}`installation/disk-encryption/tpm-backed-luks-decryption-with-clevis`
+::::
+::::{slice} Dual-booting
+{doc}`installation/dual-boot/bitlocker-during-ubuntu-installation`
+{doc}`installation/dual-boot/turn-off-bitlocker-in-windows`
+{doc}`Intel RST <installation/dual-boot/intel-rst-during-ubuntu-installation>`
+{doc}`installation/dual-boot/reconfigure-windows-to-use-ahci`
+::::
+:::
+-->
+
 
 ### Learn the command line
 
@@ -147,25 +177,25 @@ Essential layers
 
 ### Graphical interface
 
-* **Graphical interface:**
-  {ref}`about-ubuntu-desktop` •
+* **Introduction:**
+  {ref}`about-ubuntu-desktop`
+* **Desktop navigation:**
+  {ref}`keyboard-navigation-shortcuts` •
+  {ref}`what-is-the-menu-key`
+* **Screen sharing and recording:**
   {ref}`record-the-screen` •
   {ref}`share-your-desktop-remotely` •
-  {ref}`access-a-remote-desktop` •
+  {ref}`access-a-remote-desktop`
+* **Configuration:**
   {ref}`start-an-application-at-login` •
-  {ref}`change-the-default-terminal` •
-  {ref}`keyboard-navigation-shortcuts` •
-  {ref}`troubleshooting`
-* **Accessibility:**
-  {ref}`visual-impairments` •
-  {ref}`hearing-impairments` •
-  {ref}`mobility-impairments` •
-  {ref}`accessibility-stack` •
-  {ref}`at-spi-dbus-xml-interfaces`
+  {ref}`change-the-default-terminal`
+* **Troubleshooting:**
+  {ref}`troubleshoot-bluetooth`
 
 ### Software management
 
-* {ref}`Managing software tutorial <managing-software>`
+* **Introduction:**
+  {ref}`Managing software tutorial <managing-software>`
 * **Packages:**
   {ref}`snap-and-deb-packages` •
   {ref}`package-management` •
@@ -192,6 +222,79 @@ Essential layers
   {ref}`install-languages`
 * **Drivers:**
   {ref}`install-nvidia-drivers`
+
+### System management
+
+* **Releases and support:**
+  {ref}`upgrade-ubuntu-desktop` •
+  {ref}`upgrade-ubuntu-server` •
+  {ref}`switch-between-an-lts-and-interim-release`
+
+* **Utilities:**
+  {ref}`sudo-rs` •
+  {ref}`pam-motd` •
+  {ref}`install-languages`
+
+* **Hardware:**
+  {ref}`hardware-stack`
+
+### Storage
+
+* **Introduction:**
+  {ref}`about-lvm` •
+  {ref}`manage-logical-volumes` •
+  {ref}`iscsi-initiator-or-client`
+* **Multipath:**
+  {ref}`intro-to-multipath` •
+  {ref}`configuring-multipath` •
+  {ref}`multipath-configuration-examples` •
+  {ref}`common-multipath-tasks-and-procedures`
+* **Databases:**
+  {ref}`introduction-to-databases` •
+  {ref}`install-mysql` •
+  {ref}`install-postgresql`
+* **Backups and version control:**
+  {ref}`backups-and-version-control` •
+  {ref}`install-bacula` •
+  {ref}`install-rsnapshot` •
+  {ref}`back-up-using-shell-scripts` •
+  {ref}`install-etckeeper` •
+  {ref}`install-gitolite`
+
+### Networking
+
+* **Introduction:**
+  {ref}`intro-to-networking` •
+  {ref}`networking-key-concepts` •
+  {ref}`about-netplan` •
+  {ref}`configuring-networks`
+* **Network tools:**
+  {ref}`install-dns` •
+  {ref}`dpdk-with-open-vswitch` •
+  {ref}`install-doca-ofed` •
+  {ref}`traffic-shaping-tc-cake` •
+  {ref}`about-dpdk`
+* **Sharing:**
+  {ref}`ftp` •
+  {ref}`cups-print-server` •
+  {ref}`install-nfs`
+* **DHCP:**
+  {ref}`about-dhcp` •
+  {ref}`install-isc-kea` •
+  {ref}`install-isc-dhcp-server`
+* **Time:**
+  {ref}`about-time-synchronization` •
+  {ref}`serve-ntp-with-chrony` •
+  {ref}`chrony-client` •
+  {ref}`timedatectl-and-timesyncd`
+
+### Authentication
+
+* **Smart cards:**
+  {ref}`smart-card-authentication` •
+  {ref}`smart-card-authentication-with-ssh` •
+  {ref}`log-in-using-a-smart-card` •
+  {ref}`enable-smart-cards-in-snapped-browsers`
 
 <!--
 Features
@@ -220,7 +323,8 @@ Features
 
 ### Virtualization and containers in Ubuntu
 
-* {ref}`intro-to-virtualization`
+* **Introduction:**
+  {ref}`intro-to-virtualization`
 * **Virtual machines:**
   {ref}`vm-tools-in-the-ubuntu-space` •
   {ref}`multipass` •
@@ -249,90 +353,6 @@ Features
 <!--
 Resources and interfaces
 -------------------------->
-
-### Storage
-
-* {ref}`about-lvm` •
-  {ref}`manage-logical-volumes` •
-  {ref}`iscsi-initiator-or-client`
-* **Multipath:**
-  {ref}`intro-to-multipath` •
-  {ref}`configuring-multipath` •
-  {ref}`multipath-configuration-examples` •
-  {ref}`common-multipath-tasks-and-procedures`
-* **OpenLDAP:**
-  {ref}`intro-to-openldap` •
-  {ref}`install-openldap` •
-  {ref}`ldap-access-control` •
-  {ref}`ldap-replication` •
-  {ref}`ldap-users-and-groups` •
-  {ref}`ldap-and-tls` •
-  {ref}`ldap-backup-and-restore` •
-  {ref}`ldap-saslauthd-authentication-intro` •
-  {ref}`ldap-saslauthd-kerberos` •
-  {ref}`ldap-client`
-* **Databases:**
-  {ref}`introduction-to-databases` •
-  {ref}`install-mysql` •
-  {ref}`install-postgresql`
-* **Backups and version control:**
-  {ref}`backups-and-version-control` •
-  {ref}`install-bacula` •
-  {ref}`install-rsnapshot` •
-  {ref}`back-up-using-shell-scripts` •
-  {ref}`install-etckeeper` •
-  {ref}`install-gitolite`
-
-
-### Networking
-
-* {ref}`intro-to-networking` •
-  {ref}`networking-key-concepts` •
-  {ref}`about-netplan` •
-  {ref}`configuring-networks`
-* **Network tools:**
-  {ref}`install-dns` •
-  {ref}`dpdk-with-open-vswitch` •
-  {ref}`install-doca-ofed` •
-  {ref}`traffic-shaping-tc-cake` •
-  {ref}`about-dpdk`
-* **Sharing:**
-  {ref}`ftp` •
-  {ref}`cups-print-server` •
-  {ref}`install-nfs`
-* **DHCP:**
-  {ref}`about-dhcp` •
-  {ref}`install-isc-kea` •
-  {ref}`install-isc-dhcp-server`
-* **Time:**
-  {ref}`about-time-synchronization` •
-  {ref}`serve-ntp-with-chrony` •
-  {ref}`chrony-client` •
-  {ref}`timedatectl-and-timesyncd`
-
-
-### Authentication
-
-* **Smart cards:**
-  {ref}`smart-card-authentication` •
-  {ref}`smart-card-authentication-with-ssh` •
-  {ref}`log-in-using-a-smart-card` •
-  {ref}`enable-smart-cards-in-snapped-browsers`
-* **Network user authentication:**
-  {ref}`intro-to-sssd` •
-  {ref}`sssd-with-active-directory` •
-  {ref}`sssd-with-ldap` •
-  {ref}`sssd-with-ldap-and-kerberos` •
-  {ref}`troubleshooting-sssd`
-* **Kerberos:**
-  {ref}`intro-to-kerberos` •
-  {ref}`install-a-kerberos-server` •
-  {ref}`configure-service-principals` •
-  {ref}`kerberos-encryption-types` •
-  {ref}`set-up-secondary-kdc` •
-  {ref}`basic-workstation-authentication` •
-  {ref}`kerberos-with-openldap-backend`
-
 
 ### Windows integration
 
@@ -365,9 +385,59 @@ Resources and interfaces
 Quality
 --------->
 
+### Accessibility
+
+#### Visual impairments
+
+* **Blindness:**
+  {ref}`get-started-with-the-screen-reader` •
+  {ref}`read-screen-aloud` •
+  {ref}`read-screen-in-braille` •
+  {ref}`navigate-the-screen-using-the-screen-reader` •
+  {ref}`read-documents-and-web-pages-using-the-screen-reader` •
+  {ref}`add-dictionary-entries` •
+  {ref}`orca-preferences` •
+  {ref}`orca-structural-navigation-commands`  •
+  {ref}`improve-screen-reader-usability`
+
+* **Low vision:**
+  {ref}`adjust-the-contrast` •
+  {ref}`change-text-size-on-the-screen` •
+  {ref}`magnify-a-screen-area` •
+  {ref}`make-the-keyboard-cursor-blink`
+
+#### Hearing impairments
+
+* **Alerts:**
+  {ref}`flash-the-screen-for-alert-sounds`
+
+#### Mobility impairments
+
+* **Mouse movement:**
+  {ref}`adjust-the-speed-of-the-mouse-and-touchpad` •
+  {ref}`click-and-move-the-mouse-pointer-using-the-keypad`
+
+* **Clicking and dragging:**
+  {ref}`adjust-the-double-click-speed` •
+  {ref}`simulate-a-right-mouse-click` •
+  {ref}`simulate-clicking-by-hovering`
+
+* **Keyboard use:**
+  {ref}`navigate-the-interface-using-the-keyboard` •
+  {ref}`manage-repeated-key-presses` •
+  {ref}`turn-on-bounce-keys` •
+  {ref}`turn-on-slow-keys` •
+  {ref}`turn-on-sticky-keys` •
+  {ref}`use-an-on-screen-keyboard`
+
+* **Development reference:**
+  {ref}`accessibility-stack` •
+  {ref}`at-spi-dbus-xml-interfaces`
+
 ### Security
 
-* {ref}`intro-to-security` •
+* **Introduction:**
+  {ref}`intro-to-security` •
   {ref}`security-suggestions` •
   {ref}`apparmor` •
   {ref}`firewalls` •
@@ -381,16 +451,16 @@ Quality
 * **VPNs:**
   {ref}`openvpn-client-implementations` •
   {ref}`install-openvpn`
-  * **WireGuard VPN:**
-    {ref}`intro-to-wireguard-vpn` •
-    {ref}`wireguard-vpn-peer-to-site` •
-    {ref}`wireguard-vpn-peer-to-site-on-router` •
-    {ref}`wireguard-on-an-internal-system` •
-    {ref}`wireguard-vpn-site-to-site` •
-    {ref}`vpn-as-the-default-gateway` •
-    {ref}`common-tasks-in-wireguard-vpn` •
-    {ref}`security-tips-for-wireguard-vpn` •
-    {ref}`troubleshooting-wireguard-vpn`
+* **WireGuard VPN:**
+  {ref}`intro-to-wireguard-vpn` •
+  {ref}`wireguard-vpn-peer-to-site` •
+  {ref}`wireguard-vpn-peer-to-site-on-router` •
+  {ref}`wireguard-on-an-internal-system` •
+  {ref}`wireguard-vpn-site-to-site` •
+  {ref}`vpn-as-the-default-gateway` •
+  {ref}`common-tasks-in-wireguard-vpn` •
+  {ref}`security-tips-for-wireguard-vpn` •
+  {ref}`troubleshooting-wireguard-vpn`
 * **Cryptography:**
   {ref}`intro-to-crypto-libraries` •
   {ref}`openssl` •
@@ -440,10 +510,44 @@ Customer/industry use-case
 
 ### Enterprise
 
-* {ref}`about-openstack`
-* **Clouds:**
+#### Identity management
+
+* **OpenLDAP:**
+  {ref}`intro-to-openldap` •
+  {ref}`install-openldap` •
+  {ref}`ldap-access-control` •
+  {ref}`ldap-replication` •
+  {ref}`ldap-users-and-groups` •
+  {ref}`ldap-and-tls` •
+  {ref}`ldap-backup-and-restore` •
+  {ref}`ldap-saslauthd-authentication-intro` •
+  {ref}`ldap-saslauthd-kerberos` •
+  {ref}`ldap-client`
+* **Kerberos:**
+  {ref}`intro-to-kerberos` •
+  {ref}`install-a-kerberos-server` •
+  {ref}`configure-service-principals` •
+  {ref}`kerberos-encryption-types` •
+  {ref}`set-up-secondary-kdc` •
+  {ref}`basic-workstation-authentication` •
+  {ref}`kerberos-with-openldap-backend`
+* **Network user authentication:**
+  {ref}`intro-to-sssd` •
+  {ref}`sssd-with-active-directory` •
+  {ref}`sssd-with-ldap` •
+  {ref}`sssd-with-ldap-and-kerberos` •
+  {ref}`troubleshooting-sssd`
+
+#### Clouds
+
+* **Cloud images:**
   {ref}`find-cloud-images` •
   {ref}`cloud-init`
+* **OpenStack:**
+  {ref}`about-openstack`
+
+#### Clusters
+
 * **High Availability:**
   {ref}`intro-to-high-availability` •
   {ref}`pacemaker-resource-agents` •
