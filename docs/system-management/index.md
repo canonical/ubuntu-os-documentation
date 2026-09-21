@@ -6,6 +6,10 @@ System management
 (system-management)=
 # System management
 
+:::{toctree}
+process-management
+:::
+
 ## Releases and support
 
 :::{toctree}
