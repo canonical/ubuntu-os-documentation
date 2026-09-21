@@ -13,14 +13,14 @@ System management
 (process-management)=
 # Process management
 
-Starting with init, everything your computer does is a process. Some people call these "jobs" or "units". Your init system tracks each process using a **Process ID (PID)** number that gets assigned assigns when the process begins.
+Starting with init, everything your computer does is a process. Some people call these "jobs" or "units". Your init system, systemd, tracks each process using a **Process ID (PID)** number that gets assigned when the process begins.
 
-In UNIX and Linux, everything is treated as a file. So, every running process has its own numerical subdirectory, named using its PID. These are found as `/proc/[PID]`. Information about the process is stored in files and subdirectories of that `[PID]` directory.
+In Linux, almost everything is treated as a file. Every running process has its own numerical subdirectory, named using its PID, found in `/proc/[PID]`, the `procfs` pseudo filesystem. Information about the process is stored in files and subdirectories of that `[PID]` directory.
 
 
 ## List running processes
 
-The {manpage}`ps <ps(1)>` command is used to display a list of your currently running processes. That tends to be a short list:
+The {manpage}`ps <ps(1)>` command is used to display a list of your currently running processes. That tends to be a short list, since it only includes processes running in your current terminal:
 
 ```{terminal}
 ps
@@ -36,6 +36,10 @@ The list includes:
 - **`TTY`**: the terminal associated with the command
 - **`TIME`**: total CPU usage time
 - **`CMD`**: the command executable name
+
+:::{note}
+In the `CMD` column, you may see entries inside square brackets (as in the next example). These are kernel threads, rather than user space processes.
+:::
 
 Using the `-ef` flags lists all processes but with detailed information:
 
@@ -85,6 +89,9 @@ MiB Swap:      0.0 total,      0.0 free,      0.0 used.    767.5 avail Mem
 
 Use the {kbd}`Q` key to exit.
 
+:::{note}
+`top` is the classic built-in monitor, but from Ubuntu 24.04 LTS onwards, the popular alternative {manpage}`htop(1)` is now also installed by default.
+:::
 
 ## Stop a process
 
@@ -102,7 +109,7 @@ Used by itself, `kill` sends a signal to terminate the process cleanly, includin
 - `kill -2` - sends a SIGINT to interrupt the process, as with `Ctrl+C`
 - `kill -9` - sends a SIGKILL, which is a last resort
 
-This list is by no means exhaustive. For more options, refer to the {manpage}`kill(1)` manual page.
+This list is by no means exhaustive. For more options, refer to the {manpage}`kill(1)` manual page. The related {manpage}`killall(1)` command can be used to terminate processes using their process name instead of the PID.
 
 
 ## Background and foreground processes
@@ -140,7 +147,7 @@ This list is by no means exhaustive. For more options, refer to the {manpage}`ki
 
 ## Process priority
 
-Some processes may be more important to you than others. For any specific process, you c tell the kernel to increase or decrease the priority of that processes, which changes the percentage of CPU time allocated to it. This is most useful when dealing with multiple concurrent processes.
+Some processes may be more important to you than others. For any specific process, you can tell the kernel to increase or decrease the priority of that processes, which changes the percentage of CPU time allocated to it. This is most useful when dealing with multiple concurrent processes.
 
 By default, all processes start with a priority of 0 (zero). The range of priority settings available goes from **-20**, the
 highest priority, to **19**, the lowest priority.
