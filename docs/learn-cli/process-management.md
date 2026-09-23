@@ -112,7 +112,7 @@ Used by itself, `kill` sends a signal to terminate the process cleanly, includin
 
 This list is by no means exhaustive. For more options, refer to the {manpage}`kill(1)` manual page.
 
-As an alternative, you can use {manpage}`pgrep <pgrep(1)>` and {manpage}`pkill <pkill(1)>` to find and terminate processes using their process name, instead of the PID. For example `pgrep firefox` will return the PID of the firefox process. Adding the `-a` flag (equivalent to `--list-all`) also provides the full command line:
+As an alternative, you can use {manpage}`pgrep <pgrep(1)>` and {manpage}`pkill <pkill(1)>` to find and terminate processes using their process name, instead of the PID. For example `pgrep firefox` will return the PID of the Firefox process. Adding the `-a` flag (equivalent to `--list-all`) also provides the full command line:
 
 ```{terminal}
 pgrep -a firefox
@@ -120,7 +120,7 @@ pgrep -a firefox
 6167 /snap/firefox/8929/usr/lib/firefox/firefox
 ```
 
-You can also run `pkill firefox` to terminate the firefox process. Adding the `-e` flag (equivalent to `--echo`) will additionally show the display name and PID of the process to be ended:
+You can also run `pkill firefox` to terminate the Firefox process. Adding the `-e` flag (equivalent to `--echo`) will additionally show the display name and PID of the process to be ended:
 
 ```{terminal}
 pkill -e firefox

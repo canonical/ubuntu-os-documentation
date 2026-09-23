@@ -125,6 +125,7 @@ eventName
 failover
 Fi
 Fileset
+Firefox
 Fn
 focusable
 fonts

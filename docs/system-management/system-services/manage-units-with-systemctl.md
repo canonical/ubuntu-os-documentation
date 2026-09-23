@@ -150,7 +150,7 @@ Then make it executable:
 sudo chmod +x /usr/local/bin/my-custom-service.sh
 ```
 
-Next, create the unit configuration file in `/etc/systemd/system/myservice.service` and add the follwing contents to define it:
+Next, create the unit configuration file in `/etc/systemd/system/myservice.service` and add the following contents to define it:
 
 ```{terminal}
 [Unit]
