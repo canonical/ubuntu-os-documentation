@@ -52,14 +52,14 @@ Using `initramfs` as a temporary filesystem provides the kernel with the essenti
 
 **Components involved:** `systemd`
 
-The first userspace program run by the kernel is `/sbin/init` -- the init system -- which, in Ubuntu, is a symlink to `systemd`.
+The first {term}`userspace` program run by the kernel is `/sbin/init` -- the init system -- which, in Ubuntu, is a symlink to `systemd`.
 
 `systemd` is the system service manager that loads all the necessary foundational processes and tools needed to prepare the user environment. It mounts additional drives that may be listed in `/etc/fstab`, and brings up all system services in parallel (logging, networking, Bluetooth).
 
 At this stage, there is a divergence depending on whether you are loading Ubuntu Desktop or Ubuntu Server.
 
 * For Ubuntu Server, `systemd` targets its default goal to `multi-user.target`, and provides a terminal view to the user.
-* For Ubuntu Desktop, `systemd` targets `graphical.target` instead, and continues to setting up the graphical user display as outlined below.
+* For Ubuntu Desktop, `systemd` targets `graphical.target` instead, and after fulfilling the requirements of `multi-user.target`, continues to setting up the graphical user display as outlined below.
 
 See {ref}`systemd-overview` for more details on `systemd` services.
 
@@ -73,9 +73,10 @@ GDM3 starts the display server (Wayland or X.Org) to handle graphics, and render
 
 ## User Session
 
-**Components involved:** GNOME Desktop
+**Components involved:** display manager (e.g. GNOME Desktop, KDE, Sway)
 
-At this point, the user is asked to authenticate. After the password has been accepted, the GDM3 hands off control to the user session. It launches the GNOME Shell desktop environment, applies the user's personal settings, and starts any background applications.
+At this point, the user is asked to authenticate. After the password has been accepted, the GDM3 hands off control to the user session. It launches the desktop environment, applies the user's personal settings, and starts the {ref}`systemd <systemd-overview>` user session, which can then start systemd user units such as services and timers, etc.
+
 
 ## Process summary
 
@@ -108,7 +109,7 @@ kanban
     DisplayServer["GDM starts the Display Server (Wayland or X.Org)"]
     LoginScreen["GDM renders the graphical login screen"]
 
-  step6["<a href='#user-session-gnome-desktop'>User session</a><br>(Desktop only)"]
+  step6["<a href='#user-session'>User session</a><br>(Desktop only)"]
     UserEnters["User enters password and authenticates"]
     GDMHandoff["GDM hands off control to the user session"]
     GnomeShell["GNOME Shell desktop environment is launched"]

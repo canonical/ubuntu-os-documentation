@@ -817,7 +817,7 @@ Expanded Security Maintenance
 
 ESP
 EFI System Partition
-    Runs the bootloader during the hardware initialization phase of a system's boot cycle.
+    Stores the system bootloader started by the computer's firmware during the boot procedure.
 
 ESXi
     A bare-metal virtualization platform created by VMWare that enables
@@ -1004,7 +1004,7 @@ GNU Debugger
     * Debugging
 
 GDM3
-GNOME Desktop Manager
+GNOME Display Manager
     During the boot process, GDM3 starts the display server (Wayland or X.Org) to handle graphics, and renders the graphical login screen that the user interacts with.
 
 GELF
@@ -1101,7 +1101,7 @@ GPS daemon
 
 GPT
 GUID Partition Table
-    *Work in progress*
+    A data structure used to describe partitioning of a block storage device.
 
 GPU
 Graphics Processing Unit

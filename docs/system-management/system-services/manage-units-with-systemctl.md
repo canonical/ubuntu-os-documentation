@@ -19,16 +19,23 @@ Once a {ref}`systemd unit file <systemd-overview>` (such as a service) exists, y
 
 The following `systemctl` commands are available:
 
-| Command                            | Description                                                  |
-| ---------------------------------- | ------------------------------------------------------------ |
-| `sudo systemctl start <unit>`      | Starts the unit immediately (not on reboot)                  |
-| `sudo systemctl stop <unit>`       | Stops the running unit                                       |
-| `sudo systemctl restart <unit>`    | Restarts the unit (if running), or starts it (if stopped)    |
-| `sudo systemctl reload <unit>`     | Reloads the unit's config without stopping it (if supported) |
-| `sudo systemctl enable <unit>`     | Enables the unit to start automatically at boot              |
-| `sudo systemctl disable <unit>`    | Prevents the unit from starting at boot                      |
-| `sudo systemctl status <unit>`     | Shows status, recent logs, and active state info             |
-| `sudo systemctl is-enabled <unit>` | Checks whether the unit is enabled to start at boot          |
+| Command                              | Description                                                  |
+| ------------------------------------ | ------------------------------------------------------------ |
+| `sudo systemctl start <unit>`        | Starts the unit immediately (not on reboot)                  |
+| `sudo systemctl stop <unit>`         | Stops the running unit                                       |
+| `sudo systemctl restart <unit>`      | Restarts the unit (if running), or starts it (if stopped)    |
+| `sudo systemctl reload <unit>`       | Reloads the unit's config without stopping it (if supported) |
+| `sudo systemctl enable <unit>`       | Enables the unit to start automatically at boot              |
+| `sudo systemctl disable <unit>`      | Prevents the unit from starting at boot                      |
+| `systemctl show <unit>`              | View all the low-level information about the unit            |
+| `systemctl status <unit>`            | Shows status, recent logs, and active state info             |
+| `systemctl is-enabled <unit>`        | Checks whether the unit is enabled to start at boot          |
+| `systemctl cat <unit>`               | Inspect the full configuration of the unit                   |
+| `systemctl list-dependencies <unit>` | Explore how a unit relates to other components               |
+| `systemctl --user restart <unit>`    | Apply a change to your user account                          |
+
+
+By default, invoking `systemctl` (and `journalctl`) applies the `--system` flag, so that changes are applied system-wide. If you add the `--user` flag, you are managing services tied to your specific user account, which requires no root privileges.
 
 For a full list and description of the commands available through `systemctl`, refer to the {manpage}`systemctl(1)` manual page.
 
@@ -53,42 +60,42 @@ You can also look for services that contain a specific name, for example to find
 systemctl -a | grep ssh
 ```
 
-To view the current status of a service, such as the `libvirtd.service`:
+To view the current status of a service, such as the `ssh.service`:
 
 ```{terminal}
-sudo systemctl status libvirtd.service
+sudo systemctl status ssh.service
 ```
 
-To manually start the `libvirtd.service` process:
+To manually start the `ssh.service` process:
 
 ```{terminal}
-sudo systemctl start libvirtd.service
+sudo systemctl start ssh.service
 ```
 
-To inspect the full configuration of the `libvirt` service (including any customizations):
+To inspect the full configuration of the `ssh` service (including any customizations):
 
 ```{terminal}
-systemctl cat libvirtd.service
+systemctl cat ssh.service
 ```
 
-One can also explore how a unit relates to other components in the system using `systemctl list-dependencies`. If we use `libvirt` as our example:
+One can also explore how a unit relates to other components in the system using `systemctl list-dependencies`:
 
 ```{terminal}
-systemctl list-dependencies libvirtd.service
+systemctl list-dependencies ssh.service
 ```
 
-This command displays the **unit dependency tree**, listing other units it either "Requires" (the unit cannot start without the dependency) or "Wants" (the dependency is desirable but not mandatory). It shows all systemd units the `libvirt.service` depends on, such as sockets, D-Bus interfaces, or networking targets.
+This command displays the **unit dependency tree**, listing other units it either "Requires" (the unit cannot start without the dependency) or "Wants" (the dependency is desirable but not mandatory). It shows all systemd units the `ssh.service` depends on, such as sockets, D-Bus interfaces, or networking targets.
 
 You can also add `--reverse` to see the reverse dependencies, i.e., which units depend on the given one:
 
 ```{terminal}
-systemctl list-dependencies --reverse libvirtd.service
+systemctl list-dependencies --reverse ssh.service
 ```
 
 To view all the low-level information about the unit, use `show`:
 
 ```{terminal}
-systemctl show libvirtd.service
+systemctl show ssh.service
 ```
 
 ## Diagnose problematic units
@@ -105,10 +112,10 @@ The `systemd-analyze blame` command is particularly useful for checking which se
 systemd-analyze blame
 ```
 
-To stop a currently running process, for example, `libvirtd.service` (which will close any running libvirt instances):
+To stop a currently running process, for example, `ssh.service` (which will close any running `ssh` instances):
 
 ```{terminal}
-sudo systemctl stop libvirtd.service
+sudo systemctl stop ssh.service
 ```
 
 
@@ -116,14 +123,15 @@ sudo systemctl stop libvirtd.service
 
 It is possible to create custom systemd services. In this example we will create a simple one.
 
-First, we create the script that will be our service and make it executable.
+First, we create the script that will be our service:
 
 ```{terminal}
-touch ~/service.sh
+touch /usr/local/bin/my-custom-service.sh
 ```
 
+Add the following contents to the file:
+
 ```{terminal}
-sudo tee ~/service.sh <<'EOF'
 #!/bin/bash
 
 DATE=$(date '+%Y-%m-%d %H:%M:%S')
@@ -134,27 +142,26 @@ do
   echo "Service is running...";
   sleep 30;
 done
-EOF
 ```
 
+Then make it executable:
+
 ```{terminal}
-sudo chmod +x ~/service.sh
+sudo chmod +x /usr/local/bin/my-custom-service.sh
 ```
 
-Next, create the unit configuration file to define it:
+Next, create the unit configuration file in `/etc/systemd/system/myservice.service` and add the follwing contents to define it:
 
 ```{terminal}
-sudo tee /etc/systemd/system/myservice.service <<EOF
 [Unit]
 Description=This is an example of a simple systemd service.
 
 [Service]
 Type=simple
-ExecStart=/bin/bash /home/ubuntu/service.sh
+ExecStart=/bin/bash /usr/local/bin/my-custom-service.sh
 
 [Install]
 WantedBy=multi-user.target
-EOF
 ```
 
 Then we must give the file permissions:
@@ -163,17 +170,7 @@ Then we must give the file permissions:
 sudo chmod 644 /etc/systemd/system/myservice.service
 ```
 
-The service is now ready for us to interact with using `systemctl` -- for example, we can start it:
-
-```{terminal}
-sudo systemctl start myservice.service
-```
-
-And check its status:
-
-```{terminal}
-sudo systemctl status myservice.service
-```
+The service is now ready for us to interact with
 
 :::{note}
 Custom systemd service unit files should be created under `/etc/systemd/system/`.
@@ -192,11 +189,7 @@ A timer unit triggers a corresponding service unit at a scheduled time or under 
 * Scheduling weekly/monthly tasks
 * Delaying services until idle
 
-For example, to set the timer to run a job every week:
-
-```{terminal}
-nano /etc/systemd/system/foo.timer
-```
+For example, to set the timer to run a job every week, edit the `/etc/systemd/system/foo.timer` file to add the following:
 
 ```ini
 [Unit]
@@ -210,11 +203,7 @@ Persistent=true
 WantedBy=timers.target
 ```
 
-Then, specify what job should be run:
-
-```{terminal}
-nano /etc/systemd/system/foo.service
-```
+Then, specify what job should be run by adding the following to the `/etc/systemd/system/foo.service` file:
 
 ```ini
 [Unit]

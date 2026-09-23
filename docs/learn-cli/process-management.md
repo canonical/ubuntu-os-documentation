@@ -13,14 +13,14 @@ System management
 (process-management)=
 # Process management
 
-Starting with init, everything your computer does is a process. Some people call these "jobs" or "units". Your init system, systemd, tracks each process using a **Process ID (PID)** number that gets assigned when the process begins.
+Starting with init, everything your computer does is a process. Some people call these "jobs" or "units". Your init system, {ref}`systemd <systemd-overview>`, tracks each process using a **Process ID (PID)** number that gets assigned when the process begins.
 
 In Linux, almost everything is treated as a file. Every running process has its own numerical subdirectory, named using its PID, found in `/proc/[PID]`, the `procfs` pseudo filesystem. Information about the process is stored in files and subdirectories of that `[PID]` directory.
 
 
 ## List running processes
 
-The {manpage}`ps <ps(1)>` command is used to display a list of your currently running processes. That tends to be a short list, since it only includes processes running in your current terminal:
+Executing the {manpage}`ps <ps(1)>` command displays a list of processes running in your current terminal. That tends to be a short list, and it includes the `ps` command itself:
 
 ```{terminal}
 ps
@@ -93,6 +93,7 @@ Use the {kbd}`Q` key to exit.
 `top` is the classic built-in monitor, but from Ubuntu 24.04 LTS onwards, the popular alternative {manpage}`htop(1)` is now also installed by default.
 :::
 
+
 ## Stop a process
 
 Stopping a foreground process that's running in your terminal is done using the standard {kbd}`Ctrl` + {kbd}`C`. By comparison, background processes are less straightforward to stop. First you need to find the PID for the process you want to stop.
@@ -109,7 +110,23 @@ Used by itself, `kill` sends a signal to terminate the process cleanly, includin
 - `kill -2` - sends a SIGINT to interrupt the process, as with `Ctrl+C`
 - `kill -9` - sends a SIGKILL, which is a last resort
 
-This list is by no means exhaustive. For more options, refer to the {manpage}`kill(1)` manual page. The related {manpage}`killall(1)` command can be used to terminate processes using their process name instead of the PID.
+This list is by no means exhaustive. For more options, refer to the {manpage}`kill(1)` manual page.
+
+As an alternative, you can use {manpage}`pgrep <pgrep(1)>` and {manpage}`pkill <pkill(1)>` to find and terminate processes using their process name, instead of the PID. For example `pgrep firefox` will return the PID of the firefox process. Adding the `-a` flag (equivalent to `--list-all`) also provides the full command line:
+
+```{terminal}
+pgrep -a firefox
+
+6167 /snap/firefox/8929/usr/lib/firefox/firefox
+```
+
+You can also run `pkill firefox` to terminate the firefox process. Adding the `-e` flag (equivalent to `--echo`) will additionally show the display name and PID of the process to be ended:
+
+```{terminal}
+pkill -e firefox
+
+firefox killed (pid 6167)
+```
 
 
 ## Background and foreground processes
@@ -127,19 +144,19 @@ This list is by no means exhaustive. For more options, refer to the {manpage}`ki
   :output-only:
   [1] 18531
   ```
-  The job is running in the background, and you are not actively interacting with it.
+  The job is running in the background, and you are not actively interacting with it. Note that if you close the terminal window, it will kill remove any running processes. To leave a process running across sessions, use a {ref}`terminal multiplexer <terminal-multiplexers>` like `tmux`, or use a {ref}`systemd service <manage-units-with-systemctl>`.
 
 **List running processes**
-: To list your user's running jobs, use the _[`jobs`](https://manpages.ubuntu.com/manpages/stonking/man1/jobs.1posix.html)_ command. The command has some useful parameters:
+: To list your user's running jobs, use the {manpage}`jobs <jobs(1)>` command. The command has some useful parameters:
   - **`-l`** includes the PIDS in the list
   - **`-r`** lists only running jobs
   - **`-s`** lists only stopped jobs
 
 **Move from foreground to background**
-: If you run a job from the terminal and it takes a long time to complete, you may want to switch the job to the background so that you can do other things while you wait. To do this, use {kbd}`Ctrl` + {kbd}`Z`, which will suspend the job. Then use the _[`bg`](https://manpages.ubuntu.com/manpages/stonking/man1/bg.1posix.html)_ command to move it to the background. 
+: If you run a job from the terminal and it takes a long time to complete, you may want to switch the job to the background so that you can do other things while you wait. To do this, use {kbd}`Ctrl` + {kbd}`Z`, which will suspend the job. Then use the {manpage}`bg <bg(1)>` command to move it to the background. 
 
 **Move from background to foreground**
-: When you are ready to interact with a background job, use the _[`fg`](https://manpages.ubuntu.com/manpages/stonking/man1/fg.1posix.html)_ command. By default, this restores the most recent background job to the foreground. If you have multiple background jobs running and want to restore a specific job, use the job number, e.g. `fg %3`.
+: When you are ready to interact with a background job, use the {manpage}`fg <fg(1)>` command. By default, this restores the most recent background job to the foreground. If you have multiple background jobs running and want to restore a specific job, use the job number, e.g. `fg %3`.
 
 **End a background job**
 : To kill a specific background job without restoring it to the foreground, either use `kill` with the PID of the job, or use the job number from the jobs list (e.g. `kill %2`).
@@ -270,8 +287,8 @@ Manual pages referenced in this page:
 
 * Finding PIDs: {manpage}`ps(1)` and {manpage}`top(1)`
 * End a process: {manpage}`kill(1)`
-* List running jobs: _[`jobs`](https://manpages.ubuntu.com/manpages/stonking/man1/jobs.1posix.html)_
-* Background and foreground: _[`bg`](https://manpages.ubuntu.com/manpages/stonking/man1/bg.1posix.html)_ and _[`fg`](https://manpages.ubuntu.com/manpages/stonking/man1/fg.1posix.html)_
+* List running jobs: {manpage}`jobs(1)`
+* Background and foreground: {manpage}`bg` and {manpage}`fg`
 * {manpage}`nice(1)` and {manpage}`renice(1)`
 * Regular scheduling with {manpage}`cron(8)` and {manpage}`crontab(5)`
 * One-off scheduling with {manpage}`at(1)`

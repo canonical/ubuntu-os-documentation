@@ -16,17 +16,16 @@ System management
 
 ## Systemd in the boot process
 
-Systemd is the {ref}`default init system <boot-process-init-system>` in Ubuntu. This makes it the first userspace program run by the kernel during the boot process -- as the first process, it is given a PID of 1.
+Systemd is the {ref}`default init system <boot-process-init-system>` in Ubuntu. This makes it the first userspace program run by the kernel during the boot process -- as the first process, it is given a Process ID ({term}`PID`) of 1.
 
-As the init system, systemd is responsible for bringing up and maintaining all subsequent processes. It provides aggressive parallelization capabilities, using socket and D-Bus activation for starting services. It offers on-demand starting of daemons, keeps track of processes using Linux control groups, maintains mount and auto-mount points, and implements an elaborate transactional dependency-based service control logic.
+As the init system, systemd is responsible for bringing up and maintaining all subsequent processes. It starts up target services in parallel while respecting their dependency requirements, and supports automatic starting via socket activation, {term}`D-Bus` and more. It offers on-demand starting of daemons, keeps track of processes using Linux control groups, and maintains mount and auto-mount points.
 
-Systemd provides the {ref}`journald logging daemon <system-logging>`, along with several additional daemons to control basic system configuration like the hostname (`systemd-hostnamed`), date (`systemd-timedated`), and network interfaces (`systemd-networkd`). For more details, see the {manpage}`systemd(1)` and related manual pages.
+To store output logs of services, systemd provides the {ref}`journald logging daemon <system-logging>`. Many other basic system configuration tools are included, like `systemd-hostnamed` for the host name, time synchronization (`systemd-timedated`), and network management (`systemd-networkd`). For more details, see the {manpage}`systemd(1)` and related manual pages.
 
 
 ## Units
 
 Units represent general system resources that can be managed by systemd, such as devices, mounts, services, sockets, timers, etc. A unit is started if (and when) another unit depends on it. During the boot process, systemd starts a "root unit" that subsequently expands its dependencies as processes are brought up.
-
 
 
 ### Unit types
@@ -48,7 +47,7 @@ For a full reference on available units, file types, and syntax, see the {manpag
 
 ### Unit definition files
 
-Units are defined in plain-text `.ini`-style files that can be found in `/etc/systemd/system` or `/lib/systemd/system`, and their subdirectories. These files contain information about the unit, how it should be run, and any dependencies it has. For a unit to start during boot, it must be a dependency of an existing boot target, beginning with the initial root unit, `default.target`.
+Units are defined in plain-text `.ini`-style files that can be found in `/etc/systemd/system` (your configuration preferences and custom units) or `/lib/systemd/system` (from installed packages), and their subdirectories. These files contain information about the unit, how it should be run, and any dependencies it has. For a unit to start during boot, it must be a dependency of an existing boot target, beginning with the initial root unit, `default.target`.
 
 When systemd is run as a system instance, it interprets the configuration file `/etc/systemd/system.conf` and the files in the `/etc/systemd/system.conf.d directory`. When run as a user instance, it interprets the configuration file `user.conf` and the files in `user.conf.d` directories. 
 
@@ -59,14 +58,12 @@ The following example defines a service **foo**, in a file named `/lib/systemd/s
 Description=Unit that runs the foo daemon
 Documentation=man:foo(1)
 [Service]
-Type=forking
-Environment=statedir=/var/cache/foo
+Type=simple
 ExecStartPre=/usr/bin/mkdir -p ${statedir}
 ExecStart=/usr/bin/foo-daemon --arg1 "hello world" --statedir ${statedir}
 [Install]
 WantedBy=multi-user.target
 ```
-
 
 
 ### Customizing units
@@ -79,7 +76,7 @@ A more comfortable way to edit such overrides is using `systemctl`:
 sudo systemctl edit <unit_name>
 ```
 
-This command opens a drop-in override file for the service under `/etc/systemd/system/<unit_name>.service.d/`, allowing customizations without editing the base unit.
+This command opens a drop-in override file for the service under `/etc/systemd/system/<unit_name>.service.d/`, allowing customizations without editing the base unit. We can also use `edit --full` to replace the whole unit.
 
 The full, merged content of a unit file, including any overrides, can be viewed using:
 
