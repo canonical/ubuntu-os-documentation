@@ -46,7 +46,7 @@ You may be wondering: "why three separate channels? Why not just one?".
 
 The answer is that separating normal output from error output gives us much more flexibility. We can save the output of a command to a file while still seeing errors on screen -- or silence errors entirely while saving results. We'll see exactly how in the next sections.
 
-
+(cli-redirecting-output)=
 ### Redirecting output
 
 Normally, a command's output goes straight to our terminal screen. We can tell the shell to send it somewhere else instead -- like a file.

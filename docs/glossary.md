@@ -392,7 +392,7 @@ bind
     *Work in Progress*
 
 bindDN
-    bindDN is a distinguished name ({term}`DN`) that specifies the client or connection to authenticate to an LDAP directory server. A bindDN is supplied during a {term}`bind` operation that authenticates and authorizes the client for subsequent operations. 
+    bindDN is a distinguished name ({term}`DN`) that specifies the client or connection to authenticate to an LDAP directory server. A bindDN is supplied during a {term}`bind` operation that authenticates and authorizes the client for subsequent operations.
 
 BIOS
 Basic Input/Output System
@@ -578,6 +578,9 @@ Database link
 
     Related topic(s):
     * Databases
+
+D-Bus
+    *Work in progress*
 
 DC
 Domain Component
@@ -815,6 +818,10 @@ Expanded Security Maintenance
     older {term}`LTS` releases of the Ubuntu operating system after the LTS
     standard support period has ended.
 
+ESP
+EFI System Partition
+    Stores the system bootloader started by the computer's firmware during the boot procedure.
+
 ESXi
     A bare-metal virtualization platform created by VMWare that enables
     multiple virtual machines to operate on a single physical server.
@@ -999,6 +1006,10 @@ GNU Debugger
     Related topic(s):
     * Debugging
 
+GDM3
+GNOME Display Manager
+    During the boot process, GDM3 starts the display server (Wayland or X.Org) to handle graphics, and renders the graphical login screen that the user interacts with.
+
 GELF
 Graylog Extended Log Format
     GELF is a logging driver that allow logs to be forwarded in {term}`JSON`
@@ -1090,6 +1101,10 @@ GPS daemon
 
     Related topic(s):
     * Networking
+
+GPT
+GUID Partition Table
+    A data structure used to describe partitioning of a block storage device.
 
 GPU
 Graphics Processing Unit
@@ -1294,6 +1309,10 @@ init
 initialization
     *Work in Progress*
 
+initramfs
+Initial RAM Filesystem
+    Ephemeral filesystem used by the kernel during the boot process.
+
 Intel-TDX
 Intel Trust Domain Extensions
     Intel-TDX is a hardware-based confidential computing technology that creates
@@ -1456,6 +1475,9 @@ Key Distribution Center
 keepalive
     *Work in Progress*
 
+kernel ring buffer
+    The kernel ring buffer is maintained by the kernel and stores information about kernel events. It can be used for troubleshooting by a system administrator, using a tool like `dmesg` to view the contents.
+
 Kerberos
     *Work in Progress*
 
@@ -1606,6 +1628,10 @@ MAC address
 {spellexception}`manpage`
 manual page
     *Work in Progress*
+
+MBR
+{spellexception}`Master` Boot Record
+    In older, BIOS-based systems, the MBR stores the initial bootloader code.
 
 MCE
 Machine Check Exception
@@ -1946,6 +1972,10 @@ pockets
 POSIX
 Portable Operating System Interface (for UNIX)
     *Work in Progress*
+
+POST
+Power-On Self-Test
+    A hardware check performed, by the system firmware, after the system has been powered on.
 
 Postcopy
     *Work in Progress*

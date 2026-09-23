@@ -23,6 +23,8 @@ autoinstall
 autorid
 backend
 backends
+backport
+backported
 backtrace
 Bacula
 Balena
@@ -123,6 +125,7 @@ eventName
 failover
 Fi
 Fileset
+Firefox
 Fn
 focusable
 fonts
@@ -185,6 +188,7 @@ Joomla
 journald
 journaled
 journaling
+kanban
 KDC's
 KDCs
 kdump
@@ -223,6 +227,9 @@ localhost's
 Lockdown
 lockfile
 Logentries
+Logfile
+Logfiles
+Logrotate
 Logstash
 Logwatch
 Logwatch's
@@ -356,6 +363,7 @@ RRs
 rsnapshot
 rst
 Rsync
+Rsyslog
 sandboxed
 Sandboxing
 Saslauthd
@@ -475,6 +483,7 @@ virtualize
 virtualized
 virtualizer
 VLANs
+vmlinuz
 VM's
 VMs
 VPN
