@@ -54,7 +54,19 @@ root           4       2  0 Aug26 ?        00:00:00 [kworker/R-rcu_gp]
 [...]
 ```
 
-The returned list can be overwhelming (so it's truncated here for brevity), but you can pipe the list through `grep` when searching for something specific in the output. Alternatively, you can list all the processes of a specific command or daemon:
+The returned list can be overwhelming (so it's truncated here for brevity), but you can pipe the list through `grep` when searching for something specific in the output:
+
+```{terminal}
+ps -efww | grep firefox
+
+user      42764    4532 20 10:31 ?        01:19:46 /snap/firefox/8929/usr/lib/firefox/firefox
+user      42826    4334  0 10:31 ?        00:00:00 /snap/firefox/8929/usr/lib/firefox/crashhelper 42764 9 /tmp/ 11 20260915102548
+user      42917   42764  0 10:31 ?        00:00:00 /snap/firefox/8929/usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {16797a37-5f00-4ab2-b776-be944f2490da} -parentPid 42764 -greomni /snap/firefox/8929/usr/lib/firefox/omni.ja -appomni /snap/firefox/8929/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8929/usr/lib/firefox/browser 1 forkserver
+```
+
+Using the `-ww` flag in addition to `-ef` enables long commands and line wrapping -- without `-ww` the output gets truncated at the terminal line end (which may be preferred in some circumstances).
+
+Alternatively, you can list all the processes of a specific command or daemon:
 
 ```{terminal}
 ps -C systemd
