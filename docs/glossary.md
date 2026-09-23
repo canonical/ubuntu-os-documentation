@@ -392,7 +392,7 @@ bind
     *Work in Progress*
 
 bindDN
-    bindDN is a distinguished name ({term}`DN`) that specifies the client or connection to authenticate to an LDAP directory server. A bindDN is supplied during a {term}`bind` operation that authenticates and authorizes the client for subsequent operations. 
+    bindDN is a distinguished name ({term}`DN`) that specifies the client or connection to authenticate to an LDAP directory server. A bindDN is supplied during a {term}`bind` operation that authenticates and authorizes the client for subsequent operations.
 
 BIOS
 Basic Input/Output System
@@ -1630,9 +1630,11 @@ manual page
     *Work in Progress*
 
 <!-- vale off -->
+
 MBR
 Master Boot Record
     In older, BIOS-based systems, the MBR stores the initial bootloader code.
+
 <!-- vale on -->
 
 MCE
