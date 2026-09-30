@@ -14,15 +14,17 @@ System management
 
 The Linux kernel is the primary bridge between your computer's physical hardware (CPU, memory, storage, graphics) and the software applications you run. When an application needs to write a file to disk, allocate memory, or display visuals, it requests the kernel to perform that task. This hardware abstraction allows software to run reliably across thousands of different computer models without requiring custom code for every specific component.
 
-![kernel](../images/kernel.png)
+![kernel](/images/kernel.png)
 
 ## System protection and kernel isolation
 
 To safeguard system integrity, Ubuntu separates software execution into two distinct environments:
 
-- **Kernel space** (kernel mode): Reserved exclusively for the kernel and core system hardware routines. Code running here has unrestricted hardware access.
+Kernel space (kernel mode)
+: Reserved exclusively for the kernel and core system hardware routines. Code running here has unrestricted hardware access.
 
-- **User space** (user mode): Where everyday applications (browsers, text editors, background services) run with restricted access.
+User space (user mode)
+: Where everyday applications (browsers, text editors, background services) run with restricted access.
 
 This isolation prevents application crashes in user space from bringing down your entire computer, as the kernel safely terminates failing processes without disrupting the rest of the system.
 
@@ -35,17 +37,22 @@ Kernel modules act like dynamic device drivers, extending kernel functionality w
 
 Administrators can also:
 
-- **Load or remove modules**: use {manpage}`modprobe <modprobe(8)>` to insert or unload optional modules at runtime.
-- **Configure module behavior**: customize module parameters or blocklist specific drivers by creating configuration files in `/etc/modprobe.d/` (see {manpage}`modprobe.d(5)`).
+Load or remove modules
+: Use {manpage}`modprobe <modprobe(8)>` to insert or unload optional modules at runtime.
+
+Configure module behavior
+: Customize module parameters or blocklist specific drivers by creating configuration files in `/etc/modprobe.d/` (see {manpage}`modprobe.d(5)`).
 
 
 ## Ubuntu kernel release tracks
 
 Long Term Support (LTS) releases of Ubuntu offer two kernel variants depending on whether you prioritize long-term predictability or modern hardware support:
 
-- **General Availability (GA)**: Shipped by default on Ubuntu Server. The GA kernel stays on the same kernel version throughout its 5-year support lifecycle, receiving only critical security and stability patches (extended by [Ubuntu Pro](https://ubuntu.com/pro) to 10/15 years).
+General Availability (GA)
+: Shipped by default on Ubuntu Server. The GA kernel stays on the same kernel version throughout its 5-year support lifecycle, receiving only critical security and stability patches (extended by [Ubuntu Pro](https://ubuntu.com/pro) to 10/15 years).
 
-- **Hardware Enablement (HWE)**: The opt-in HWE kernel continuously updates to newer kernel versions backported from later Ubuntu releases to ensure new laptops, processors, and graphics hardware work out of the box (After the next LTS is available the HWE kernel stays and from here also is fully supported in the 5/10/15 years pattern). Selected by default on later Ubuntu point releases to ensure the install media can run on the widest available set of hardware out there.
+Hardware Enablement (HWE)
+: The opt-in HWE kernel continuously updates to newer kernel versions backported from later Ubuntu releases to ensure new laptops, processors, and graphics hardware work out of the box (After the next LTS is available the HWE kernel stays and from here also is fully supported in the 5/10/15 years pattern). Selected by default on later Ubuntu point releases to ensure the install media can run on the widest available set of hardware out there.
 
 
 ## How Ubuntu maintains the kernel
