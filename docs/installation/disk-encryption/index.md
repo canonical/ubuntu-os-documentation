@@ -8,7 +8,6 @@ Installation
 # Disk encryption
 
 :::{toctree}
-:hidden:
 :titlesonly:
 
 hardware-backed-disk-encryption

@@ -14,11 +14,11 @@ Authentication
 
 ## Introduction
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 intro-to-kerberos
-```
+:::
 
 ## Set up Kerberos
 
@@ -28,7 +28,7 @@ You will need a properly configured DNS server set up before you begin. See the 
 
 We recommend following this set of how-to guides in the order presented for best results.
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 Install a Kerberos server <install-a-kerberos-server>
@@ -37,5 +37,5 @@ Kerberos encryption types <kerberos-encryption-types>
 Set up secondary KDC <set-up-secondary-kdc>
 Basic workstation authentication <basic-workstation-authentication>
 Kerberos with OpenLDAP backend <kerberos-with-openldap-backend>
-```
+:::
 

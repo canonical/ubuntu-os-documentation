@@ -8,7 +8,7 @@ Command line
 
 Tutorials and guided paths for the command line interface on Ubuntu.
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 welcome-to-the-terminal
@@ -18,4 +18,4 @@ cli-in-depth
 process-management
 cli-cheatsheet
 terminal-multiplexers
-```
+:::

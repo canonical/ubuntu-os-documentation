@@ -17,21 +17,21 @@ High Availability is a way to ensure minimal downtime if and when system failure
 
 ## Introduction
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 Introduction to High Availability <intro-to-high-availability>
-```
+:::
 
 
 ## Key concepts
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 Pacemaker resource agents <pacemaker-resource-agents>
 Pacemaker fence agents <pacemaker-fence-agents>
-```
+:::
 
 
 ## `crmsh` migration
@@ -40,18 +40,18 @@ In Ubuntu 23.04 (Lunar) and onward, `pcs` became the recommended and supported t
 
 To migrate from `crmsh` to `pcs`, refer to our reference table of {ref}`corresponding commands <migrate-from-crmsh-to-pcs>`.
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 Migrate from crmsh to pcs <migrate-from-crmsh-to-pcs>
-```
+:::
 
 ## DRBD
 
 Distributed Replicated Block Device (DRBD) mirrors block devices between multiple hosts. This guide shows how to install and configure a DRBD.
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 Install a Distributed Replicated Block Device (DRBD) <install-drbd>
-```
+:::
