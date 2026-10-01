@@ -43,5 +43,6 @@ system-utilities/index
 :::{toctree}
 :maxdepth: 1
 
+what-is-the-linux-kernel
 hardware/index
 :::
