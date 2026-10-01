@@ -17,6 +17,8 @@ High Availability is a way to ensure minimal downtime if and when system failure
 
 ## Introduction
 
+If you are new to High Availability, start with our introduction for an overview of the important terminology and concepts.
+
 :::{toctree}
 :titlesonly:
 
@@ -25,6 +27,8 @@ Introduction to High Availability <intro-to-high-availability>
 
 
 ## Key concepts
+
+Pacemaker manages clustered services using agents. Learn more about the different agents and what they do.
 
 :::{toctree}
 :titlesonly:

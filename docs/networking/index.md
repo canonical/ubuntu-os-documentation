@@ -51,6 +51,8 @@ If you need to share network resources between Linux and Windows systems, see ou
 
 ## Time
 
+Keep your system clock accurate by synchronizing it over the network.
+
 :::{toctree}
 :maxdepth: 1
 
@@ -60,6 +62,8 @@ time/index
 
 ## DHCP
 
+Automatically assign IP addresses to devices on your network with a DHCP server.
+
 :::{toctree}
 :maxdepth: 1
 
@@ -68,6 +72,8 @@ dhcp/index
 
 
 ## Network tools
+
+Additional networking services and utilities, including DNS name resolution, virtual switching and traffic management.
 
 :::{toctree}
 :maxdepth: 1

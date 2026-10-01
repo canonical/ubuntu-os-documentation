@@ -6,6 +6,8 @@ Security
 (wireguard-vpn)=
 # WireGuard VPN
 
+WireGuard is a modern, high-performance VPN. These guides show how to set it up, and how to configure it to suit your setup.
+
 :::{toctree}
 :titlesonly:
 

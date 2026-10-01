@@ -7,7 +7,11 @@ Accessibility
 (mobility-impairments)=
 # Mobility impairments
 
+Ubuntu has a range of settings to make the mouse, touchpad, and keyboard easier to use.
+
 ## Mouse movement
+
+Adjust the pointer speed, or control the pointer from the number keypad.
 
 :::{toctree}
 :titlesonly:
@@ -18,6 +22,8 @@ click-and-move-the-mouse-pointer-using-the-keypad
 
 ## Clicking and dragging
 
+Here we present alternatives to physical clicking, including adjusting the double-click speed, simulating a right click, and clicking by hovering.
+
 :::{toctree}
 :titlesonly:
 
@@ -27,6 +33,8 @@ simulate-clicking-by-hovering
 :::
 
 ## Keyboard use
+
+Adapt how the keyboard responds to key presses, or use an on-screen keyboard instead of a physical one.
 
 :::{toctree}
 :titlesonly:
