@@ -6,6 +6,8 @@ Security
 (openssh)=
 # OpenSSH
 
+OpenSSH is the most widely used implementation of the Secure Shell (SSH) protocol on Ubuntu. These guides show to set up, configure, and use OpenSSH server.
+
 :::{toctree}
 :titlesonly:
 
