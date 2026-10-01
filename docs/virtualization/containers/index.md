@@ -16,35 +16,35 @@ Containers are a lightweight, portable virtualization technology. They package s
 
 ## Overview
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 container-tools-in-the-ubuntu-space
-```
+:::
 
 ## LXD containers
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 LXD <../virtual-machines/lxd>
-```
+:::
 
 ## Docker containers
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 docker-for-system-admins
 docker-storage-networking-and-logging
-```
+:::
 
 ## Rocks
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 about-rock-images
 run-rocks-on-your-server
-```
+:::
 

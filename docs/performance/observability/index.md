@@ -25,7 +25,7 @@ While the classic Logging, Monitoring and Alerting (LMA) stack still works, it i
 
 If you do not need a full LMA stack, there are some other supported tools that can provide similar capabilities.
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 Set up your LMA stack <set-up-your-lma-stack>
@@ -33,4 +33,4 @@ Install Logwatch <install-logwatch>
 Install Munin <install-munin>
 Install Nagios Core 3 <install-nagios>
 Use Nagios with Munin <use-nagios-with-munin>
-```
+:::

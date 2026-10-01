@@ -13,25 +13,31 @@ Virtualization
 
 ## Overview
 
-```{toctree}
+:::{toctree}
+:titlesonly:
+
 vm-tools-in-the-ubuntu-space
-```
+:::
 
 ### VMs in Ubuntu
 
-```{toctree}
+:::{toctree}
+:titlesonly:
+
 multipass
 cloud-image-vms-with-uvtool
 lxd
 qemu
-```
+:::
 
 ## Using VMS
 
-```{toctree}
+:::{toctree}
+:titlesonly:
+
 enable-nested-virtualization
 qemu-microvm
 qemu-machine-types
 live-migration
-```
+:::
 

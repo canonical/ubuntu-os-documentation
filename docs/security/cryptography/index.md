@@ -7,7 +7,7 @@ Cryptography
 (cryptography)=
 # Cryptography
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 intro-to-crypto-libraries
@@ -16,4 +16,4 @@ gnutls
 network-security-services-nss
 java-cryptography-configuration
 troubleshooting-tls-ssl
-```
+:::

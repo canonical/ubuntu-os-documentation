@@ -47,7 +47,7 @@ This list of guides contains installation instructions for architecture-specific
 ::::
 
 
-```{toctree}
+:::{toctree}
 :hidden:
 
 amd64 netboot install <how-to-netboot-the-server-installer-on-amd64>
@@ -59,4 +59,4 @@ s390x install via z/VM <interactive-live-server-installation-on-ibm-z-vm-s390x>
 Non-interactive IBM z/VM autoinstall (s390x) <non-interactive-ibm-z-vm-autoinstall-s390x>
 s390x install via LPAR <interactive-live-server-installation-on-ibm-z-lpar-s390x>
 Non-interactive IBM Z LPAR autoinstall (s390x) <non-interactive-ibm-z-lpar-autoinstall-s390x>
-```
+:::

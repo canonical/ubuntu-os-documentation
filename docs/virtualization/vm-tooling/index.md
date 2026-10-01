@@ -13,16 +13,20 @@ Virtualization
 
 ## Confidential computing
 
-```{toctree}
+:::{toctree}
+:titlesonly:
+
 AMD SEV <sev-snp>
 Intel TDX <intel-tdx>
 Hardware enablement virtualization stack <virt-hwe>
-```
+:::
 
 ## VM tooling
 
-```{toctree}
+:::{toctree}
+:titlesonly:
+
 Libvirt and virsh <libvirt>
 virt-manager <virtual-machine-manager>
-```
+:::
 

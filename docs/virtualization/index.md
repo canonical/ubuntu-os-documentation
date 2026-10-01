@@ -43,8 +43,8 @@ vm-tooling/index
 
 A virtual GPU (vGPU) partitions a physical GPU to enable GPU-accelerated workloads in virtualized environments.
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 vGPU with QEMU/KVM <gpu-virtualization-with-qemu-kvm>
-```
+:::

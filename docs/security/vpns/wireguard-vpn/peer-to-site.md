@@ -45,9 +45,9 @@ There are basically two approaches that can be taken here: install WireGuard {re
 
 Note that in this scenario the "fixed" side, the home network, normally won't have a WireGuard `Endpoint` configured, as the peer is typically "on the road" and will have a dynamic IP address.
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 Peer-to-site (on router) <peer-to-site-on-router>
 Peer-to-site (inside device) <on-an-internal-system>
-```
+:::

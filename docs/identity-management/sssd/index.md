@@ -15,27 +15,27 @@ Authentication
 
 ## Introduction
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 intro-to-sssd
-```
+:::
 
 These guides will show you how to set up network user authentication with SSSD with...
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 SSSD with Active Directory <with-active-directory>
 SSSD with LDAP <with-ldap>
 SSSD with LDAP and Kerberos <with-ldap-and-kerberos>
-```
+:::
 
 If you run into difficulties, refer to our troubleshooting guide.
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 Troubleshooting SSSD <troubleshooting>
-```
+:::
 

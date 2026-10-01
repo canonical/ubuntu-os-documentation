@@ -6,12 +6,12 @@ Networking
 (network-sharing)=
 # Network sharing
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 install-nfs
 ftp
 cups-print-server
-```
+:::
 
 

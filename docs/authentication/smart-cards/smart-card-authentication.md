@@ -646,11 +646,11 @@ sudo less /var/log/sssd/sssd_pam.log
 sudo less /var/log/sssd/p11_child.log
 ```
 
-```{toctree}
+:::{toctree}
 :hidden:
 self
 smart-card-authentication-with-ssh
-```
+:::
 
 ## SSH authentication
 

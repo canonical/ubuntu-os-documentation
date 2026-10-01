@@ -10,20 +10,20 @@ Web servers are used to serve web pages when requested by client computers.
 
 ## Introduction
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 intro-to-web-services
-```
+:::
 
 ## Key concepts
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 About web servers <about-web-servers>
 About Squid proxy servers <about-squid-proxy-servers>
-```
+:::
 
 ## Web services
 
@@ -33,11 +33,11 @@ Web servers are used to serve content over a network (or the Internet). If you w
 
 This section shows how to set up a Squid proxy caching server.
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 Install a Squid server <install-a-squid-server>
-```
+:::
 
 ## Web servers
 
@@ -45,13 +45,13 @@ Two of the most popular web servers in Ubuntu are Apache2 and nginx. This sectio
 
 ### Apache2
 
-```{toctree}
+:::{toctree}
 :hidden:
 
 Install Apache2 <install-apache2>
 Apache2 settings <configure-apache2-settings>
 Apache2 modules <use-apache2-modules>
-```
+:::
 
 * {ref}`Install Apache2 <install-apache2>`
 * {ref}`Configure Apache2 <configure-apache2-settings>`
@@ -59,13 +59,13 @@ Apache2 modules <use-apache2-modules>
 
 ### Nginx
 
-```{toctree}
+:::{toctree}
 :hidden:
 
 Install nginx <install-nginx>
 nginx settings <configure-nginx>
 nginx modules <use-nginx-modules>
-```
+:::
 
 * {ref}`Install nginx <install-nginx>`
 * {ref}`Configure nginx <configure-nginx>`
@@ -75,10 +75,10 @@ nginx modules <use-nginx-modules>
 
 It is common to set up server-side scripting languages to support the creation of dynamic web content. Whichever scripting language you choose, you will need to have installed and configured your web and database servers beforehand.
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 Install PHP <install-php>
 Install Ruby on Rails <install-ruby-on-rails>
-```
+:::
 

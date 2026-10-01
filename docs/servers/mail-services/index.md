@@ -37,12 +37,12 @@ On Ubuntu, [Postfix](https://www.postfix.org/) is the default supported MTA. It 
 
 * {ref}`Install Exim4 <install-exim4>` explains how to install and configure Exim4 on Ubuntu.
   
-```{toctree}
+:::{toctree}
 :hidden:
 
 Install Postfix <install-postfix>
 Install Exim4 <install-exim4>
-```
+:::
     
 ## Mail Delivery Agent
 
@@ -50,8 +50,8 @@ Install Exim4 <install-exim4>
   
 * {ref}`Install Dovecot <install-dovecot>` explains how to set up Dovecot as an IMAP or POP3 server
 
-```{toctree}
+:::{toctree}
 :hidden:
 
 Install Dovecot <install-dovecot>
-```
+:::

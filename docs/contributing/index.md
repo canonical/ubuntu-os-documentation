@@ -91,7 +91,7 @@ Lastly, we would like to thank you for spending your time to help make the Ubunt
 
 Check out what {ref}`our contributors <contributors>` have been working on!
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 :hidden:
 
@@ -101,4 +101,4 @@ local-development
 writing-guidance
 get-help
 contributors
-```
+:::

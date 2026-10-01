@@ -16,7 +16,7 @@ The Lightweight Directory Access Protocol, or LDAP, is a protocol for managing h
 
 These guides are intended to be sequential, so following them in the order presented below is suggested.
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 
 intro-to-openldap
@@ -29,5 +29,5 @@ Backup and restore <backup-and-restore>
 Introduction to passthrough authentication <ldap-saslauthd-authentication-intro>
 Passthrough authentication with Kerberos <ldap-saslauthd-kerberos>
 Set up an LDAP client <ldap-client>
-```
+:::
 
