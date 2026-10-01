@@ -12,7 +12,11 @@ Authentication
 (how-to-kerberos)=
 # Kerberos
 
+Kerberos is a network authentication protocol that can be used to authenticate users and services.
+
 ## Introduction
+
+If you are new to Kerberos, start with our overview of how it works and the terms you'll encounter.
 
 :::{toctree}
 :titlesonly:
