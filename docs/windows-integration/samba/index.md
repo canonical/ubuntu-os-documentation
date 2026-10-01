@@ -16,6 +16,8 @@ A Samba server can be deployed as a full Active Directory Domain Controller (Sam
 
 ## Introduction to Samba
 
+If you are new to Samba, start with our overview of what it is and what it can do.
+
 :::{toctree}
 :titlesonly:
 
@@ -23,6 +25,8 @@ intro-to-samba
 :::
 
 ## With Active Directory
+
+Set up Samba as an Active Directory domain controller, or join an existing AD domain.
 
 :::{toctree}
 :titlesonly:
@@ -43,6 +47,8 @@ Set up a print server <print-server>
 :::
 
 ## Access controls
+
+Control access to Samba shares, including share permissions, AppArmor profiles and mounting CIFS shares permanently.
 
 :::{toctree}
 :titlesonly:

@@ -17,6 +17,8 @@ If you have a Microsoft Active Directory domain set up, you can join your Ubuntu
 
 ## Introduction
 
+New to Active Directory integration? Start with an overview of the concepts and terminology.
+
 :::{toctree}
 :titlesonly:
 
