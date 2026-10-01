@@ -23,6 +23,8 @@ change-the-default-terminal
 
 ## GPU drivers
 
+Install and manage graphics drivers, including proprietary NVIDIA drivers.
+
 :::{toctree}
 :maxdepth: 1
 
@@ -30,6 +32,8 @@ gpu-drivers/index
 :::
 
 ## Troubleshooting
+
+Diagnose and fix common problems with Ubuntu Desktop.
 
 :::{toctree}
 :maxdepth: 1
