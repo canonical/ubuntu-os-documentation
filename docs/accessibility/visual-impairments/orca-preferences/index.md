@@ -40,6 +40,8 @@ Orca preferences can be configured globally or on the application level. Applica
 
 ## General preferences and profiles
 
+The main Orca settings, and profile saving for switching between preferences.
+
 :::{toctree}
 :titlesonly:
 
@@ -49,7 +51,7 @@ orca-preferences-profile
 
 ## Key bindings
 
-Orca's keyboard shortcuts. 
+Orca's keyboard shortcuts.
 
 :::{toctree}
 :titlesonly:
@@ -83,6 +85,7 @@ orca-preferences-braille
 
 ## Text and documents processing
 
+Control how Orca presents text attributes, navigates tables and reports spell-checking results.
 
 :::{toctree}
 :titlesonly:

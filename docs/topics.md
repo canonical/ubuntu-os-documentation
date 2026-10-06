@@ -16,9 +16,9 @@ Rather than suppress the build warnings, I'm including the tags index in this mo
 In theory, I could also add the orphan configuration directly into _tags/tagsindex.md. This is difficult, though, due to that file being auto-generated at every build. Having this static Markdown file is easier to maintain than adjusting the Makefile and the Sphinx build process.
 -->
 
-```{toctree}
+:::{toctree}
 :titlesonly:
 :titlesonly:
 
 _tags/tagsindex.md
-```
+:::

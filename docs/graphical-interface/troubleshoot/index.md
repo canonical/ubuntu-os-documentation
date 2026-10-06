@@ -9,6 +9,8 @@ These documents provide practical guides on troubleshooting and fixing common pr
 
 ## Hardware
 
+Troubleshoot issues with hardware devices, such as Bluetooth adapters.
+
 :::{toctree}
 :titlesonly:
 

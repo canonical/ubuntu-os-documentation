@@ -11,6 +11,8 @@ Ubuntu aims at making the operating system, and its derivatives, usable by as ma
 
 ## Visual accessibility
 
+Tools and settings for visual accessibility, including the Orca screen reader, screen magnification, larger text and contrast adjustments.
+
 :::{toctree}
 :maxdepth: 1
 
@@ -18,6 +20,8 @@ visual-impairments/index
 :::
 
 ## Hearing accessibility
+
+Settings that provide visual alternatives to audio cues.
 
 :::{toctree}
 :maxdepth: 1
@@ -27,6 +31,8 @@ hearing-impairments/index
 
 ## Mobility accessibility
 
+Options to adapt the mouse, touchpad, and keyboard.
+
 :::{toctree}
 :maxdepth: 1
 
@@ -34,6 +40,8 @@ mobility-impairments/index
 :::
 
 ## Development reference
+
+Technical references for developers building or integrating assistive technologies, including the Ubuntu accessibility stack and the AT-SPI D-Bus interfaces.
 
 :::{toctree}
 :maxdepth: 1

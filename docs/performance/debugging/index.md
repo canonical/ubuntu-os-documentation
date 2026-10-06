@@ -19,14 +19,14 @@ These pages are for those interested in deeper debugging and analysis on an Ubun
 * {ref}`Introduction to eBPF <introduction-to-ebpf>` discusses eBPF, which is a lightweight VM that runs in the kernel space
 * {ref}`Kernel crash dump <kernel-crash-dump>` shows how to use the kernel crash dump utility
 
-```{toctree}
+:::{toctree}
 :hidden:
 
 about-debuginfod
 debug-symbol-packages
 kernel-crash-dump
 ebpf
-```
+:::
 
 ## Further reading
 

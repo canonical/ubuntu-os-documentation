@@ -51,6 +51,8 @@ cryptography/index
 
 ## Certificates
 
+Digital certificates establish trust and enable encrypted connections. Learn how to obtain, install and manage TLS certificates.
+
 :::{toctree}
 :maxdepth: 1
 
@@ -70,6 +72,8 @@ The Secure Shell (SSH) cryptographic protocol that provides secure channels on a
 
 ## DNSSEC
 
+The DNS Security Extensions (DNSSEC) add authentication to DNS, protecting against forged or tampered responses.
+
 :::{toctree}
 :maxdepth: 1
 
@@ -77,6 +81,8 @@ dnssec/index
 :::
 
 ## Virtual Private Network (VPN)
+
+Virtual Private Networks (VPNs) provide encrypted, secure access to a network. Ubuntu supports popular options such as OpenVPN and WireGuard.
 
 :::{toctree}
 :maxdepth: 1

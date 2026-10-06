@@ -37,12 +37,12 @@ Bacula's advanced features and support for additional customization make it a go
 |**Bacula**| Multiple systems over a network | Incremental backups | {ref}`how to install and configure Bacula <install-bacula>` |
 |**rsnapshot**| Single system | Periodic "snapshots" of files locally or remotely with SSH | {ref}`how to install and configure rsnapshot <install-rsnapshot>` |
 
-```{toctree}
+:::{toctree}
 :hidden:
 
 Install Bacula <install-bacula>
 Install rsnapshot <install-rsnapshot>
-```
+:::
 
 ## Shell scripts
 
@@ -53,23 +53,23 @@ Here are a few examples:
   * {ref}`how to use shell scripts for backups <back-up-using-shell-scripts>`
   * {ref}`An example of archive rotation with shell scripts <archive-rotation-shell-script>`
 
-```{toctree}
+:::{toctree}
 :hidden:
 
 Backup with shell scripts <back-up-using-shell-scripts>
-```
+:::
 
 ## Version control
 
 * {ref}`install-etckeeper` stores the contents of `/etc` in a Version Control System (VCS) repository
 * {ref}`Install gitolite <install-gitolite>` for a traditional source control management server for git, including multiple users and access rights management
 
-```{toctree}
+:::{toctree}
 :hidden:
 
 etckeeper <install-etckeeper>
 Install gitolite <install-gitolite>
-```
+:::
 
 ## See also
 

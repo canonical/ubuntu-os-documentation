@@ -30,6 +30,8 @@ improve-screen-reader-usability
 
 ## Low vision
 
+Settings that make the screen easier to read, including higher contrast, larger text and screen magnification.
+
 :::{toctree}
 :titlesonly:
 

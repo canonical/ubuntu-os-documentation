@@ -7,6 +7,8 @@ Accessibility
 (hearing-impairments)=
 # Hearing impairments
 
+Ubuntu can provide visual alerts instead of, or in addition to, alert sounds.
+
 :::{toctree}
 :titlesonly:
 

@@ -7,8 +7,9 @@ Installation
 (disk-encryption)=
 # Disk encryption
 
+Encrypting your disk protects your data if the device is lost or stolen. This section covers hardware-backed and TPM-backed disk encryption.
+
 :::{toctree}
-:hidden:
 :titlesonly:
 
 hardware-backed-disk-encryption

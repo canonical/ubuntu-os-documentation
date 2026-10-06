@@ -7,7 +7,9 @@ Cryptography
 (cryptography)=
 # Cryptography
 
-```{toctree}
+These guides explain the main cryptographic libraries you may encounter in Ubuntu.
+
+:::{toctree}
 :titlesonly:
 
 intro-to-crypto-libraries
@@ -16,4 +18,4 @@ gnutls
 network-security-services-nss
 java-cryptography-configuration
 troubleshooting-tls-ssl
-```
+:::

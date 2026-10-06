@@ -6,12 +6,14 @@ Networking
 (network-sharing)=
 # Network sharing
 
-```{toctree}
+Ubuntu can share files, directories and printers across a network.
+
+:::{toctree}
 :titlesonly:
 
 install-nfs
 ftp
 cups-print-server
-```
+:::
 
 
