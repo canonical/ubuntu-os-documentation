@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: Configure how Orca behaves in instant messaging and IRC chat clients, such as announcing chatroom names and typing status.
+---
+
 ```{tags}
 Reference,
 Desktop,
