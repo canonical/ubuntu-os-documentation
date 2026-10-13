@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: Configure Orca key bindings, including the Orca Modifier keys, the key bindings table and unbound commands.
+---
+
 ```{tags}
 Reference,
 Desktop,

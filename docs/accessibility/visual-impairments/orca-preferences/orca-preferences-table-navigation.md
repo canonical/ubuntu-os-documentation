@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: Configure how Orca announces cell coordinates, spans and headers and skips blank cells when you navigate tables.
+---
+
 ```{tags}
 Reference,
 Desktop,

@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: Configure how Orca presents spell checker information, such as spelling misspelled words and suggestions and speaking error context.
+---
+
 ```{tags}
 Reference,
 Desktop,
