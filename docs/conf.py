@@ -1,7 +1,10 @@
 import datetime
 import os
+import sys
 import textwrap
 import yaml
+
+sys.path.insert(0, os.path.dirname(__file__))
 
 """
 Configuration for the Sphinx documentation builder.
@@ -348,6 +351,9 @@ extensions = [
     "sphinxcontrib.mermaid",
     "sphinx_copybutton",
     "sphinx_structured_toc",
+# Local extensions
+# -----------------
+    "_toctree_patch",
 ]
 
 # Excludes files or directories from processing
@@ -501,3 +507,4 @@ def force_copy_source(app, config):
 def setup(app):
     """Custom setup to ensure source files are copied."""
     app.connect('config-inited', force_copy_source)
+

@@ -168,6 +168,25 @@ a.headerlink {
     border-left: 2px solid var(--color-brand-primary);
 }
 
+/** Separator above the first item of each toctree (sibling toctrees are
+    often flattened into one <ul> by Sphinx below the root page, so we
+    can't rely on `ul + ul`; instead each toctree's first <li> is tagged
+    with 'toctree-first-item' by a monkeypatch in conf.py). Skip cases
+    where that item is also the first item of its own enclosing <ul>,
+    since there's nothing above it in that list to separate from. **/
+
+.sidebar-tree li.toctree-first-item {
+    border-top: 1px solid var(--color-sidebar-item-background--hover);
+    padding-top: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.sidebar-tree li:first-child.toctree-first-item {
+    border-top: none;
+    padding-top: 0;
+    margin-top: 0;
+}
+
 /** Some tweaks for Sphinx tabs **/
 
 [role="tablist"] {
