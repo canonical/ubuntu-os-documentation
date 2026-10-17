@@ -13,7 +13,7 @@ Web servers are used to serve web pages when requested by client computers.
 :::{toctree}
 :titlesonly:
 
-intro-to-web-services
+/explanation/web-services/intro-to-web-services
 :::
 
 ## Key concepts
@@ -21,8 +21,8 @@ intro-to-web-services
 :::{toctree}
 :titlesonly:
 
-About web servers <about-web-servers>
-About Squid proxy servers <about-squid-proxy-servers>
+About web servers </explanation/web-services/about-web-servers>
+About Squid proxy servers </explanation/web-services/about-squid-proxy-servers>
 :::
 
 ## Web services
@@ -36,7 +36,7 @@ This section shows how to set up a Squid proxy caching server.
 :::{toctree}
 :titlesonly:
 
-Install a Squid server <install-a-squid-server>
+Install a Squid server </how-to/services/install-a-squid-server>
 :::
 
 ## Web servers
@@ -48,9 +48,9 @@ Two of the most popular web servers in Ubuntu are Apache2 and nginx. This sectio
 :::{toctree}
 :hidden:
 
-Install Apache2 <install-apache2>
-Apache2 settings <configure-apache2-settings>
-Apache2 modules <use-apache2-modules>
+Install Apache2 </how-to/services/install-apache2>
+Apache2 settings </how-to/services/configure-apache2-settings>
+Apache2 modules </how-to/services/use-apache2-modules>
 :::
 
 * {ref}`Install Apache2 <install-apache2>`
@@ -62,9 +62,9 @@ Apache2 modules <use-apache2-modules>
 :::{toctree}
 :hidden:
 
-Install nginx <install-nginx>
-nginx settings <configure-nginx>
-nginx modules <use-nginx-modules>
+Install nginx </how-to/services/install-nginx>
+nginx settings </how-to/services/configure-nginx>
+nginx modules </how-to/services/use-nginx-modules>
 :::
 
 * {ref}`Install nginx <install-nginx>`
@@ -78,7 +78,7 @@ It is common to set up server-side scripting languages to support the creation o
 :::{toctree}
 :titlesonly:
 
-Install PHP <install-php>
-Install Ruby on Rails <install-ruby-on-rails>
+Install PHP </how-to/services/install-php>
+Install Ruby on Rails </how-to/services/install-ruby-on-rails>
 :::
 

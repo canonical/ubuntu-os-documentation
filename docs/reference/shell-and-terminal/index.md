@@ -3,6 +3,6 @@
 :::{toctree}
 :titlesonly:
 
-/learn-cli/cli-cheatsheet
-/learn-cli/terminal-multiplexers
+cli-cheatsheet
+terminal-multiplexers
 :::

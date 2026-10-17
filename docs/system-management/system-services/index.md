@@ -11,7 +11,7 @@ Ubuntu uses systemd to manage system services. These guides cover the basics of 
 :::{toctree}
 :titlesonly:
 
-systemd-overview
-manage-units-with-systemctl
-system-logging
+/explanation/basics/systemd-overview
+/how-to/managing-ubuntu/manage-units-with-systemctl
+/how-to/troubleshooting-and-debugging/system-logging
 :::

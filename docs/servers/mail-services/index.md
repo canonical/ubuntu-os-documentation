@@ -40,8 +40,8 @@ On Ubuntu, [Postfix](https://www.postfix.org/) is the default supported MTA. It 
 :::{toctree}
 :hidden:
 
-Install Postfix <install-postfix>
-Install Exim4 <install-exim4>
+Install Postfix </how-to/services/install-postfix>
+Install Exim4 </how-to/services/install-exim4>
 :::
     
 ## Mail Delivery Agent
@@ -53,5 +53,5 @@ Install Exim4 <install-exim4>
 :::{toctree}
 :hidden:
 
-Install Dovecot <install-dovecot>
+Install Dovecot </how-to/services/install-dovecot>
 :::

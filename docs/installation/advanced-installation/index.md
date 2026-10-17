@@ -50,13 +50,13 @@ This list of guides contains installation instructions for architecture-specific
 :::{toctree}
 :hidden:
 
-amd64 netboot install <how-to-netboot-the-server-installer-on-amd64>
-arm64 netboot install <netboot-the-server-installer-via-uefi-pxe-on-arm-aarch64-arm64-and-x86-64-amd64>
-Choose between the arm64 and arm64+largemem installer options <choosing-between-the-arm64-and-arm64-largemem-installer-options>
-ppc64el netboot install <netboot-the-live-server-installer-on-ibm-power-ppc64el-with-petitboot>
-Virtual CD-ROM and Petitboot install on ppc64el <how-to-start-a-live-server-installation-on-ibm-power-ppc64el-with-a-virtual-cd-rom-and-petitboot>
-s390x install via z/VM <interactive-live-server-installation-on-ibm-z-vm-s390x>
-Non-interactive IBM z/VM autoinstall (s390x) <non-interactive-ibm-z-vm-autoinstall-s390x>
-s390x install via LPAR <interactive-live-server-installation-on-ibm-z-lpar-s390x>
-Non-interactive IBM Z LPAR autoinstall (s390x) <non-interactive-ibm-z-lpar-autoinstall-s390x>
+amd64 netboot install </how-to/installation/how-to-netboot-the-server-installer-on-amd64>
+arm64 netboot install </how-to/installation/netboot-the-server-installer-via-uefi-pxe-on-arm-aarch64-arm64-and-x86-64-amd64>
+Choose between the arm64 and arm64+largemem installer options </how-to/installation/choosing-between-the-arm64-and-arm64-largemem-installer-options>
+ppc64el netboot install </how-to/installation/netboot-the-live-server-installer-on-ibm-power-ppc64el-with-petitboot>
+Virtual CD-ROM and Petitboot install on ppc64el </how-to/installation/how-to-start-a-live-server-installation-on-ibm-power-ppc64el-with-a-virtual-cd-rom-and-petitboot>
+s390x install via z/VM </how-to/installation/interactive-live-server-installation-on-ibm-z-vm-s390x>
+Non-interactive IBM z/VM autoinstall (s390x) </how-to/installation/non-interactive-ibm-z-vm-autoinstall-s390x>
+s390x install via LPAR </how-to/installation/interactive-live-server-installation-on-ibm-z-lpar-s390x>
+Non-interactive IBM Z LPAR autoinstall (s390x) </how-to/installation/non-interactive-ibm-z-lpar-autoinstall-s390x>
 :::

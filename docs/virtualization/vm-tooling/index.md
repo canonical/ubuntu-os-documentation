@@ -20,9 +20,9 @@ Protect data in use with hardware-based confidential computing, including AMD SE
 :::{toctree}
 :titlesonly:
 
-AMD SEV <sev-snp>
-Intel TDX <intel-tdx>
-Hardware enablement virtualization stack <virt-hwe>
+AMD SEV </how-to/virtualization/sev-snp>
+Intel TDX </how-to/virtualization/intel-tdx>
+Hardware enablement virtualization stack </how-to/virtualization/virt-hwe>
 :::
 
 ## VM tooling
@@ -32,7 +32,7 @@ Manage virtual machines with libvirt, virsh and virt-manager.
 :::{toctree}
 :titlesonly:
 
-Libvirt and virsh <libvirt>
-virt-manager <virtual-machine-manager>
+Libvirt and virsh </how-to/virtualization/libvirt>
+virt-manager </how-to/virtualization/virtual-machine-manager>
 :::
 

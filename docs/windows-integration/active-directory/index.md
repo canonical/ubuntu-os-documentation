@@ -22,7 +22,7 @@ New to Active Directory integration? Start with an overview of the concepts and 
 :::{toctree}
 :titlesonly:
 
-intro-to-ad-integration
+/explanation/windows/intro-to-ad-integration
 :::
 
 ## Configuration
@@ -32,11 +32,11 @@ This section will talk you through the options available and help you make the a
 :::{toctree}
 :titlesonly:
 
-Choosing an integration method <choosing-an-integration-method>
-Security identifiers (SIDs) <security-identifiers-sids>
-Identity Mapping (idmap) backends <identity-mapping-idmap-backends>
-The rid idmap backend <the-rid-idmap-backend>
-The autorid idmap backend <the-autorid-idmap-backend>
+Choosing an integration method </explanation/windows/choosing-an-integration-method>
+Security identifiers (SIDs) </explanation/windows/security-identifiers-sids>
+Identity Mapping (idmap) backends </explanation/windows/identity-mapping-idmap-backends>
+The rid idmap backend </explanation/windows/the-rid-idmap-backend>
+The autorid idmap backend </explanation/windows/the-autorid-idmap-backend>
 :::
 
 ## Integration
@@ -46,10 +46,10 @@ If you have a Microsoft Active Directory domain set up, you can join your Ubuntu
 :::{toctree}
 :titlesonly:
 
-Prepare to join a domain <join-a-domain-with-winbind-preparation>
-Join a simple domain with the rid backend <join-a-simple-domain-with-the-rid-backend>
-Join a forest with the rid backend <join-a-forest-with-the-rid-backend>
-Join a forest with the autorid backend <join-a-forest-with-the-autorid-backend>
+Prepare to join a domain </how-to/windows-integration/join-a-domain-with-winbind-preparation>
+Join a simple domain with the rid backend </how-to/windows-integration/join-a-simple-domain-with-the-rid-backend>
+Join a forest with the rid backend </how-to/windows-integration/join-a-forest-with-the-rid-backend>
+Join a forest with the autorid backend </how-to/windows-integration/join-a-forest-with-the-autorid-backend>
 :::
 
 

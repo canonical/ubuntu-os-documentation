@@ -12,7 +12,7 @@ The Domain Name Service (DNS) maps IP addresses to fully qualified domain names 
 :::{toctree}
 :titlesonly:
 
-Set up a name server (DNS) <install-dns>
+Set up a name server (DNS) </how-to/networking/install-dns>
 :::
 
 Open vSwitch (OVS) with the Data Plane Development Kit (DPDK) provides virtual switching for network automation in virtualized environments. In our how-to section, we show how to set up virtual switching using Open vSwitch (OVS) and the Data Plane Development Kit (DPDK) library. This page discusses DPDK in more detail.
@@ -21,8 +21,8 @@ Open vSwitch (OVS) with the Data Plane Development Kit (DPDK) provides virtual s
 :::{toctree}
 :titlesonly:
 
-Use Open vSwitch with DPDK <dpdk-with-open-vswitch>
-The DPDK library <about-dpdk>
+Use Open vSwitch with DPDK </how-to/networking/dpdk-with-open-vswitch>
+The DPDK library </explanation/networking/about-dpdk>
 :::
 
 NVIDIA DOCA provides the software components required for high-performance networking with NVIDIA BlueField and ConnectX devices.
@@ -30,7 +30,7 @@ NVIDIA DOCA provides the software components required for high-performance netwo
 :::{toctree}
 :titlesonly:
 
-Install DOCA-OFED <install-doca-ofed>
+Install DOCA-OFED </how-to/networking/install-doca-ofed>
 :::
 
 ## Traffic management
@@ -40,5 +40,5 @@ Traffic shaping allows you to prioritize certain types of network traffic, reduc
 :::{toctree}
 :titlesonly:
 
-Traffic shaping with tc and CAKE <traffic-shaping-tc-cake>
+Traffic shaping with tc and CAKE </how-to/networking/traffic-shaping-tc-cake>
 :::

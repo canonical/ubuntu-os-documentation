@@ -11,7 +11,7 @@ Ubuntu provides various tools for finding, installing, configuring, and updating
 :::{toctree}
 :maxdepth: 1
 
-Tutorial <managing-software>
+Tutorial </tutorials/managing-software>
 packages/index
 :::
 

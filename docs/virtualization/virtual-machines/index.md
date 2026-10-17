@@ -20,7 +20,7 @@ A look at the VM tools available in the Ubuntu ecosystem.
 :::{toctree}
 :titlesonly:
 
-vm-tools-in-the-ubuntu-space
+/explanation/virtualization/vm-tools-in-the-ubuntu-space
 :::
 
 ### VMs in Ubuntu
@@ -30,10 +30,10 @@ Create and run VMs using Multipass, UVtool, LXD and QEMU.
 :::{toctree}
 :titlesonly:
 
-multipass
-cloud-image-vms-with-uvtool
-lxd
-qemu
+/how-to/virtualization/multipass
+/how-to/virtualization/cloud-image-vms-with-uvtool
+/how-to/virtualization/lxd
+/how-to/virtualization/qemu
 :::
 
 ## Using VMS
@@ -43,9 +43,9 @@ Common tasks when working with VMs, including nested virtualization, microVMs, m
 :::{toctree}
 :titlesonly:
 
-enable-nested-virtualization
-qemu-microvm
-qemu-machine-types
-live-migration
+/how-to/virtualization/enable-nested-virtualization
+/explanation/virtualization/qemu-microvm
+/explanation/virtualization/qemu-machine-types
+/explanation/virtualization/live-migration
 :::
 

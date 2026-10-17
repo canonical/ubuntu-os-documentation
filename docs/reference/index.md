@@ -8,5 +8,5 @@
 /reference/desktop-accessibility/index
 /reference/shell-and-terminal/index
 /reference/privilege-and-session-management/index
-/reference/clusters/index
+/reference/migrate-from-crmsh-to-pcs
 :::

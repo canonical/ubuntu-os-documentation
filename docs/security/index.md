@@ -22,12 +22,12 @@ While a fresh Ubuntu installation is usually safe for immediate use, there are s
 :titlesonly:
 :hidden:
 
-intro-to-security
-security-suggestions
-user-management
-firewalls
-apparmor
-console-security
+/explanation/security/intro-to-security
+/explanation/security/security-suggestions
+/how-to/security/user-management
+/how-to/security/firewalls
+/how-to/security/apparmor
+/how-to/security/console-security
 :::
 
 * {ref}`Introduction to security <introduction-to-security>` for a high-level overview of security in Ubuntu

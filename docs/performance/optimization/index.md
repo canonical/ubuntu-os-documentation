@@ -41,9 +41,9 @@ To identify those aspects and to then apply static or dynamic tuning Ubuntu carr
 :::{toctree}
 :hidden:
 
-Profile-Guided Optimization <profile-guided-optimization>
-hwloc <hardware-locality-hwloc>
-CPU Power (states) <cpu-power-states>
-cpupower (tool) <the-cpupower-tool>
-TuneD profiles <tuned-profiles>
+Profile-Guided Optimization </explanation/performance/profile-guided-optimization>
+hwloc </explanation/performance/hardware-locality-hwloc>
+CPU Power (states) </explanation/performance/cpu-power-states>
+cpupower (tool) </explanation/performance/the-cpupower-tool>
+TuneD profiles </explanation/performance/tuned-profiles>
 :::

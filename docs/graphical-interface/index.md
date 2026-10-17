@@ -11,14 +11,14 @@ These guides accompany you through the complete Ubuntu Desktop operations life c
 :::{toctree}
 :titlesonly:
 
-about-ubuntu-desktop
-keyboard-navigation-shortcuts
-what-is-the-menu-key
-record-the-screen
-share-your-desktop-remotely
-access-a-remote-desktop
-start-an-application-at-login
-change-the-default-terminal
+/explanation/basics/about-ubuntu-desktop
+/reference/desktop-accessibility/keyboard-navigation-shortcuts
+/explanation/basics/what-is-the-menu-key
+/how-to/ubuntu-desktop-basics/record-the-screen
+/how-to/ubuntu-desktop-basics/share-your-desktop-remotely
+/how-to/ubuntu-desktop-basics/access-a-remote-desktop
+/how-to/ubuntu-desktop-basics/start-an-application-at-login
+/how-to/ubuntu-desktop-basics/change-the-default-terminal
 :::
 
 ## GPU drivers

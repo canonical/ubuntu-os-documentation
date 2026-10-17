@@ -11,9 +11,9 @@ Ubuntu can share files, directories and printers across a network.
 :::{toctree}
 :titlesonly:
 
-install-nfs
-ftp
-cups-print-server
+/how-to/networking/install-nfs
+/how-to/networking/ftp
+/how-to/networking/cups-print-server
 :::
 
 

@@ -11,7 +11,7 @@ Ubuntu follows a regular release cadence with long-term support (LTS) and interi
 :::{toctree}
 :titlesonly:
 
-upgrade-ubuntu-desktop
-upgrade-ubuntu-server
-switch-between-an-lts-and-interim-release
+/how-to/managing-ubuntu/upgrade-ubuntu-desktop
+/how-to/managing-ubuntu/upgrade-ubuntu-server
+/how-to/managing-ubuntu/switch-between-an-lts-and-interim-release
 :::

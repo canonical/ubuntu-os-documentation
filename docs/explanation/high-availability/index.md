@@ -3,7 +3,7 @@
 :::{toctree}
 :titlesonly:
 
-/high-availability/intro-to-high-availability
-/high-availability/pacemaker-resource-agents
-/high-availability/pacemaker-fence-agents
+intro-to-high-availability
+pacemaker-resource-agents
+pacemaker-fence-agents
 :::

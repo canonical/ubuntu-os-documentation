@@ -11,8 +11,8 @@ Keeping software up-to-date is important for the security and stability of your 
 :::{toctree}
 :titlesonly:
 
-automatic-updates
-snapshot-service
-about-apt-upgrade-and-phased-updates
-advance-testing-of-updates-in-best-practice-server-deployments
+/how-to/managing-ubuntu/automatic-updates
+/how-to/managing-ubuntu/snapshot-service
+/explanation/software/about-apt-upgrade-and-phased-updates
+/explanation/software/advance-testing-of-updates-in-best-practice-server-deployments
 :::

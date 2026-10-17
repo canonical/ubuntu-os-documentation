@@ -6,7 +6,7 @@
 
 /explanation/basics/index
 /explanation/software/index
-/explanation/backups/index
+/explanation/backups
 /explanation/storage/index
 /explanation/networking/index
 /explanation/web-services/index

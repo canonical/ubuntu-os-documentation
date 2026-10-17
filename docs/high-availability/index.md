@@ -22,7 +22,7 @@ If you are new to High Availability, start with our introduction for an overview
 :::{toctree}
 :titlesonly:
 
-Introduction to High Availability <intro-to-high-availability>
+Introduction to High Availability </explanation/high-availability/intro-to-high-availability>
 :::
 
 
@@ -33,8 +33,8 @@ Pacemaker manages clustered services using agents. Learn more about the differen
 :::{toctree}
 :titlesonly:
 
-Pacemaker resource agents <pacemaker-resource-agents>
-Pacemaker fence agents <pacemaker-fence-agents>
+Pacemaker resource agents </explanation/high-availability/pacemaker-resource-agents>
+Pacemaker fence agents </explanation/high-availability/pacemaker-fence-agents>
 :::
 
 
@@ -47,7 +47,7 @@ To migrate from `crmsh` to `pcs`, refer to our reference table of {ref}`correspo
 :::{toctree}
 :titlesonly:
 
-Migrate from crmsh to pcs <migrate-from-crmsh-to-pcs>
+Migrate from crmsh to pcs </reference/migrate-from-crmsh-to-pcs>
 :::
 
 ## DRBD
@@ -57,5 +57,5 @@ Distributed Replicated Block Device (DRBD) mirrors block devices between multipl
 :::{toctree}
 :titlesonly:
 
-Install a Distributed Replicated Block Device (DRBD) <install-drbd>
+Install a Distributed Replicated Block Device (DRBD) </how-to/storage/install-drbd>
 :::

@@ -11,7 +11,7 @@ These guides explain how the Ubuntu boot process works, from the overall boot se
 :::{toctree}
 :titlesonly:
 
-boot-process-overview
-about-grub2
-grub-configuration
+/explanation/basics/boot-process-overview
+/explanation/basics/about-grub2
+/how-to/managing-ubuntu/grub-configuration
 :::

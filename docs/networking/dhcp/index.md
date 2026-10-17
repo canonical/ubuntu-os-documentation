@@ -19,7 +19,7 @@ The Dynamic Host Configuration Protocol (DHCP) handles automatic IP address assi
 :::{toctree}
 :hidden:
 
-About DHCP <about-dhcp>
+About DHCP </explanation/networking/about-dhcp>
 :::
 
 ## Set up DHCP
@@ -29,7 +29,7 @@ Set up Dynamic Host Configuration Protocol (DHCP) for automatic IP address assig
 :::{toctree}
 :titlesonly:
 
-Install DHCP isc-kea <install-isc-kea>
-Install DHCP isc-dhcp-server <install-isc-dhcp-server>
+Install DHCP isc-kea </how-to/networking/install-isc-kea>
+Install DHCP isc-dhcp-server </how-to/networking/install-isc-dhcp-server>
 :::
 

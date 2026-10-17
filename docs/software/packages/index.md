@@ -11,9 +11,9 @@ Ubuntu software is distributed as snap and deb packages. These guides cover the 
 :::{toctree}
 :titlesonly:
 
-snap-and-deb-packages
-package-management
-install-an-application
-remove-an-application
-report-a-bug
+/explanation/software/snap-and-deb-packages
+/how-to/managing-ubuntu/package-management
+/how-to/managing-ubuntu/install-an-application
+/how-to/managing-ubuntu/remove-an-application
+/how-to/troubleshooting-and-debugging/report-a-bug
 :::

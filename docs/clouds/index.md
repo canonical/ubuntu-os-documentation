@@ -22,7 +22,7 @@ Cloud-init is the industry standard tool for provisioning clouds and is supporte
 :::{toctree}
 :titlesonly:
 
-About cloud-init <cloud-init>
+About cloud-init </explanation/clouds/cloud-init>
 :::
 
 ## Cloud images
@@ -42,7 +42,7 @@ For ease of reference, these links in the Public Cloud documentation will take y
 :titlesonly:
 :hidden:
 
-Cloud images <find-cloud-images>
+Cloud images </explanation/clouds/find-cloud-images>
 :::
 
 ## OpenStack
@@ -52,5 +52,5 @@ OpenStack is an open-source platform for building and managing private and publi
 :::{toctree}
 :titlesonly:
 
-about-openstack
+/explanation/clouds/about-openstack
 :::

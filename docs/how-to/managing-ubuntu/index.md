@@ -5,13 +5,15 @@
 :::{toctree}
 :titlesonly:
 
-/software/packages/package-management
-/software/configuration-and-sources/add-a-software-repository
-/software/updates/automatic-updates
-/software/updates/snapshot-service
-/graphical-interface/gpu-drivers/install-nvidia-drivers
-/software/packages/install-an-application
-/software/packages/remove-an-application
+package-management
+add-a-software-repository
+automatic-updates
+snapshot-service
+install-nvidia-drivers
+build-your-own-nvidia-modules-using-the-dkms-package
+troubleshoot-nvidia
+install-an-application
+remove-an-application
 :::
 
 ## Releases and support
@@ -19,10 +21,10 @@
 :::{toctree}
 :titlesonly:
 
-/system-management/releases-and-support/upgrade-ubuntu-desktop
-/system-management/releases-and-support/upgrade-ubuntu-server
-/system-management/releases-and-support/switch-between-an-lts-and-interim-release
-/system-management/system-utilities/install-languages
+upgrade-ubuntu-desktop
+upgrade-ubuntu-server
+switch-between-an-lts-and-interim-release
+install-languages
 :::
 
 ## Backups and version control
@@ -30,9 +32,18 @@
 :::{toctree}
 :titlesonly:
 
-/storage/backups/install-bacula
-/storage/backups/install-rsnapshot
-/storage/backups/back-up-using-shell-scripts
-/storage/backups/install-etckeeper
-/storage/backups/install-gitolite
+install-bacula
+install-rsnapshot
+back-up-using-shell-scripts
+install-etckeeper
+install-gitolite
+:::
+
+## System services and boot
+
+:::{toctree}
+:titlesonly:
+
+grub-configuration
+manage-units-with-systemctl
 :::

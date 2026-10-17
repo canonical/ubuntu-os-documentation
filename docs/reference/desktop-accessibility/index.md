@@ -2,10 +2,11 @@
 
 :::{toctree}
 :titlesonly:
+:maxdepth: 1
 
-/graphical-interface/keyboard-navigation-shortcuts
-/accessibility/visual-impairments/orca-preferences/index
-/accessibility/visual-impairments/orca-structural-navigation-commands
-/accessibility/dbus/index
-/accessibility/accessibility-stack
+keyboard-navigation-shortcuts
+orca-preferences/index
+orca-structural-navigation-commands
+dbus/index
+accessibility-stack
 :::

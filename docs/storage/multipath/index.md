@@ -27,8 +27,8 @@ Device Mapper Multipathing (which we call "Multipath") allows you to create a si
 :::{toctree}
 :hidden:
 
-intro-to-multipath
-configuring-multipath
-multipath-configuration-examples
-common-multipath-tasks-and-procedures
+/explanation/storage/intro-to-multipath
+/explanation/storage/configuring-multipath
+/explanation/storage/multipath-configuration-examples
+/explanation/storage/common-multipath-tasks-and-procedures
 :::

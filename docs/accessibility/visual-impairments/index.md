@@ -16,15 +16,15 @@ Orca is an assistive technology for people with visual impairments. Using variou
 :::{toctree}
 :titlesonly:
 
-get-started-with-the-screen-reader
-read-screen-aloud
-read-screen-in-braille
-navigate-the-screen-using-the-screen-reader
-read-documents-and-web-pages-using-the-screen-reader
-add-dictionary-entries
-orca-preferences/index
-orca-structural-navigation-commands
-improve-screen-reader-usability
+/tutorials/get-started-with-the-screen-reader
+/how-to/accessibility/visual-impairments/read-screen-aloud
+/how-to/accessibility/visual-impairments/read-screen-in-braille
+/how-to/accessibility/visual-impairments/navigate-the-screen-using-the-screen-reader
+/how-to/accessibility/visual-impairments/read-documents-and-web-pages-using-the-screen-reader
+/how-to/accessibility/visual-impairments/add-dictionary-entries
+/reference/desktop-accessibility/orca-preferences/index
+/reference/desktop-accessibility/orca-structural-navigation-commands
+/how-to/accessibility/visual-impairments/improve-screen-reader-usability
 :::
 
 
@@ -35,8 +35,8 @@ Settings that make the screen easier to read, including higher contrast, larger 
 :::{toctree}
 :titlesonly:
 
-adjust-the-contrast
-change-text-size-on-the-screen
-magnify-a-screen-area
-make-the-keyboard-cursor-blink
+/how-to/accessibility/visual-impairments/adjust-the-contrast
+/how-to/accessibility/visual-impairments/change-text-size-on-the-screen
+/how-to/accessibility/visual-impairments/magnify-a-screen-area
+/how-to/accessibility/visual-impairments/make-the-keyboard-cursor-blink
 :::

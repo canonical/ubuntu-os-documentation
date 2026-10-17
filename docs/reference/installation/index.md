@@ -3,8 +3,9 @@
 :::{toctree}
 :titlesonly:
 
-/installation/system-requirements
-/installation/disk-encryption/hardware-backed-disk-encryption-requirements
-/installation/dual-boot/bitlocker-during-ubuntu-installation
-/installation/dual-boot/intel-rst-during-ubuntu-installation
+system-requirements
+hardware-backed-disk-encryption-requirements
+bitlocker-during-ubuntu-installation
+intel-rst-during-ubuntu-installation
+advanced-disk-setup-features
 :::

@@ -11,11 +11,11 @@ Tutorials and guided paths for the command line interface on Ubuntu.
 :::{toctree}
 :titlesonly:
 
-welcome-to-the-terminal
-why-we-use-the-terminal-on-linux
-the-linux-command-line-for-beginners
-cli-in-depth
-process-management
-cli-cheatsheet
-terminal-multiplexers
+/tutorials/welcome-to-the-terminal
+/explanation/basics/why-we-use-the-terminal-on-linux
+/tutorials/the-linux-command-line-for-beginners
+/tutorials/cli-in-depth
+/how-to/process-management
+/reference/shell-and-terminal/cli-cheatsheet
+/reference/shell-and-terminal/terminal-multiplexers
 :::

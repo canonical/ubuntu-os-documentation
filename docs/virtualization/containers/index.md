@@ -21,7 +21,7 @@ A high-level view of the container tools available in the Ubuntu ecosystem.
 :::{toctree}
 :titlesonly:
 
-container-tools-in-the-ubuntu-space
+/explanation/virtualization/container-tools-in-the-ubuntu-space
 :::
 
 ## LXD containers
@@ -31,7 +31,7 @@ LXD provides system containers that behave like lightweight virtual machines.
 :::{toctree}
 :titlesonly:
 
-LXD <../virtual-machines/lxd>
+LXD </how-to/virtualization/lxd>
 :::
 
 ## Docker containers
@@ -41,8 +41,8 @@ Run and manage application containers with Docker, including storage, networking
 :::{toctree}
 :titlesonly:
 
-docker-for-system-admins
-docker-storage-networking-and-logging
+/how-to/virtualization/docker-for-system-admins
+/explanation/virtualization/docker-storage-networking-and-logging
 :::
 
 ## Rocks
@@ -52,7 +52,7 @@ Rocks are Ubuntu-based OCI container images. Learn what they are and how to run 
 :::{toctree}
 :titlesonly:
 
-about-rock-images
-run-rocks-on-your-server
+/explanation/virtualization/about-rock-images
+/how-to/virtualization/run-rocks-on-your-server
 :::
 

@@ -11,8 +11,8 @@ Control how your system manages software, including configuration managers, pack
 :::{toctree}
 :titlesonly:
 
-config-managers
-changing-package-files
-add-a-software-repository
-third-party-repository-usage
+/explanation/software/config-managers
+/explanation/software/changing-package-files
+/how-to/managing-ubuntu/add-a-software-repository
+/explanation/software/third-party-repository-usage
 :::

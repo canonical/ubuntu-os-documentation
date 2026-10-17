@@ -3,11 +3,11 @@
 :::{toctree}
 :titlesonly:
 
-/networking/intro-to-networking
-/networking/networking-key-concepts
-/networking/about-netplan
-/networking/configuring-networks
-/networking/dhcp/about-dhcp
-/networking/network-tools/about-dpdk
-/networking/time/about-time-synchronization
+intro-to-networking
+networking-key-concepts
+about-netplan
+configuring-networks
+about-dhcp
+about-dpdk
+about-time-synchronization
 :::

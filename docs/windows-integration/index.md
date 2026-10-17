@@ -11,7 +11,7 @@ Ubuntu can be integrated with Microsoft Windows environments.
 :::{toctree}
 :titlesonly:
 
-ubuntu-on-hyper-v
+/how-to/windows-integration/ubuntu-on-hyper-v
 :::
 
 

@@ -12,5 +12,5 @@ Ubuntu can provide visual alerts instead of, or in addition to, alert sounds.
 :::{toctree}
 :titlesonly:
 
-flash-the-screen-for-alert-sounds
+/how-to/accessibility/flash-the-screen-for-alert-sounds
 :::

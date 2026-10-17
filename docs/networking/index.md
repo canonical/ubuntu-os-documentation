@@ -18,8 +18,8 @@ If you are new to networking, start with our {ref}`intro-to-networking` and `net
 :titlesonly:
 :hidden:
 
-intro-to-networking
-networking-key-concepts
+/explanation/networking/intro-to-networking
+/explanation/networking/networking-key-concepts
 :::
 
 
@@ -31,8 +31,8 @@ Network configuration in Ubuntu is done using Netplan. Find out more {ref}`About
 :titlesonly:
 :hidden:
 
-about-netplan
-configuring-networks
+/explanation/networking/about-netplan
+/explanation/networking/configuring-networks
 :::
 
 

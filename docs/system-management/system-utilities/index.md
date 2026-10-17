@@ -11,7 +11,7 @@ A collection of utilities for everyday system administration, including `sudo-rs
 :::{toctree}
 :titlesonly:
 
-sudo-rs
-pam-motd
-install-languages
+/reference/privilege-and-session-management/sudo-rs
+/reference/privilege-and-session-management/pam-motd
+/how-to/managing-ubuntu/install-languages
 :::

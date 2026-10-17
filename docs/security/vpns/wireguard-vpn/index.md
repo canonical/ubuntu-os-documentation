@@ -11,11 +11,13 @@ WireGuard is a modern, high-performance VPN. These guides show how to set it up,
 :::{toctree}
 :titlesonly:
 
-intro-to-wireguard-vpn
-peer-to-site
-site-to-site
-vpn-as-the-default-gateway
-common-tasks
-security-tips
-troubleshooting
+/explanation/security/intro-to-wireguard-vpn
+/how-to/security/peer-to-site
+/how-to/security/peer-to-site-on-router
+/how-to/security/on-an-internal-system
+/how-to/security/site-to-site
+/how-to/security/vpn-as-the-default-gateway
+/how-to/security/common-tasks
+/how-to/security/security-tips
+/how-to/security/wireguard-troubleshooting
 :::

@@ -11,9 +11,9 @@ Ubuntu has various options for managing data and storage; from logical volume ma
 :::{toctree}
 :titlesonly:
 
-about-lvm
-manage-logical-volumes
-iscsi-initiator-or-client
+/explanation/storage/about-lvm
+/how-to/storage/manage-logical-volumes
+/how-to/storage/iscsi-initiator-or-client
 :::
 
 ## Backups

@@ -22,10 +22,10 @@ These pages are for those interested in deeper debugging and analysis on an Ubun
 :::{toctree}
 :hidden:
 
-about-debuginfod
-debug-symbol-packages
-kernel-crash-dump
-ebpf
+/how-to/troubleshooting-and-debugging/about-debuginfod
+/how-to/troubleshooting-and-debugging/debug-symbol-packages
+/how-to/troubleshooting-and-debugging/kernel-crash-dump
+/how-to/troubleshooting-and-debugging/ebpf
 :::
 
 ## Further reading

@@ -28,9 +28,9 @@ If you do not need a full LMA stack, there are some other supported tools that c
 :::{toctree}
 :titlesonly:
 
-Set up your LMA stack <set-up-your-lma-stack>
-Install Logwatch <install-logwatch>
-Install Munin <install-munin>
-Install Nagios Core 3 <install-nagios>
-Use Nagios with Munin <use-nagios-with-munin>
+Set up your LMA stack </how-to/performance/set-up-your-lma-stack>
+Install Logwatch </how-to/performance/install-logwatch>
+Install Munin </how-to/performance/install-munin>
+Install Nagios Core 3 </how-to/performance/install-nagios>
+Use Nagios with Munin </how-to/performance/use-nagios-with-munin>
 :::

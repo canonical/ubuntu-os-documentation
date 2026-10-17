@@ -12,8 +12,8 @@ Smart cards provide a hardware-backed way to authenticate users. These guides sh
 :::{toctree}
 :titlesonly:
 
-smart-card-authentication
-smart-card-authentication-with-ssh
-log-in-using-a-smart-card
-enable-smart-cards-in-snapped-browsers
+/how-to/security/smart-card-authentication
+/how-to/security/smart-card-authentication-with-ssh
+/how-to/security/log-in-using-a-smart-card
+/how-to/security/enable-smart-cards-in-snapped-browsers
 :::

@@ -21,7 +21,7 @@ If you are new to Kerberos, start with our overview of how it works and the term
 :::{toctree}
 :titlesonly:
 
-intro-to-kerberos
+/explanation/identity/intro-to-kerberos
 :::
 
 ## Set up Kerberos
@@ -35,11 +35,11 @@ We recommend following this set of how-to guides in the order presented for best
 :::{toctree}
 :titlesonly:
 
-Install a Kerberos server <install-a-kerberos-server>
-Configure service principals <configure-service-principals>
-Kerberos encryption types <kerberos-encryption-types>
-Set up secondary KDC <set-up-secondary-kdc>
-Basic workstation authentication <basic-workstation-authentication>
-Kerberos with OpenLDAP backend <kerberos-with-openldap-backend>
+Install a Kerberos server </how-to/identity-management/install-a-kerberos-server>
+Configure service principals </how-to/identity-management/configure-service-principals>
+Kerberos encryption types </how-to/identity-management/kerberos-encryption-types>
+Set up secondary KDC </how-to/identity-management/set-up-secondary-kdc>
+Basic workstation authentication </how-to/identity-management/basic-workstation-authentication>
+Kerberos with OpenLDAP backend </how-to/identity-management/kerberos-with-openldap-backend>
 :::
 

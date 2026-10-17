@@ -22,7 +22,7 @@ Understand what SSSD is, what it does, and how it works.
 :::{toctree}
 :titlesonly:
 
-intro-to-sssd
+/explanation/identity/intro-to-sssd
 :::
 
 These guides will show you how to set up network user authentication with SSSD with...
@@ -30,9 +30,9 @@ These guides will show you how to set up network user authentication with SSSD w
 :::{toctree}
 :titlesonly:
 
-SSSD with Active Directory <with-active-directory>
-SSSD with LDAP <with-ldap>
-SSSD with LDAP and Kerberos <with-ldap-and-kerberos>
+SSSD with Active Directory </how-to/identity-management/with-active-directory>
+SSSD with LDAP </how-to/identity-management/with-ldap>
+SSSD with LDAP and Kerberos </how-to/identity-management/with-ldap-and-kerberos>
 :::
 
 If you run into difficulties, refer to our troubleshooting guide.
@@ -40,6 +40,6 @@ If you run into difficulties, refer to our troubleshooting guide.
 :::{toctree}
 :titlesonly:
 
-Troubleshooting SSSD <troubleshooting>
+Troubleshooting SSSD </how-to/identity-management/troubleshooting>
 :::
 

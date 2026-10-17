@@ -4,6 +4,7 @@
 :titlesonly:
 :maxdepth: 1
 
+/how-to/process-management
 /how-to/installation/index
 /how-to/ubuntu-desktop-basics/index
 /how-to/accessibility/index

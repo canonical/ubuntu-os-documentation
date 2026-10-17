@@ -11,11 +11,11 @@ This section covers installing Ubuntu, from creating installation media to encry
 :::{toctree}
 :titlesonly:
 
-create-a-bootable-usb-stick
-install-ubuntu-desktop
-install-ubuntu-server
-attach-your-ubuntu-pro-subscription
-system-requirements
+/how-to/installation/create-a-bootable-usb-stick
+/how-to/installation/install-ubuntu-desktop
+/how-to/installation/install-ubuntu-server
+/how-to/installation/attach-your-ubuntu-pro-subscription
+/reference/installation/system-requirements
 :::
 
 ## Disk encryption

@@ -46,8 +46,8 @@ Technical references for developers building or integrating assistive technologi
 :::{toctree}
 :maxdepth: 1
 
-accessibility-stack
-dbus/index
+/reference/desktop-accessibility/accessibility-stack
+/reference/desktop-accessibility/dbus/index
 :::
 
 ## Additional resources

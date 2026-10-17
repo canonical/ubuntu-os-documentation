@@ -13,9 +13,9 @@ The Network Time Protocol (NTP) synchronizes time over a network. Ubuntu uses `c
 :::{toctree}
 :titlesonly:
 
-Time sync with chrony <chrony-client>
-Time sync with timedatectl and timesyncd <timedatectl-and-timesyncd>
-Serving time with chrony <serve-ntp-with-chrony>
+Time sync with chrony </how-to/networking/chrony-client>
+Time sync with timedatectl and timesyncd </how-to/networking/timedatectl-and-timesyncd>
+Serving time with chrony </how-to/networking/serve-ntp-with-chrony>
 :::
 
 * {ref}`About time synchronization <about-time-synchronisation>` discusses the Network Time Protocol (NTP) and how it works
@@ -23,5 +23,5 @@ Serving time with chrony <serve-ntp-with-chrony>
 :::{toctree}
 :hidden:
 
-Time synchronization <about-time-synchronization>
+Time synchronization </explanation/networking/about-time-synchronization>
 :::

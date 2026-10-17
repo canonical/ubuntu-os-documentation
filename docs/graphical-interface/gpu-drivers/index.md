@@ -22,7 +22,7 @@ Install the proprietary NVIDIA GPU driver:
 :::{toctree}
 :titlesonly:
 
-install-nvidia-drivers
+/how-to/managing-ubuntu/install-nvidia-drivers
 :::
 
 Install the DKMS packages if standards drivers are unavailable:
@@ -30,7 +30,7 @@ Install the DKMS packages if standards drivers are unavailable:
 :::{toctree}
 :maxdepth: 1
 
-build-your-own-nvidia-modules-using-the-dkms-package
+/how-to/managing-ubuntu/build-your-own-nvidia-modules-using-the-dkms-package
 :::
 
 Monitor your GPU and troubleshoot common issues:
@@ -38,5 +38,5 @@ Monitor your GPU and troubleshoot common issues:
 :::{toctree}
 :maxdepth: 1
 
-troubleshoot-nvidia
+/how-to/managing-ubuntu/troubleshoot-nvidia
 :::

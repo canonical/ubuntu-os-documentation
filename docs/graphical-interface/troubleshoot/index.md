@@ -14,5 +14,5 @@ Troubleshoot issues with hardware devices, such as Bluetooth adapters.
 :::{toctree}
 :titlesonly:
 
-bluetooth
+/how-to/troubleshooting-and-debugging/bluetooth
 :::

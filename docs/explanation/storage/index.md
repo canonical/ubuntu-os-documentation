@@ -3,9 +3,9 @@
 :::{toctree}
 :titlesonly:
 
-/storage/about-lvm
-/storage/multipath/intro-to-multipath
-/storage/multipath/configuring-multipath
-/storage/multipath/multipath-configuration-examples
-/storage/multipath/common-multipath-tasks-and-procedures
+about-lvm
+intro-to-multipath
+configuring-multipath
+multipath-configuration-examples
+common-multipath-tasks-and-procedures
 :::

@@ -11,7 +11,7 @@ Virtualization lets you run multiple isolated systems on a single machine. This 
 :::{toctree}
 :titlesonly:
 
-intro-to-virtualization
+/explanation/virtualization/intro-to-virtualization
 :::
 
 
@@ -54,5 +54,5 @@ A virtual GPU (vGPU) partitions a physical GPU to enable GPU-accelerated workloa
 :::{toctree}
 :titlesonly:
 
-vGPU with QEMU/KVM <gpu-virtualization-with-qemu-kvm>
+vGPU with QEMU/KVM </how-to/virtualization/gpu-virtualization-with-qemu-kvm>
 :::

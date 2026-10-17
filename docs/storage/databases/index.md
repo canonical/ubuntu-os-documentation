@@ -28,6 +28,6 @@ and configure these database servers.
 :hidden:
 :titlesonly:
 
-install-mysql
-install-postgresql
+/how-to/storage/install-mysql
+/how-to/storage/install-postgresql
 :::
