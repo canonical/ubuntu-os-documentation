@@ -32,9 +32,6 @@ copyright = f"{datetime.date.today().year}"
 # To disable the title, set it to an empty string.
 html_title = project + " documentation"
 
-# Documentation website URL
-ogp_site_url = "https://documentation.ubuntu.com/ubuntu-os/latest/"
-
 # Preview name of the documentation website
 ogp_site_name = project
 
@@ -115,7 +112,7 @@ html_theme_options = {
 
 # Project slug
 # If your documentation is hosted on https://documentation.ubuntu.com/,  uncomment and set to the RTD slug.
-slug = "ubuntu-os"
+slug = "os/docs"
 
 # By default, the documentation includes a feedback button at the top.
 # We disable it because we have a custom feedback button that works with our issue template.
@@ -131,7 +128,9 @@ disable_feedback_button = True
 # html_baseurl = os.environ.get("READTHEDOCS_CANONICAL_URL", "/")
 rtd_version = f"{os.environ.get('READTHEDOCS_VERSION', 'local')}"
 rtd_language = f"{os.environ.get('READTHEDOCS_LANGUAGE', 'local')}"
-html_baseurl = os.environ.get("READTHEDOCS_CANONICAL_URL", "/")
+
+html_baseurl = f"https://ubuntu.com/os/docs/{rtd_version}/"
+ogp_site_url = f"https://ubuntu.com/os/docs/{rtd_version}/"
 
 # sphinx-sitemap uses html_baseurl to generate the full URL for each page:
 #sitemap_url_scheme = '{link}'
@@ -381,7 +380,6 @@ html_js_files = [
     # GitHub issue template linked to feedback button
     "js/github_issue_links.js",
     "js/overwrite_links.js",
-    "js/url_overwrite.js",
     "js/footer.js",
 ]
 
