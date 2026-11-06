@@ -55,6 +55,5 @@ Learn about the Linux kernel and the hardware stack that supports your system.
 :::{toctree}
 :maxdepth: 1
 
-what-is-the-linux-kernel
 hardware/index
 :::

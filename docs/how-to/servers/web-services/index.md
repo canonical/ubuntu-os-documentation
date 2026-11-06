@@ -10,20 +10,7 @@ Web servers are used to serve web pages when requested by client computers.
 
 ## Introduction
 
-:::{toctree}
-:titlesonly:
-
-intro-to-web-services
-:::
-
 ## Key concepts
-
-:::{toctree}
-:titlesonly:
-
-About web servers <about-web-servers>
-About Squid proxy servers <about-squid-proxy-servers>
-:::
 
 ## Web services
 
@@ -81,4 +68,3 @@ It is common to set up server-side scripting languages to support the creation o
 Install PHP <install-php>
 Install Ruby on Rails <install-ruby-on-rails>
 :::
-

@@ -16,14 +16,11 @@ Orca is an assistive technology for people with visual impairments. Using variou
 :::{toctree}
 :titlesonly:
 
-get-started-with-the-screen-reader
 read-screen-aloud
 read-screen-in-braille
 navigate-the-screen-using-the-screen-reader
 read-documents-and-web-pages-using-the-screen-reader
 add-dictionary-entries
-orca-preferences/index
-orca-structural-navigation-commands
 improve-screen-reader-usability
 :::
 

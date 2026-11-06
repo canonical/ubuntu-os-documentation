@@ -19,12 +19,6 @@ The System Security Services Daemon (SSSD) is a set of daemons that handle authe
 
 Understand what SSSD is, what it does, and how it works.
 
-:::{toctree}
-:titlesonly:
-
-intro-to-sssd
-:::
-
 These guides will show you how to set up network user authentication with SSSD with...
 
 :::{toctree}
@@ -42,4 +36,3 @@ If you run into difficulties, refer to our troubleshooting guide.
 
 Troubleshooting SSSD <troubleshooting>
 :::
-

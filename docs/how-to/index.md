@@ -5,8 +5,6 @@
 :hidden:
 :titlesonly:
 
-Try Ubuntu </how-to/installation/try-ubuntu-desktop>
-
 Installation </how-to/installation/index>
 Learn the command line </how-to/learn-cli/index>
 

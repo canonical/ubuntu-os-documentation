@@ -11,9 +11,6 @@ These guides accompany you through the complete Ubuntu Desktop operations life c
 :::{toctree}
 :titlesonly:
 
-about-ubuntu-desktop
-keyboard-navigation-shortcuts
-what-is-the-menu-key
 record-the-screen
 share-your-desktop-remotely
 access-a-remote-desktop

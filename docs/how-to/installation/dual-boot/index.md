@@ -16,7 +16,6 @@ If your Windows device uses BitLocker drive encryption, you may need to turn it 
 :::{toctree}
 :titlesonly:
 
-bitlocker-during-ubuntu-installation
 turn-off-bitlocker-in-windows
 :::
 
@@ -27,6 +26,5 @@ Windows systems using Intel Rapid Storage Technology (RST) may need to be reconf
 :::{toctree}
 :titlesonly:
 
-intel-rst-during-ubuntu-installation
 reconfigure-windows-to-use-ahci
 :::

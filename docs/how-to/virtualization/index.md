@@ -8,12 +8,6 @@ Virtualization
 
 Virtualization lets you run multiple isolated systems on a single machine. This section covers virtual machines, containers and the tooling to manage them.
 
-:::{toctree}
-:titlesonly:
-
-intro-to-virtualization
-:::
-
 
 ## Virtual machines
 

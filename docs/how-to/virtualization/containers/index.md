@@ -18,12 +18,6 @@ Containers are a lightweight, portable virtualization technology. They package s
 
 A high-level view of the container tools available in the Ubuntu ecosystem.
 
-:::{toctree}
-:titlesonly:
-
-container-tools-in-the-ubuntu-space
-:::
-
 ## LXD containers
 
 LXD provides system containers that behave like lightweight virtual machines.
@@ -42,7 +36,6 @@ Run and manage application containers with Docker, including storage, networking
 :titlesonly:
 
 docker-for-system-admins
-docker-storage-networking-and-logging
 :::
 
 ## Rocks
@@ -52,7 +45,5 @@ Rocks are Ubuntu-based OCI container images. Learn what they are and how to run 
 :::{toctree}
 :titlesonly:
 
-about-rock-images
 run-rocks-on-your-server
 :::
-

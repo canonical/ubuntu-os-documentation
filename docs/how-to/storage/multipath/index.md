@@ -23,12 +23,3 @@ Device Mapper Multipathing (which we call "Multipath") allows you to create a si
 * {ref}`Configuration options and overview <configuring-multipath>`
 * {ref}`Configuration examples <multipath-configuration-examples>`
 * {ref}`Common tasks and procedures <common-multipath-tasks-and-procedures>`
-
-:::{toctree}
-:hidden:
-
-intro-to-multipath
-configuring-multipath
-multipath-configuration-examples
-common-multipath-tasks-and-procedures
-:::

@@ -19,7 +19,6 @@ These guides are intended to be sequential, so following them in the order prese
 :::{toctree}
 :titlesonly:
 
-intro-to-openldap
 install-openldap
 Set up access control <access-control>
 OpenLDAP with replication <replication>

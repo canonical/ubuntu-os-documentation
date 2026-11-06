@@ -19,23 +19,10 @@ High Availability is a way to ensure minimal downtime if and when system failure
 
 If you are new to High Availability, start with our introduction for an overview of the important terminology and concepts.
 
-:::{toctree}
-:titlesonly:
-
-Introduction to High Availability <intro-to-high-availability>
-:::
-
 
 ## Key concepts
 
 Pacemaker manages clustered services using agents. Learn more about the different agents and what they do.
-
-:::{toctree}
-:titlesonly:
-
-Pacemaker resource agents <pacemaker-resource-agents>
-Pacemaker fence agents <pacemaker-fence-agents>
-:::
 
 
 ## `crmsh` migration
@@ -43,12 +30,6 @@ Pacemaker fence agents <pacemaker-fence-agents>
 In Ubuntu 23.04 (Lunar) and onward, `pcs` became the recommended and supported tool for managing Pacemaker clusters. The 23.04 release is the last release where `crmsh` is available.
 
 To migrate from `crmsh` to `pcs`, refer to our reference table of {ref}`corresponding commands <migrate-from-crmsh-to-pcs>`.
-
-:::{toctree}
-:titlesonly:
-
-Migrate from crmsh to pcs <migrate-from-crmsh-to-pcs>
-:::
 
 ## DRBD
 

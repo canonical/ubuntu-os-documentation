@@ -14,26 +14,10 @@ Networking
 
 If you are new to networking, start with our {ref}`intro-to-networking` and `networking-key-concepts` to understand the key terms and concepts.
 
-:::{toctree}
-:titlesonly:
-:hidden:
-
-intro-to-networking
-networking-key-concepts
-:::
-
 
 ## Configuration
 
 Network configuration in Ubuntu is done using Netplan. Find out more {ref}`About Netplan <about-netplan>` or get started with our {ref}`network configuration <configuring-networks>` walk-through, which gives a practical demonstration.
-
-:::{toctree}
-:titlesonly:
-:hidden:
-
-about-netplan
-configuring-networks
-:::
 
 
 ## Network shares

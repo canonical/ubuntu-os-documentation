@@ -22,7 +22,6 @@ Open vSwitch (OVS) with the Data Plane Development Kit (DPDK) provides virtual s
 :titlesonly:
 
 Use Open vSwitch with DPDK <dpdk-with-open-vswitch>
-The DPDK library <about-dpdk>
 :::
 
 NVIDIA DOCA provides the software components required for high-performance networking with NVIDIA BlueField and ConnectX devices.

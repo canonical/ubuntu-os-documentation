@@ -13,6 +13,4 @@ Keeping software up-to-date is important for the security and stability of your 
 
 automatic-updates
 snapshot-service
-about-apt-upgrade-and-phased-updates
-advance-testing-of-updates-in-best-practice-server-deployments
 :::

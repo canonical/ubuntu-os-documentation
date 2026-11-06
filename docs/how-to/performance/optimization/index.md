@@ -37,13 +37,3 @@ To identify those aspects and to then apply static or dynamic tuning Ubuntu carr
 * Understand and directly influence {ref}`cpu-power-states`
 * Monitor, analyze and control CPU governors, power and frequency with {ref}`cpupower <the-cpupower-tool>`
 * Dynamic, adaptive system tuning {ref}`with TuneD profiles <tuned-profiles>`
-
-:::{toctree}
-:hidden:
-
-Profile-Guided Optimization <profile-guided-optimization>
-hwloc <hardware-locality-hwloc>
-CPU Power (states) <cpu-power-states>
-cpupower (tool) <the-cpupower-tool>
-TuneD profiles <tuned-profiles>
-:::

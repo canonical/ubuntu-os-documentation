@@ -19,9 +19,3 @@ Serving time with chrony <serve-ntp-with-chrony>
 :::
 
 * {ref}`About time synchronization <about-time-synchronisation>` discusses the Network Time Protocol (NTP) and how it works
-
-:::{toctree}
-:hidden:
-
-Time synchronization <about-time-synchronization>
-:::

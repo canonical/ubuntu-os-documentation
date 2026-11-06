@@ -22,8 +22,6 @@ While a fresh Ubuntu installation is usually safe for immediate use, there are s
 :titlesonly:
 :hidden:
 
-intro-to-security
-security-suggestions
 user-management
 firewalls
 apparmor

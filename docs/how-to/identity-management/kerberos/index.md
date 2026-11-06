@@ -18,12 +18,6 @@ Kerberos is a network authentication protocol that can be used to authenticate u
 
 If you are new to Kerberos, start with our overview of how it works and the terms you'll encounter.
 
-:::{toctree}
-:titlesonly:
-
-intro-to-kerberos
-:::
-
 ## Set up Kerberos
 
 This section assumes you have some familiarity with the terms and concepts used in Kerberos.
@@ -42,4 +36,3 @@ Set up secondary KDC <set-up-secondary-kdc>
 Basic workstation authentication <basic-workstation-authentication>
 Kerberos with OpenLDAP backend <kerberos-with-openldap-backend>
 :::
-

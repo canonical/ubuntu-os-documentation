@@ -19,25 +19,9 @@ If you have a Microsoft Active Directory domain set up, you can join your Ubuntu
 
 New to Active Directory integration? Start with an overview of the concepts and terminology.
 
-:::{toctree}
-:titlesonly:
-
-intro-to-ad-integration
-:::
-
 ## Configuration
 
 This section will talk you through the options available and help you make the appropriate choices for your setup.
-
-:::{toctree}
-:titlesonly:
-
-Choosing an integration method <choosing-an-integration-method>
-Security identifiers (SIDs) <security-identifiers-sids>
-Identity Mapping (idmap) backends <identity-mapping-idmap-backends>
-The rid idmap backend <the-rid-idmap-backend>
-The autorid idmap backend <the-autorid-idmap-backend>
-:::
 
 ## Integration
 
@@ -51,6 +35,3 @@ Join a simple domain with the rid backend <join-a-simple-domain-with-the-rid-bac
 Join a forest with the rid backend <join-a-forest-with-the-rid-backend>
 Join a forest with the autorid backend <join-a-forest-with-the-autorid-backend>
 :::
-
-
-

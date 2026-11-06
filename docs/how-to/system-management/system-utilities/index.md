@@ -11,7 +11,5 @@ A collection of utilities for everyday system administration, including `sudo-rs
 :::{toctree}
 :titlesonly:
 
-sudo-rs
-pam-motd
 install-languages
 :::

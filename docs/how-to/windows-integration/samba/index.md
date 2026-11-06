@@ -18,12 +18,6 @@ A Samba server can be deployed as a full Active Directory Domain Controller (Sam
 
 If you are new to Samba, start with our overview of what it is and what it can do.
 
-:::{toctree}
-:titlesonly:
-
-intro-to-samba
-:::
-
 ## With Active Directory
 
 Set up Samba as an Active Directory domain controller, or join an existing AD domain.

@@ -15,7 +15,6 @@ Cryptography
 :titlesonly:
 :hidden:
 
-about-certificates
 install-a-root-ca-certificate-in-the-trust-store
 obtain-tls-certificates
 :::

@@ -12,8 +12,6 @@ The DNS Security Extensions (DNSSEC) let {ref}`DNS <install-dns>` data be crypto
 :::{toctree}
 :titlesonly:
 
-about-dnssec
 install-dnssec
-bind-9-dnssec-cryptography-selection
 dnssec-troubleshooting
 :::

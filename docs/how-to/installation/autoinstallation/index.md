@@ -7,12 +7,6 @@ Installation
 # Automatic Ubuntu installation
 
 Placeholder for Subiquity docs
-:::{toctree}
-:hidden:
-:titlesonly:
-
-:::
-
 ## Automatic install
 
 The Ubuntu Installer has its own documentation for automatic (or "hands off") installations. These guides from the Ubuntu Installer documentation are available for automatic installations.

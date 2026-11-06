@@ -11,8 +11,5 @@ Control how your system manages software, including configuration managers, pack
 :::{toctree}
 :titlesonly:
 
-config-managers
-changing-package-files
 add-a-software-repository
-third-party-repository-usage
 :::

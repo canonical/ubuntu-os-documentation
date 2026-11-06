@@ -12,10 +12,6 @@ This section covers installing Ubuntu, from creating installation media to encry
 :titlesonly:
 
 create-a-bootable-usb-stick
-install-ubuntu-desktop
-install-ubuntu-server
-attach-your-ubuntu-pro-subscription
-system-requirements
 :::
 
 ## Disk encryption
