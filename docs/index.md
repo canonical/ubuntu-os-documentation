@@ -12,7 +12,10 @@ Your feedback is incredibly valuable to us. If you find any issues while looking
 :hidden:
 :titlesonly:
 
+Tutorials </tutorial/index>
 How-to </how-to/index>
+Reference </reference/index>
+Explanation </explanation/index>
 :::
 
 :::{toctree}
