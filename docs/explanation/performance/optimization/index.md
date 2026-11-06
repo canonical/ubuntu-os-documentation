@@ -39,6 +39,7 @@ To identify those aspects and to then apply static or dynamic tuning Ubuntu carr
 * Dynamic, adaptive system tuning {ref}`with TuneD profiles <tuned-profiles>`
 
 :::{toctree}
+:hidden:
 :titlesonly:
 
 cpu-power-states

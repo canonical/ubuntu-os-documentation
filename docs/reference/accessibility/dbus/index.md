@@ -19,6 +19,7 @@ It provides a list of methods, signals, and properties provided by a D-Bus servi
 
 
 :::{toctree}
+:hidden:
 :titlesonly:
 
 org.a11y.atspi.Accessible

@@ -38,6 +38,7 @@ OpenStack is an open-source platform for building and managing private and publi
 
 
 :::{toctree}
+:hidden:
 :titlesonly:
 
 about-openstack

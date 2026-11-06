@@ -26,6 +26,7 @@ Device Mapper Multipathing (which we call "Multipath") allows you to create a si
 
 
 :::{toctree}
+:hidden:
 :titlesonly:
 
 intro-to-multipath
