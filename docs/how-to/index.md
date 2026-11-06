@@ -6,7 +6,6 @@
 :titlesonly:
 
 Installation </how-to/installation/index>
-Learn the command line </how-to/learn-cli/index>
 
 Graphical interface </how-to/graphical-interface/index>
 Software </how-to/software/index>

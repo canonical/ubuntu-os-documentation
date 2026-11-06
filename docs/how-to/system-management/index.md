@@ -18,6 +18,14 @@ Understand how Ubuntu starts up, including the GRUB2 bootloader and its configur
 boot-process/index
 :::
 
+## Processes
+
+:::{toctree}
+:titlesonly:
+
+process-management
+:::
+
 ## System services
 
 Manage background services with systemd, including controlling units and reading system logs.
@@ -46,14 +54,4 @@ Everyday administration utilities, such as sudo-rs, the message-of-the-day syste
 :maxdepth: 1
 
 system-utilities/index
-:::
-
-## Hardware
-
-Learn about the Linux kernel and the hardware stack that supports your system.
-
-:::{toctree}
-:maxdepth: 1
-
-hardware/index
 :::

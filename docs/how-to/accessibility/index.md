@@ -39,16 +39,6 @@ Options to adapt the mouse, touchpad, and keyboard.
 mobility-impairments/index
 :::
 
-## Development reference
-
-Technical references for developers building or integrating assistive technologies, including the Ubuntu accessibility stack and the AT-SPI D-Bus interfaces.
-
-:::{toctree}
-:maxdepth: 1
-
-dbus/index
-:::
-
 ## Additional resources
 
 * {ref}`what-is-the-menu-key`
