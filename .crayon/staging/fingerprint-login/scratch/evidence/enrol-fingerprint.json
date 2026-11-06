@@ -1,0 +1,7 @@
+{
+  "verdict": "skipped",
+  "exit_code": 0,
+  "mode": "ta",
+  "command": "not run",
+  "reason": "No working fingerprint scanner on the TA's machine"
+}

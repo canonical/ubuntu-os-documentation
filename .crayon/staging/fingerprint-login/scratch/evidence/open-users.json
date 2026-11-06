@@ -1,0 +1,6 @@
+{
+  "verdict": "pass",
+  "exit_code": 0,
+  "mode": "ta",
+  "command": "TA opened Settings > System > Users in the GUI; output is the TA's written description, recorded verbatim"
+}
