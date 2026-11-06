@@ -24,18 +24,6 @@ Monitor your infrastructure and collect metrics on how your system is performing
 observability/index
 :::
 
-
-## Optimization
-
-Tune your system and workloads for better latency, throughput or efficiency.
-
-:::{toctree}
-:maxdepth: 1
-
-optimization/index
-:::
-
-
 ## Debugging
 
 Tools and techniques for deeper analysis and debugging of system behavior.
@@ -45,3 +33,7 @@ Tools and techniques for deeper analysis and debugging of system behavior.
 
 debugging/index
 :::
+
+## Optimization
+
+To tune your system and workloads for better latency, throughput or efficiency, refer to {ref}`optimization`.
