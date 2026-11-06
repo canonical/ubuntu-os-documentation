@@ -263,4 +263,4 @@ systemd-analyze plot > plot.svg
 
 Which would look like this example from a virtual machine (truncated, as the real image can be quite long!):
 
-![systemd initialization graph](../../images/systemd-initialization.png)
+![systemd initialization graph](/images/systemd-initialization.png)

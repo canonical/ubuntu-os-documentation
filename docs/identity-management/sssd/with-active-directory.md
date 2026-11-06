@@ -347,7 +347,7 @@ To login with an Active Directory user for the first time, follow these steps:
 
   <div align="center">
 
-  ![Click "not listed"|690x517,50%](../../images/291d9ae9-not_listed.png)
+  ![Click "not listed"|690x517,50%](/images/291d9ae9-not_listed.png)
 
   </div>
 
@@ -355,7 +355,7 @@ To login with an Active Directory user for the first time, follow these steps:
 
   <div align="center">
 
-  ![Type in username|690x517,50%](../../images/6940e589-login.png)
+  ![Type in username|690x517,50%](/images/6940e589-login.png)
 
   </div>
 
@@ -363,7 +363,7 @@ To login with an Active Directory user for the first time, follow these steps:
 
   <div align="center">
 
-  ![Next time|690x517,50%](../../images/9c174441-local_user.png)
+  ![Next time|690x517,50%](/images/9c174441-local_user.png)
 
   </div>
 
