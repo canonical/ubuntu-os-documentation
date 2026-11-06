@@ -1,8 +1,13 @@
 ```{tags}
-Index
+Index,
+Security,
+Cryptography
 ```
 
+(cryptography)=
 # Cryptography
+
+These pages explain the main cryptographic libraries you may encounter in Ubuntu.
 
 :::{toctree}
 :titlesonly:

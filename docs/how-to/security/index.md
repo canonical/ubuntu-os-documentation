@@ -36,17 +36,6 @@ console-security
 * {ref}`Console security <console-security>` for an additional physical security barrier
 
 
-## Cryptography
-
-:::{toctree}
-:maxdepth: 1
-
-cryptography/index
-:::
-
-* {ref}`Our cryptography section <explanation-cryptography>` explains in detail about the different cryptographic libraries and configurations you might encounter.
-
-
 ## Certificates
 
 Digital certificates establish trust and enable encrypted connections. Learn how to obtain, install and manage TLS certificates.
@@ -88,5 +77,6 @@ Virtual Private Networks (VPNs) provide encrypted, secure access to a network. U
 vpns/index
 :::
 
+## Cryptography
 
-
+* {ref}`Our cryptography section <explanation-cryptography>` explains in detail about the different cryptographic libraries and configurations you might encounter.
