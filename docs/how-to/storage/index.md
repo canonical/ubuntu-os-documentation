@@ -37,10 +37,4 @@ databases/index
 
 ## Device mapper multipathing
 
-Aggregate I/O paths between servers and storage arrays into a single virtual device for redundancy and performance.
-
-:::{toctree}
-:titlesonly:
-
-multipath/index
-:::
+DM Multipath aggregates I/O paths between servers and storage arrays into a single virtual device for redundancy and performance. Refer to {ref}`explanation-multipath`.
