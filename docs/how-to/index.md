@@ -24,6 +24,5 @@ Security </how-to/security/index>
 Performance </how-to/performance/index>
 
 Identity management </how-to/identity-management/index>
-Clouds </how-to/clouds/index>
 High availability </how-to/high-availability/index>
 :::
