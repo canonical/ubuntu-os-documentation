@@ -4,10 +4,11 @@
 :::{toctree}
 :titlesonly:
 
-accessibility/index
-graphical-interface/index
-high-availability/index
-installation/index
-learn-cli/index
-system-management/index
+hardware/index
+storage/index
+command-line/index
+system-utilities/index
+High Availability <high-availability/index>
+Graphical interface <graphical-interface/index>
+Accessibility <accessibility/index>
 :::

@@ -2,10 +2,10 @@
 Index
 ```
 
-# System management
+# Hardware
 
 :::{toctree}
 :titlesonly:
 
-system-utilities/index
+system-requirements
 :::

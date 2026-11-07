@@ -1,8 +1,4 @@
-```{tags}
-Index
-```
-
-# Learn the Ubuntu command line
+# Command line
 
 :::{toctree}
 :titlesonly:
