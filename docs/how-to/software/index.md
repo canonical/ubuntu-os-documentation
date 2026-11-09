@@ -32,5 +32,5 @@ Keep your system current with automatic updates, and learn about phased updates 
 :::{toctree}
 :maxdepth: 1
 
-updates/index
+Software updates <updates/index>
 :::

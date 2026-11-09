@@ -4,20 +4,20 @@
 :::{toctree}
 :titlesonly:
 
-accessibility/index
+Accessibility <accessibility/index>
 clouds/index
-graphical-interface/index
-high-availability/index
-identity-management/index
+Graphical interface <graphical-interface/index>
+High Availability <high-availability/index>
+Enterprise identity management <identity-management/index>
 installation/index
 learn-cli/index
 networking/index
 performance/index
-security/index
-servers/index
-software/index
-storage/index
+Security <security/index>
+Servers <servers/index>
+Software <software/index>
+Storage <storage/index>
 system-management/index
-virtualization/index
+Virtualization and containers <virtualization/index>
 windows-integration/index
 :::

@@ -9,5 +9,5 @@ Index
 
 configuration-and-sources/index
 packages/index
-updates/index
+Software updates <updates/index>
 :::
