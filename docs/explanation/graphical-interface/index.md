@@ -7,6 +7,6 @@ Index
 :::{toctree}
 :titlesonly:
 
-about-ubuntu-desktop
 what-is-the-menu-key
+accessibility-stack
 :::

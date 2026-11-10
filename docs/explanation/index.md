@@ -4,13 +4,11 @@
 :::{toctree}
 :titlesonly:
 
-Accessibility <accessibility/index>
+basics/index
 clouds/index
 Graphical interface <graphical-interface/index>
 High Availability <high-availability/index>
 Enterprise identity management <identity-management/index>
-installation/index
-learn-cli/index
 networking/index
 performance/index
 Security <security/index>
