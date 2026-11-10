@@ -4,7 +4,7 @@
 :::{toctree}
 :titlesonly:
 
-try-ubuntu-desktop
+Try Ubuntu <try-ubuntu-desktop>
 install-ubuntu/index
 learn-the-command-line/index
 get-started-with-the-screen-reader
