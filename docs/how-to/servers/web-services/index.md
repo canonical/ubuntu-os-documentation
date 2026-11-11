@@ -6,14 +6,6 @@ Server
 (explanation-web-services)=
 # Web services
 
-Web servers are used to serve web pages when requested by client computers.
-
-## Introduction
-
-## Key concepts
-
-## Web services
-
 Web servers are used to serve content over a network (or the Internet). If you want more of an introduction to the different types of web servers available in Ubuntu, check out our {ref}`introduction-to-web-services`.
 
 ### Proxy servers

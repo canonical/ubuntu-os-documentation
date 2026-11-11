@@ -9,8 +9,8 @@ Index,
 Storage
 ```
 
-(introduction-to-databases)=
-# Introduction to databases
+(databases)=
+# Databases
 
 Ubuntu provides two popular database servers. They are
 [MySQL](https://www.mysql.com/) and [PostgreSQL](https://www.postgresql.org/).

@@ -230,7 +230,7 @@ Essential layers
   {ref}`multipath-configuration-examples` •
   {ref}`common-multipath-tasks-and-procedures`
 * **Databases:**
-  {ref}`introduction-to-databases` •
+  {ref}`databases` •
   {ref}`install-mysql` •
   {ref}`install-postgresql`
 * **Backups and version control:**
