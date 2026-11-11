@@ -13,10 +13,10 @@ These pages explain the main cryptographic libraries you may encounter in Ubuntu
 :hidden:
 :titlesonly:
 
-gnutls
 intro-to-crypto-libraries
-java-cryptography-configuration
-network-security-services-nss
 openssl
+gnutls
+network-security-services-nss
+java-cryptography-configuration
 troubleshooting-tls-ssl
 :::

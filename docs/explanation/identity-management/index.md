@@ -7,7 +7,7 @@ Index
 :::{toctree}
 :titlesonly:
 
-kerberos/index
 openldap/index
+kerberos/index
 sssd/index
 :::

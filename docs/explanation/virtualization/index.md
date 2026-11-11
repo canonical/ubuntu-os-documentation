@@ -8,6 +8,6 @@ Index
 :titlesonly:
 
 intro-to-virtualization
-containers/index
 virtual-machines/index
+containers/index
 :::

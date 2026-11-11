@@ -7,6 +7,6 @@ Index
 :::{toctree}
 :titlesonly:
 
-about-grub2
 boot-process-overview
+about-grub2
 :::

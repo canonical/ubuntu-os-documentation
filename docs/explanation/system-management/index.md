@@ -7,8 +7,8 @@ Index
 :::{toctree}
 :titlesonly:
 
-what-is-the-linux-kernel
 boot-process/index
-hardware/index
 system-services/index
+what-is-the-linux-kernel
+hardware/index
 :::

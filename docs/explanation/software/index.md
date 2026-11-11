@@ -7,7 +7,7 @@ Index
 :::{toctree}
 :titlesonly:
 
-configuration-and-sources/index
 packages/index
+configuration-and-sources/index
 Software updates <updates/index>
 :::

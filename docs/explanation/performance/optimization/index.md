@@ -42,9 +42,9 @@ To identify those aspects and to then apply static or dynamic tuning Ubuntu carr
 :hidden:
 :titlesonly:
 
-cpu-power-states
-hardware-locality-hwloc
 profile-guided-optimization
+hardware-locality-hwloc
+cpu-power-states
 the-cpupower-tool
 tuned-profiles
 :::

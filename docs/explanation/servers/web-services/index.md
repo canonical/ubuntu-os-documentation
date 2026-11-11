@@ -7,7 +7,7 @@ Index
 :::{toctree}
 :titlesonly:
 
-about-squid-proxy-servers
-about-web-servers
 intro-to-web-services
+about-web-servers
+about-squid-proxy-servers
 :::

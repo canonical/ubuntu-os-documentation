@@ -7,6 +7,6 @@ Index
 :::{toctree}
 :titlesonly:
 
-pam-motd
 sudo-rs
+pam-motd
 :::

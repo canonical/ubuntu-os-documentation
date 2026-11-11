@@ -7,8 +7,8 @@ Index
 :::{toctree}
 :titlesonly:
 
-live-migration
-qemu-machine-types
-qemu-microvm
 vm-tools-in-the-ubuntu-space
+qemu-microvm
+qemu-machine-types
+live-migration
 :::

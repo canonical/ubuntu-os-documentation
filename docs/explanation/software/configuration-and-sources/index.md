@@ -7,7 +7,7 @@ Index
 :::{toctree}
 :titlesonly:
 
-changing-package-files
 config-managers
+changing-package-files
 third-party-repository-usage
 :::

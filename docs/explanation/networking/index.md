@@ -7,11 +7,11 @@ Index
 :::{toctree}
 :titlesonly:
 
-about-netplan
-configuring-networks
 intro-to-networking
 networking-key-concepts
+about-netplan
+configuring-networks
+time/index
 dhcp/index
 network-tools/index
-time/index
 :::
