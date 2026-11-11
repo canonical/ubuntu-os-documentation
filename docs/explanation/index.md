@@ -5,17 +5,17 @@
 :titlesonly:
 
 basics/index
-Cloud <clouds/index>
 Graphical interface <graphical-interface/index>
-High Availability <high-availability/index>
-Enterprise identity management <identity-management/index>
-networking/index
-performance/index
-Security <security/index>
-Servers <servers/index>
 Software <software/index>
-Storage <storage/index>
 system-management/index
+Storage <storage/index>
+networking/index
+Servers <servers/index>
 Virtualization and containers <virtualization/index>
+Security <security/index>
+performance/index
 windows-integration/index
+Enterprise identity management <identity-management/index>
+High Availability <high-availability/index>
+Cloud <clouds/index>
 :::
