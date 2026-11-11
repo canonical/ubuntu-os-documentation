@@ -19,6 +19,8 @@ Clouds are networks of remote servers providing services via the internet. They 
 
 Cloud-init is the industry standard tool for provisioning clouds and is supported by most cloud providers. Here we provide a high-level introduction to the tool.
 
+* {ref}`cloud-init`
+
 ## Cloud images
 
 Whichever cloud you use, you will need to use images compatible with that cloud. We call these **cloud images**.
@@ -36,6 +38,7 @@ For ease of reference, these links in the Public Cloud documentation will take y
 
 OpenStack is an open-source platform for building and managing private and public clouds.
 
+* {ref}`about-openstack`
 
 :::{toctree}
 :hidden:

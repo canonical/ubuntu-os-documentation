@@ -5,7 +5,7 @@
 :titlesonly:
 
 basics/index
-clouds/index
+Cloud <clouds/index>
 Graphical interface <graphical-interface/index>
 High Availability <high-availability/index>
 Enterprise identity management <identity-management/index>
