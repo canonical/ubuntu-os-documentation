@@ -10,7 +10,6 @@ Cryptography
 These pages explain the main cryptographic libraries you may encounter in Ubuntu.
 
 :::{toctree}
-:hidden:
 :titlesonly:
 
 intro-to-crypto-libraries
