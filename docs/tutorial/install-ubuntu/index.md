@@ -8,4 +8,5 @@ These tutorials walk you through installing Ubuntu on your computer or server.
 
 install-ubuntu-desktop
 install-ubuntu-server
+attach-your-ubuntu-pro-subscription
 :::

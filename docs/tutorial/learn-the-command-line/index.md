@@ -9,4 +9,5 @@ These tutorials teach you how to use the Linux command line, from the basics to 
 the-linux-command-line-for-beginners
 welcome-to-the-terminal
 cli-in-depth
+managing-software
 :::
