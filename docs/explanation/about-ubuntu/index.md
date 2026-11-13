@@ -2,7 +2,7 @@
 Index
 ```
 
-# The basics
+# About Ubuntu
 
 :::{toctree}
 :titlesonly:
