@@ -24,7 +24,7 @@ If you're new to networking, our explanatory {ref}`Networking key concepts <netw
 
 Ubuntu uses [Netplan](https://netplan.io/) to configure networks. Netplan is a high-level, distribution-agnostic tool that uses a [YAML configuration file](https://netplan.readthedocs.io/en/stable/netplan-yaml/) to define your network setup. Read {ref}`more about Netplan <about-netplan>`. 
 
-If you are a server administrator, check out our explanatory guide on {ref}`configuring networks" <configuring-networks>`.
+If you are a server administrator, check out our explanatory guide on {ref}`configuring networks <configuring-networks>`.
 
 ## Network tools and services
 
