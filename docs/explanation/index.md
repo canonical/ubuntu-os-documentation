@@ -4,7 +4,7 @@
 :::{toctree}
 :titlesonly:
 
-basics/index
+about-ubuntu/index
 Graphical interface <graphical-interface/index>
 Software <software/index>
 system-management/index
