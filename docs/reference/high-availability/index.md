@@ -7,5 +7,5 @@ Index
 :::{toctree}
 :titlesonly:
 
-migrate-from-crmsh-to-pcs
+migration-from-crmsh-to-pcs
 :::
