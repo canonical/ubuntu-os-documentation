@@ -2,7 +2,6 @@
 # How-to guides
 
 :::{toctree}
-:hidden:
 :titlesonly:
 
 Installation </how-to/installation/index>
