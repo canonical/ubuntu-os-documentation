@@ -8,6 +8,4 @@ Index
 :titlesonly:
 
 intro-to-high-availability
-pacemaker-resource-agents
-pacemaker-fence-agents
 :::

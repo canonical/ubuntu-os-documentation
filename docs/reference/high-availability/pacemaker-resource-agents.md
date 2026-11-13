@@ -5,7 +5,7 @@ myst:
 ---
 
 ```{tags}
-Explanation,
+Reference,
 Server,
 High Availability
 ```
