@@ -21,7 +21,6 @@ keyboard-navigation-shortcuts
 
 orca-structural-navigation-commands
 orca-preferences/index
-at-spi-dbus-xml-interfaces/index
 :::
 
 ## Development reference
@@ -31,5 +30,5 @@ Technical references for developers building or integrating assistive technologi
 :::{toctree}
 :maxdepth: 1
 
-
+at-spi-dbus-xml-interfaces/index
 :::
