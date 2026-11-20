@@ -9,6 +9,7 @@ Index,
 Virtualization
 ```
 
+(virtual-machines)=
 # Virtual machines
 
 Virtual machines (VMs) emulate complete computers, letting you run other operating systems on your Ubuntu host. These guides cover the available tools and how to use them.

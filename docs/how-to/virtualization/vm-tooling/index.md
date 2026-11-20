@@ -9,6 +9,7 @@ Index,
 Virtualization
 ```
 
+(vm-tooling)=
 # Virtual machine tooling
 
 Tools and technologies for creating, managing and securing virtual machines on Ubuntu.
