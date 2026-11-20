@@ -2,6 +2,7 @@
 Index
 ```
 
+(explanation-hardware)=
 # Hardware
 
 :::{toctree}

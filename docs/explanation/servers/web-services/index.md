@@ -2,6 +2,7 @@
 Index
 ```
 
+(explanation-web-services-index)=
 # Web services
 
 :::{toctree}

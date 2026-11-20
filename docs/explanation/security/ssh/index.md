@@ -2,6 +2,7 @@
 Index
 ```
 
+(explanation-openssh)=
 # OpenSSH
 
 :::{toctree}

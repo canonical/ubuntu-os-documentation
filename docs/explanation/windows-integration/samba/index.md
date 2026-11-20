@@ -2,6 +2,7 @@
 Index
 ```
 
+(explanation-samba)=
 # Samba
 
 :::{toctree}

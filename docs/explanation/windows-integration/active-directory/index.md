@@ -2,6 +2,7 @@
 Index
 ```
 
+(explanation-active-directory)=
 # Active Directory integration
 
 :::{toctree}

@@ -2,6 +2,7 @@
 Index
 ```
 
+(explanation-vpns)=
 # VPNs
 
 :::{toctree}

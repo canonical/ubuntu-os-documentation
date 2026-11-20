@@ -2,6 +2,7 @@
 Index
 ```
 
+(explanation-packages)=
 # Software packages
 
 :::{toctree}

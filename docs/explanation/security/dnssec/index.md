@@ -2,6 +2,7 @@
 Index
 ```
 
+(explanation-dnssec)=
 # DNSSEC
 
 :::{toctree}

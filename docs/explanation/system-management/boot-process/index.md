@@ -2,6 +2,7 @@
 Index
 ```
 
+(explanation-boot-process)=
 # The boot process
 
 :::{toctree}

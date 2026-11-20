@@ -2,6 +2,7 @@
 Index
 ```
 
+(explanation-configuration-and-sources)=
 # Configuring your software
 
 :::{toctree}

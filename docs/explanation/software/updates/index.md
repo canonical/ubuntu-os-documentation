@@ -2,6 +2,7 @@
 Index
 ```
 
+(explanation-software-updates)=
 # Software updates in Ubuntu
 
 :::{toctree}

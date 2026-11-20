@@ -2,6 +2,7 @@
 Index
 ```
 
+(explanation-certificates)=
 # Certificates
 
 :::{toctree}

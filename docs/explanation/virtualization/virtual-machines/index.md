@@ -2,6 +2,7 @@
 Index
 ```
 
+(explanation-virtual-machines)=
 # Virtual machines
 
 :::{toctree}
