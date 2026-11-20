@@ -1,6 +1,8 @@
 (explanation)=
 # Explanation
 
+These explanations provide a better understanding of how Ubuntu works and how it can be used and configured.
+
 :::{toctree}
 :titlesonly:
 :hidden:
