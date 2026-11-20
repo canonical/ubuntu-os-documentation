@@ -4,6 +4,8 @@ Index
 
 # Security on Ubuntu
 
+Learn about the security features of Ubuntu, including cryptography, certificates, disk encryption, SSH, DNSSEC and VPNs.
+
 :::{toctree}
 :titlesonly:
 

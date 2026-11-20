@@ -4,6 +4,8 @@ Index
 
 # Software in Ubuntu
 
+Learn how packages, software sources and updates work on Ubuntu.
+
 :::{toctree}
 :titlesonly:
 

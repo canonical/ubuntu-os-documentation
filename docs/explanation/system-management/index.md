@@ -4,6 +4,8 @@ Index
 
 # System management
 
+Learn how the boot process, system services, the Linux kernel and hardware support work.
+
 :::{toctree}
 :titlesonly:
 

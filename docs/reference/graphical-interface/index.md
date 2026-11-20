@@ -4,6 +4,8 @@ Index
 
 # The graphical interface on Ubuntu
 
+Review keyboard shortcuts, Orca screen reader commands and preferences, and desktop development resources.
+
 ## Controls
 
 :::{toctree}

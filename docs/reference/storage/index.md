@@ -4,6 +4,8 @@ Index
 
 # Storage
 
+Review advanced disk setup features and their requirements.
+
 :::{toctree}
 :titlesonly:
 

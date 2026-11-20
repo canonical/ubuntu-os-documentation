@@ -4,6 +4,8 @@ Index
 
 # Networking
 
+Learn the key networking concepts, and how Netplan, time synchronization, DHCP and DPDK work.
+
 :::{toctree}
 :titlesonly:
 

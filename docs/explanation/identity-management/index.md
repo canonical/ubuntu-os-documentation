@@ -4,6 +4,8 @@ Index
 
 # Enterprise identity management on Ubuntu
 
+Learn about the directory and authentication services.
+
 :::{toctree}
 :titlesonly:
 
