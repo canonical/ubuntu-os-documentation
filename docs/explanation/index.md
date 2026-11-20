@@ -25,21 +25,29 @@ Cloud <clouds/index>
 
 ## About Ubuntu
 
+Learn what Ubuntu is and why it might be different from other systems that you know.
+
 * {ref}`about-ubuntu-desktop`
 * {ref}`why-we-use-the-terminal-on-linux`
 
 ## Graphical interface
+
+Learn how the Ubuntu Desktop interface behaves.
 
 * {ref}`what-is-the-menu-key`
 * {ref}`accessibility-stack`
 
 ## Software
 
+Learn how packages, software sources and updates work on Ubuntu.
+
 * {ref}`explanation-packages`
 * {ref}`explanation-configuration-and-sources`
 * {ref}`explanation-software-updates`
 
 ## System management
+
+Learn how the boot process, system services, the Linux kernel and hardware support work.
 
 * {ref}`explanation-boot-process`
 * {ref}`explanation-system-services`
@@ -48,10 +56,14 @@ Cloud <clouds/index>
 
 ## Storage
 
+Learn how Ubuntu manages data storage, including logical volumes and multipathing.
+
 * {ref}`about-lvm`
 * {ref}`explanation-multipath`
 
 ## Networking
+
+Learn the key networking concepts, and how Netplan, time synchronization, DHCP and DPDK work.
 
 * {ref}`intro-to-networking`
 * {ref}`networking-key-concepts`
@@ -63,15 +75,21 @@ Cloud <clouds/index>
 
 ## Servers
 
+Learn about the web services that Ubuntu Server can host.
+
 * {ref}`explanation-web-services-index`
 
 ## Virtualization and containers
+
+Learn how virtualization works, and how virtual machines and containers differ.
 
 * {ref}`intro-to-virtualization`
 * {ref}`explanation-virtual-machines`
 * {ref}`explanation-containers`
 
 ## Security
+
+Learn about the security features of Ubuntu, including cryptography, certificates, disk encryption, SSH, DNSSEC and VPNs.
 
 * {ref}`intro-to-security`
 * {ref}`security-suggestions`
@@ -84,14 +102,20 @@ Cloud <clouds/index>
 
 ## Performance
 
+Learn how to tune your system for better latency, throughput or efficiency.
+
 * {ref}`optimization`
 
 ## Windows integration
+
+Learn how Ubuntu integrates with Active Directory and Samba in Windows environments.
 
 * {ref}`explanation-active-directory`
 * {ref}`explanation-samba`
 
 ## Enterprise identity management
+
+Learn about the directory and authentication services.
 
 * {ref}`intro-to-openldap`
 * {ref}`intro-to-kerberos`
@@ -99,9 +123,13 @@ Cloud <clouds/index>
 
 ## High availability
 
+Learn the concepts behind keeping services running with minimal downtime.
+
 * {ref}`intro-to-high-availability`
 
 ## Cloud
+
+Learn about `cloud-init`, Ubuntu cloud images and OpenStack.
 
 * {ref}`cloud-init`
 * {ref}`find-cloud-images`
