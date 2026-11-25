@@ -69,7 +69,7 @@ Accessibility features that help with various impairments are built into the Ubu
 
 ## Authentication
 
-The system administrator can configure how many users there are and how they log in.
+The system administrator can manage user accounts and configure how they log in.
 
 * {ref}`smart-card-authentication`
 * {ref}`smart-card-authentication-with-ssh`
@@ -105,7 +105,7 @@ Ubuntu has various options for managing data and storage: from logical volume ma
 
 ## Networking
 
-Network is configured using Netplan or graphical tools on Ubuntu. When your connection is up, you can access and share resources.
+Networking is configured using Netplan or graphical tools on Ubuntu.
 
 * {ref}`network-sharing`
 * {ref}`time`

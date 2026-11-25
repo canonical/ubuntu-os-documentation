@@ -52,7 +52,7 @@ Applications and other software for Ubuntu are available from official sources a
 
 ## System management
 
-Certain core components that manage the system are common to every Ubuntu installation.
+The Linux kernel, boot process, system services and hardware interfaces form the core of an Ubuntu system.
 
 * {ref}`explanation-boot-process`
 * {ref}`explanation-system-services`
@@ -68,7 +68,7 @@ Ubuntu has various options for managing data and storage: from logical volume ma
 
 ## Networking
 
-Network is configured using Netplan or graphical tools on Ubuntu. When your connection is up, you can access and share resources.
+Networking is configured using Netplan or graphical tools on Ubuntu.
 
 * {ref}`intro-to-networking`
 * {ref}`networking-key-concepts`
@@ -134,7 +134,7 @@ High Availability is a way to ensure minimal downtime if and when system failure
 
 ## Cloud
 
-Ubuntu runs on OpenStack and other cloud hosting services.
+Ubuntu runs on OpenStack and other cloud hosting platforms.
 
 * {ref}`cloud-init`
 * {ref}`find-cloud-images`
