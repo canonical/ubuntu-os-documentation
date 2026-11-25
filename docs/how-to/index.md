@@ -31,19 +31,25 @@ High availability </how-to/high-availability/index>
 
 ## Installation
 
-You can customize your Ubuntu installation, including the installation media, disk encryption or placing Ubuntu alongside an existing operating system. You can automate the Ubuntu installation or perform other advanced tasks.
+While the Ubuntu installation can be as simple as following the {ref}`guided tutorials <tutorial-install-ubuntu>`, many additional options are available.
 
-For a guided installation walkthrough, see the {ref}`installation tutorials <tutorial-install-ubuntu>`.
+Prepare for installation:
 
 * {ref}`create-a-bootable-usb-stick`
+
+Customize your installation:
+
 * {ref}`disk-encryption`
 * {ref}`dual-boot`
+
+Follow alternative installation paths:
+
 * {ref}`autoinstallation`
 * {ref}`advanced-installation`
 
 ## Graphical interface
 
-You can perform various day-to-day tasks in the Ubuntu Desktop interface. You can also install GPU drivers and troubleshoot common problems.
+The Ubuntu Desktop graphical interface is designed for day-to-day tasks as well as advanced features.
 
 * {ref}`record-the-screen`
 * {ref}`share-your-desktop-remotely`
@@ -55,7 +61,7 @@ You can perform various day-to-day tasks in the Ubuntu Desktop interface. You ca
 
 ## Accessibility
 
-You can enable accessibility features that help with visual, hearing and mobility impairments.
+Accessibility features that help with various impairments are built into the Ubuntu Desktop interface.
 
 * {ref}`visual-impairments`
 * {ref}`hearing-impairments`
@@ -63,7 +69,7 @@ You can enable accessibility features that help with visual, hearing and mobilit
 
 ## Authentication
 
-You can configure how you log into your Ubuntu system and authenticate your identity.
+The system administrator can configure how many users there are and how they log in.
 
 * {ref}`smart-card-authentication`
 * {ref}`smart-card-authentication-with-ssh`
@@ -72,7 +78,7 @@ You can configure how you log into your Ubuntu system and authenticate your iden
 
 ## Software
 
-You can install, configure and update software that comes from Ubuntu or third-party sources.
+Applications and other software for Ubuntu are available from official sources and third-party add-ons.
 
 * {ref}`packages`
 * {ref}`configuration-and-sources`
@@ -80,7 +86,7 @@ You can install, configure and update software that comes from Ubuntu or third-p
 
 ## System management
 
-You can manage the boot process, control processes and services, upgrade your system, and use everyday administration utilities.
+Certain core components that manage the system are common to every Ubuntu installation.
 
 * {ref}`boot-process`
 * {ref}`process-management`
@@ -90,7 +96,7 @@ You can manage the boot process, control processes and services, upgrade your sy
 
 ## Storage
 
-You can configure data storage on your local system, connect to remote storage and back up your data.
+Ubuntu has various options for managing data and storage: from logical volume management (LVM) to networked storage with iSCSI.
 
 * {ref}`manage-logical-volumes`
 * {ref}`iscsi-initiator-or-client`
@@ -99,7 +105,7 @@ You can configure data storage on your local system, connect to remote storage a
 
 ## Networking
 
-You can share files over a network, synchronize time, run a DHCP server and use additional network tools.
+Network is configured using Netplan or graphical tools on Ubuntu. When your connection is up, you can access and share resources.
 
 * {ref}`network-sharing`
 * {ref}`time`
@@ -108,14 +114,14 @@ You can share files over a network, synchronize time, run a DHCP server and use 
 
 ## Servers
 
-You can set up mail and web services on Ubuntu Server.
+Ubuntu Server is often used to host network services.
 
 * {ref}`mail-services`
 * {ref}`explanation-web-services`
 
 ## Virtualization
 
-You can run virtual machines and containers, and manage them with additional tooling.
+Virtualization lets you run multiple isolated systems on a single machine. Containers are a lightweight alternative to classic virtualization.
 
 * {ref}`virtual-machines`
 * {ref}`how-to-containers`
@@ -124,7 +130,7 @@ You can run virtual machines and containers, and manage them with additional too
 
 ## Security
 
-You can configure user accounts, firewalls, AppArmor, certificates, SSH, DNSSEC and VPNs to strengthen the security of your system.
+While a fresh Ubuntu installation is usually safe for immediate use, there are some additional steps you can take to introduce a layered approach to your system's security.
 
 * {ref}`user-management`
 * {ref}`firewalls`
@@ -137,14 +143,14 @@ You can configure user accounts, firewalls, AppArmor, certificates, SSH, DNSSEC 
 
 ## Performance
 
-You can monitor how your system is performing and debug its behavior.
+Getting the best performance from your system means understanding how it behaves, tuning it for your particular workload, and diagnosing issues when they arise.
 
 * {ref}`how-to-observability`
 * {ref}`how-to-debugging`
 
 ## Windows integration
 
-You can run Ubuntu on Hyper-V, join an Active Directory domain and share files and printers with Windows clients using Samba.
+Ubuntu can be integrated with Microsoft Windows environments.
 
 * {ref}`ubuntu-on-hyper-v`
 * {ref}`active-directory-integration`
@@ -152,7 +158,7 @@ You can run Ubuntu on Hyper-V, join an Active Directory domain and share files a
 
 ## Identity management
 
-You can centralize user accounts and authentication using OpenLDAP, Kerberos and SSSD.
+Enterprise environments often centralize user accounts and authentication.
 
 * {ref}`how-to-openldap`
 * {ref}`how-to-kerberos`
@@ -160,6 +166,6 @@ You can centralize user accounts and authentication using OpenLDAP, Kerberos and
 
 ## High availability
 
-You can mirror block devices between hosts by installing a Distributed Replicated Block Device (DRBD).
+High Availability is a way to ensure minimal downtime if and when system failures occur by using redundancy, failover and load balancing to keep services running.
 
 * {ref}`install-drbd`
