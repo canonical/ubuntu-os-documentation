@@ -17,13 +17,13 @@ High Availability <high-availability/index>
 
 ## Hardware
 
-Review the system requirements for running Ubuntu.
+Ubuntu manages your hardware and comes with certain hardware requirements.
 
 * {ref}`system-requirements`
 
 ## Storage
 
-Review advanced disk setup features and their requirements.
+Different storage management layers can be stacked on a disk.
 
 * {ref}`advanced-disk-setup-features`
 * {ref}`hardware-backed-disk-encryption-requirements`
@@ -32,30 +32,30 @@ Review advanced disk setup features and their requirements.
 
 ## Command line
 
-Review the command-line cheat sheet and the available terminal features.
+The terminal and the command line that runs inside it are the primary interfaces to manage Ubuntu Server.
 
 * {ref}`cli-cheatsheet`
 * {ref}`terminal-multiplexers`
 
 ## System utilities
 
-Review the details of sudo-rs and the message-of-the-day PAM modules.
+Text-based utilities that run on the command line provide various functionality to users and system administrators.
 
 * {ref}`sudo-rs`
 * {ref}`pam-motd`
 
 ## Graphical interface
 
-Review keyboard shortcuts, Orca screen reader commands and preferences, and desktop development resources.
+The GNOME desktop environment is the standard graphical interface on Ubuntu Desktop.
 
 * {ref}`keyboard-navigation-shortcuts`
 * {ref}`orca-structural-navigation-commands`
 * {ref}`orca-preferences`
 * {ref}`at-spi-dbus-xml-interfaces`
 
-## High availability
+## High Availability
 
-Review the Pacemaker resource and fence agents, as well as the command mappings between alternative solutions.
+The Ubuntu High Availability stack is based on Corosync and Pacemaker, with fence agents for node isolation and OCF resource agents for service control.
 
 * {ref}`pacemaker-resource-agents`
 * {ref}`pacemaker-fence-agents`

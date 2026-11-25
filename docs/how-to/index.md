@@ -164,7 +164,7 @@ Enterprise environments often centralize user accounts and authentication.
 * {ref}`how-to-kerberos`
 * {ref}`network-user-authentication-with-sssd`
 
-## High availability
+## High Availability
 
 High Availability is a way to ensure minimal downtime if and when system failures occur by using redundancy, failover and load balancing to keep services running.
 
