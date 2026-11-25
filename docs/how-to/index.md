@@ -119,7 +119,7 @@ Ubuntu Server is often used to host network services.
 * {ref}`mail-services`
 * {ref}`explanation-web-services`
 
-## Virtualization
+## Virtualization and containers
 
 Virtualization lets you run multiple isolated systems on a single machine. Containers are a lightweight alternative to classic virtualization.
 
@@ -156,7 +156,7 @@ Ubuntu can be integrated with Microsoft Windows environments.
 * {ref}`active-directory-integration`
 * {ref}`how-to-samba`
 
-## Identity management
+## Enterprise identity management
 
 Enterprise environments often centralize user accounts and authentication.
 

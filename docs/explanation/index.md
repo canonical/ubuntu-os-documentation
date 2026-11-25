@@ -8,15 +8,20 @@ These explanations provide a better understanding of how Ubuntu works and how it
 :hidden:
 
 about-ubuntu/index
+
 Graphical interface <graphical-interface/index>
+
 Software <software/index>
 system-management/index
+
 Storage <storage/index>
 networking/index
 Servers <servers/index>
 Virtualization and containers <virtualization/index>
+
 Security <security/index>
 performance/index
+
 windows-integration/index
 Enterprise identity management <identity-management/index>
 High Availability <high-availability/index>
@@ -32,14 +37,14 @@ Learn what Ubuntu is and why it might be different from other systems that you k
 
 ## Graphical interface
 
-Learn how the Ubuntu Desktop interface behaves.
+The Ubuntu Desktop graphical interface is designed for day-to-day tasks as well as advanced features.
 
 * {ref}`what-is-the-menu-key`
 * {ref}`accessibility-stack`
 
 ## Software
 
-Learn how packages, software sources and updates work on Ubuntu.
+Applications and other software for Ubuntu are available from official sources and third-party add-ons.
 
 * {ref}`explanation-packages`
 * {ref}`explanation-configuration-and-sources`
@@ -47,7 +52,7 @@ Learn how packages, software sources and updates work on Ubuntu.
 
 ## System management
 
-Learn how the boot process, system services, the Linux kernel and hardware support work.
+Certain core components that manage the system are common to every Ubuntu installation.
 
 * {ref}`explanation-boot-process`
 * {ref}`explanation-system-services`
@@ -56,14 +61,14 @@ Learn how the boot process, system services, the Linux kernel and hardware suppo
 
 ## Storage
 
-Learn how Ubuntu manages data storage, including logical volumes and multipathing.
+Ubuntu has various options for managing data and storage: from logical volume management (LVM) to networked storage with iSCSI.
 
 * {ref}`about-lvm`
 * {ref}`explanation-multipath`
 
 ## Networking
 
-Learn the key networking concepts, and how Netplan, time synchronization, DHCP and DPDK work.
+Network is configured using Netplan or graphical tools on Ubuntu. When your connection is up, you can access and share resources.
 
 * {ref}`intro-to-networking`
 * {ref}`networking-key-concepts`
@@ -75,13 +80,13 @@ Learn the key networking concepts, and how Netplan, time synchronization, DHCP a
 
 ## Servers
 
-Learn about the web services that Ubuntu Server can host.
+Ubuntu Server is often used to host network services.
 
 * {ref}`explanation-web-services-index`
 
 ## Virtualization and containers
 
-Learn how virtualization works, and how virtual machines and containers differ.
+Virtualization lets you run multiple isolated systems on a single machine. Containers are a lightweight alternative to classic virtualization.
 
 * {ref}`intro-to-virtualization`
 * {ref}`explanation-virtual-machines`
@@ -89,7 +94,7 @@ Learn how virtualization works, and how virtual machines and containers differ.
 
 ## Security
 
-Learn about the security features of Ubuntu, including cryptography, certificates, disk encryption, SSH, DNSSEC and VPNs.
+While a fresh Ubuntu installation is usually safe for immediate use, there are some additional steps you can take to introduce a layered approach to your system's security.
 
 * {ref}`intro-to-security`
 * {ref}`security-suggestions`
@@ -102,20 +107,20 @@ Learn about the security features of Ubuntu, including cryptography, certificate
 
 ## Performance
 
-Learn how to tune your system for better latency, throughput or efficiency.
+Getting the best performance from your system means understanding how it behaves, tuning it for your particular workload, and diagnosing issues when they arise.
 
 * {ref}`optimization`
 
 ## Windows integration
 
-Learn how Ubuntu integrates with Active Directory and Samba in Windows environments.
+Ubuntu can be integrated with Microsoft Windows environments.
 
 * {ref}`explanation-active-directory`
 * {ref}`explanation-samba`
 
 ## Enterprise identity management
 
-Learn about the directory and authentication services.
+Enterprise environments often centralize user accounts and authentication.
 
 * {ref}`intro-to-openldap`
 * {ref}`intro-to-kerberos`
@@ -123,13 +128,13 @@ Learn about the directory and authentication services.
 
 ## High availability
 
-Learn the concepts behind keeping services running with minimal downtime.
+High Availability is a way to ensure minimal downtime if and when system failures occur by using redundancy, failover and load balancing to keep services running.
 
 * {ref}`intro-to-high-availability`
 
 ## Cloud
 
-Learn about `cloud-init`, Ubuntu cloud images and OpenStack.
+Ubuntu runs on OpenStack and other cloud hosting services.
 
 * {ref}`cloud-init`
 * {ref}`find-cloud-images`
