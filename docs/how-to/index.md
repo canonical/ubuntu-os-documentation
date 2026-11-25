@@ -26,7 +26,7 @@ Performance </how-to/performance/index>
 
 Windows integration </how-to/windows-integration/index>
 Identity management </how-to/identity-management/index>
-High availability </how-to/high-availability/index>
+High Availability </how-to/high-availability/index>
 :::
 
 ## Installation
