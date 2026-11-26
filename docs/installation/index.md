@@ -9,6 +9,7 @@ Installation
 This section covers installing Ubuntu, from creating installation media to encrypting your disk.
 
 :::{toctree}
+:caption: Installation basics
 :titlesonly:
 
 create-a-bootable-usb-stick
@@ -23,6 +24,7 @@ system-requirements
 Protect the data on your disk by encrypting it during installation. This section includes hardware-backed and TPM-backed encryption.
 
 :::{toctree}
+:caption: Disk encryption
 :titlesonly:
 
 disk-encryption/index
@@ -33,6 +35,7 @@ disk-encryption/index
 Install Ubuntu alongside an existing operating system, such as Windows.
 
 :::{toctree}
+:caption: Dual boot
 :titlesonly:
 
 dual-boot/index
@@ -43,6 +46,7 @@ dual-boot/index
 Perform unattended, "hands-off" installations using the Ubuntu installer's autoinstall feature.
 
 :::{toctree}
+:caption: Autoinstallation
 :titlesonly:
 
 autoinstallation/index
@@ -53,6 +57,7 @@ autoinstallation/index
 Architecture-specific and more advanced installation methods, including netboot installs for amd64, arm64, ppc64el and s390x.
 
 :::{toctree}
+:caption: Advanced installation and options
 :titlesonly:
 
 advanced-installation/index
