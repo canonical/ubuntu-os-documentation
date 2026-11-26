@@ -6,6 +6,7 @@ from sphinx import addnodes
 
 def setup(app):
     app.connect("html-page-context", _wrap_toctree, priority=400)
+    return {"parallel_read_safe": True, "parallel_write_safe": True}
 
 
 def _wrap_toctree(app, pagename, templatename, context, doctree):
