@@ -34,6 +34,7 @@ vale==3.13.0.0
 sphinx-tags
 
 # Custom dependencies
+beautifulsoup4
 #GitPython
 #furo
 linkify-it-py
