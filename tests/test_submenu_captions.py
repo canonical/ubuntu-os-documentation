@@ -25,13 +25,13 @@ PAGES = {
     "html": (
         "index.html",
         "nested/index.html",
-        "nested/leaf.html",
+        "nested/child/deep.html",
         "unrelated.html",
     ),
     "dirhtml": (
         "index.html",
         "nested/index.html",
-        "nested/leaf/index.html",
+        "nested/child/deep/index.html",
         "unrelated/index.html",
     ),
 }
@@ -78,7 +78,35 @@ class SubmenuCaptionBuildTests(unittest.TestCase):
         )
         return output
 
-    def test_nested_caption_appears_once_in_owning_submenu_on_every_page(self):
+    def test_complete_caption_groups_are_static_and_ordered_on_every_page(self):
+        expected_groups = {
+            "Nested index": (
+                ["First group", "Shared caption", "Shared caption", "Hidden group"],
+                [
+                    ("caption", "First group"),
+                    ("link", "Nested leaf"),
+                    ("link", "Custom direct title"),
+                    ("caption", "Shared caption"),
+                    ("link", "Child index"),
+                    ("link", "Canonical"),
+                    ("link", "Uncaptioned leaf"),
+                    ("link", "Nested leaf"),
+                    ("caption", "Shared caption"),
+                    ("link", "After uncaptioned"),
+                    ("caption", "Hidden group"),
+                    ("link", "Hidden leaf"),
+                ],
+            ),
+            "Child index": (
+                ["Child caption"],
+                [("caption", "Child caption"), ("link", "Deep descendant")],
+            ),
+            "Sibling index": (
+                ["Sibling caption"],
+                [("caption", "Sibling caption"), ("link", "Sibling leaf")],
+            ),
+        }
+
         for builder, relative_paths in PAGES.items():
             output = self.build(builder)
             for relative_path in relative_paths:
@@ -86,23 +114,70 @@ class SubmenuCaptionBuildTests(unittest.TestCase):
                     soup = parse_page(output, relative_path)
                     sidebar = soup.select_one(".sidebar-tree")
                     self.assertIsNotNone(sidebar)
-                    captions = sidebar.find_all(
-                        "span", class_="caption-text", string="Nested caption"
+                    generated_captions = sidebar.select("li.toctree-caption")
+                    self.assertEqual(len(generated_captions), 6)
+                    self.assertEqual(
+                        len(
+                            sidebar.find_all(
+                                "span", class_="caption-text", string="Root control"
+                            )
+                        ),
+                        1,
                     )
-                    self.assertEqual(len(captions), 1)
-                    caption_item = captions[0].find_parent("li")
-                    self.assertIn("toctree-caption", caption_item.get("class", []))
-                    self.assertNotIn("current", caption_item.get("class", []))
-                    self.assertNotIn("current-page", caption_item.get("class", []))
-                    self.assertIsNone(caption_item.find("a"))
-                    self.assertIsNone(caption_item.find("ul"))
-                    self.assertIsNone(caption_item.find("input"))
-                    caption = caption_item.find("p", recursive=False)
-                    self.assertEqual(caption.get("role"), "heading")
-                    owning_item = caption_item.find_parent("ul").find_parent("li")
-                    owning_link = owning_item.find("a", recursive=False)
-                    self.assertEqual(owning_link.get_text(strip=True), "Nested index")
+                    self.assertFalse(
+                        sidebar.find_all(
+                            "span", class_="caption-text", string="Empty group"
+                        )
+                    )
 
+                    for owning_title, (captions, entries) in expected_groups.items():
+                        owning_link = next(
+                            link
+                            for link in sidebar.find_all("a")
+                            if link.get_text(strip=True) == owning_title
+                        )
+                        owning_item = owning_link.find_parent("li")
+                        submenu = owning_item.find("ul", recursive=False)
+                        self.assertIsNotNone(submenu)
+
+                        caption_items = [
+                            item
+                            for item in submenu.find_all("li", recursive=False)
+                            if "toctree-caption" in item.get("class", [])
+                        ]
+                        self.assertEqual(
+                            [item.get_text(strip=True) for item in caption_items],
+                            captions,
+                        )
+
+                        actual_entries = []
+                        for item in submenu.find_all("li", recursive=False):
+                            if "toctree-caption" in item.get("class", []):
+                                actual_entries.append(
+                                    ("caption", item.get_text(strip=True))
+                                )
+                                self.assertNotIn("current", item.get("class", []))
+                                self.assertNotIn(
+                                    "current-page", item.get("class", [])
+                                )
+                                self.assertIsNone(item.find("a"))
+                                self.assertIsNone(item.find("ul"))
+                                self.assertIsNone(item.find("input"))
+                                self.assertIsNone(item.find("label"))
+                                caption = item.find("p", recursive=False)
+                                self.assertEqual(caption.get("class"), ["caption"])
+                                self.assertEqual(caption.get("role"), "heading")
+                                self.assertEqual(
+                                    caption.find("span").get("class"),
+                                    ["caption-text"],
+                                )
+                            else:
+                                link = item.find("a", recursive=False)
+                                self.assertIsNotNone(link)
+                                actual_entries.append(
+                                    ("link", link.get_text(strip=True))
+                                )
+                        self.assertEqual(actual_entries, entries)
 
     def test_existing_navigation_and_article_output_match_native_baseline(self):
         for builder, relative_paths in PAGES.items():
@@ -144,6 +219,10 @@ class SubmenuCaptionBuildTests(unittest.TestCase):
                         native_items(actual_sidebar), native_items(baseline_sidebar)
                     )
                     self.assertEqual(controls(actual_sidebar), controls(baseline_sidebar))
+                    self.assertEqual(
+                        len(actual_sidebar.find_all("ul")),
+                        len(baseline_sidebar.find_all("ul")),
+                    )
                     self.assertEqual(
                         [
                             str(caption)

@@ -2,8 +2,9 @@
 
 ```{toctree}
 :caption: Root control
-:maxdepth: 2
+:maxdepth: 4
 
 nested/index
+sibling/index
 unrelated
 ```
