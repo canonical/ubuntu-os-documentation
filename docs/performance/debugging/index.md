@@ -21,12 +21,15 @@ These pages are for those interested in deeper debugging and analysis on an Ubun
 
 :::{toctree}
 :hidden:
+:titlesonly:
+:caption: How-to
 
 about-debuginfod
 debug-symbol-packages
 kernel-crash-dump
 ebpf
 :::
+
 
 ## Further reading
 

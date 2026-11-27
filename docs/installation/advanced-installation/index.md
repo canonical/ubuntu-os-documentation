@@ -49,6 +49,8 @@ This list of guides contains installation instructions for architecture-specific
 
 :::{toctree}
 :hidden:
+:titlesonly:
+:caption: How-to
 
 amd64 netboot install <how-to-netboot-the-server-installer-on-amd64>
 arm64 netboot install <netboot-the-server-installer-via-uefi-pxe-on-arm-aarch64-arm64-and-x86-64-amd64>

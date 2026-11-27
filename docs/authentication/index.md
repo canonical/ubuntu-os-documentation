@@ -13,7 +13,10 @@ Ubuntu provides various mechanisms for verifying user identity and controlling a
 Use a smart card as a hardware-backed credential for logging in, authenticating over SSH, or accessing snapped browsers.
 
 :::{toctree}
-:maxdepth: 1
+:hidden:
+:titlesonly:
 
 smart-cards/index
 :::
+
+* {ref}`smart-cards`

@@ -19,55 +19,64 @@ A Samba server can be deployed as a full Active Directory Domain Controller (Sam
 If you are new to Samba, start with our overview of what it is and what it can do.
 
 :::{toctree}
+:hidden:
 :titlesonly:
+:caption: How-to
+
+Set up a Samba AD Domain Controller <provision-samba-ad-controller>
+Join an Active Directory domain <member-server-in-an-ad-domain>
+Set up a file server <file-server>
+Set up a print server <print-server>
+Share access controls <share-access-controls>
+Create AppArmor profile <apparmor-profile>
+Mount CIFS shares permanently <mount-cifs-shares-permanently>
+NT4 domain controller <nt4-domain-controller-legacy>
+OpenLDAP backend <openldap-backend-legacy>
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: Explanation
 
 intro-to-samba
 :::
+
+* {ref}`intro-to-samba`
+
 
 ## With Active Directory
 
 Set up Samba as an Active Directory domain controller, or join an existing AD domain.
 
-:::{toctree}
-:titlesonly:
+* {ref}`Set up a Samba AD Domain Controller <provision-samba-ad-controller>`
+* {ref}`Join an Active Directory domain <member-server-in-an-ad-domain>`
 
-Set up a Samba AD Domain Controller <provision-samba-ad-controller>
-Join an Active Directory domain <member-server-in-an-ad-domain>
-:::
 
 ## Set up sharing services
 
 Samba can be configured as a file server or print server, to share files and printers with Windows clients.
 
-:::{toctree}
-:titlesonly:
+* {ref}`Set up a file server <samba-file-server>`
+* {ref}`Set up a print server <samba-print-server>`
 
-Set up a file server <file-server>
-Set up a print server <print-server>
-:::
 
 ## Access controls
 
 Control access to Samba shares, including share permissions, AppArmor profiles and mounting CIFS shares permanently.
 
-:::{toctree}
-:titlesonly:
+* {ref}`Share access controls <share-access-controls>`
+* {ref}`Create AppArmor profile <samba-apparmor-profile>`
+* {ref}`Mount CIFS shares permanently <mount-cifs-shares-permanently>`
 
-Share access controls <share-access-controls>
-Create AppArmor profile <apparmor-profile>
-Mount CIFS shares permanently <mount-cifs-shares-permanently>
-:::
 
 ## Legacy options
 
 These options are now deprecated, but still available. 
 
-:::{toctree}
-:titlesonly:
+* {ref}`NT4 domain controller <nt4-domain-controller-legacy>`
+* {ref}`OpenLDAP backend <openldap-backend-legacy>`
 
-NT4 domain controller <nt4-domain-controller-legacy>
-OpenLDAP backend <openldap-backend-legacy>
-:::
 
 ## See also
 

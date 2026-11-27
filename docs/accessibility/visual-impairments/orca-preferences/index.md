@@ -49,33 +49,42 @@ Orca preferences can be configured globally or on the application level. Applica
 The main Orca settings, and profile saving for switching between preferences.
 
 :::{toctree}
+:hidden:
 :titlesonly:
+:caption: Reference
 
 orca-preferences-general
 orca-preferences-profile
+orca-preferences-key-binding
+orca-preferences-voice
+orca-preferences-speech
+orca-preferences-key-echo
+orca-preferences-braille
+orca-preferences-text-attributes
+orca-preferences-table-navigation
+orca-preferences-spellcheck
+orca-preferences-chat
 :::
+
+* {doc}`orca-preferences-general`
+* {doc}`orca-preferences-profile`
+
 
 ## Key bindings
 
 Orca's keyboard shortcuts.
 
-:::{toctree}
-:titlesonly:
+* {doc}`orca-preferences-key-binding`
 
-orca-preferences-key-binding
-:::
 
 ## Voice and speech
 
 Configure the voice used by Orca, what gets spoken, and what gets spoken as you type.
  
-:::{toctree}
-:titlesonly:
+* {doc}`orca-preferences-voice`
+* {ref}`orca-speech-preferences`
+* {doc}`orca-preferences-key-echo`
 
-orca-preferences-voice
-orca-preferences-speech
-orca-preferences-key-echo
-:::
 
 See also {ref}`add-dictionary-entries`.
 
@@ -83,30 +92,21 @@ See also {ref}`add-dictionary-entries`.
 
 Configure Orca's braille display support.
  
-:::{toctree}
-:titlesonly:
+* {doc}`orca-preferences-braille`
 
-orca-preferences-braille
-:::
 
 ## Text and documents processing
 
 Control how Orca presents text attributes, navigates tables and reports spell-checking results.
 
-:::{toctree}
-:titlesonly:
-orca-preferences-text-attributes
-orca-preferences-table-navigation
-orca-preferences-spellcheck
-:::
+* {doc}`orca-preferences-text-attributes`
+* {doc}`orca-preferences-table-navigation`
+* {doc}`orca-preferences-spellcheck`
+
 
 
 ## Chat clients
 
 Configure how Orca behaves when providing access to instant messaging and internet relay chat clients. 
 
-:::{toctree}
-:titlesonly:
-
-orca-preferences-chat
-:::
+* {doc}`orca-preferences-chat`

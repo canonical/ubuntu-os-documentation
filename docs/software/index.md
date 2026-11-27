@@ -9,29 +9,39 @@ Software
 Ubuntu provides various tools for finding, installing, configuring, and updating software. Start with the tutorial for to learn the essentials.
 
 :::{toctree}
-:maxdepth: 1
+:hidden:
+:titlesonly:
+:caption: Tutorial
 
 Tutorial <managing-software>
-packages/index
 :::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: More
+
+packages/index
+configuration-and-sources/index
+updates/index
+:::
+
+## Software management
+
+* {ref}`Tutorial <managing-software>`
+* {ref}`packages`
+
 
 
 ## Configuration and sources
 
 Manage where your system gets software from, including repositories and package sources.
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`configuration-and-sources`
 
-configuration-and-sources/index
-:::
 
 ## Software and system updates
 
 Keep your system current with automatic updates, and learn about phased updates and snapshots.
 
-:::{toctree}
-:maxdepth: 1
-
-updates/index
-:::
+* {ref}`software-updates`

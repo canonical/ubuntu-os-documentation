@@ -40,6 +40,8 @@ To identify those aspects and to then apply static or dynamic tuning Ubuntu carr
 
 :::{toctree}
 :hidden:
+:titlesonly:
+:caption: Explanation
 
 Profile-Guided Optimization <profile-guided-optimization>
 hwloc <hardware-locality-hwloc>

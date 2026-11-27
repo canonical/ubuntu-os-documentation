@@ -20,10 +20,17 @@ Clouds are networks of remote servers providing services via the internet. They 
 Cloud-init is the industry standard tool for provisioning clouds and is supported by most cloud providers. Here we provide a high-level introduction to the tool.
 
 :::{toctree}
+:hidden:
 :titlesonly:
+:caption: Explanation
 
 About cloud-init <cloud-init>
+Cloud images <find-cloud-images>
+about-openstack
 :::
+
+* {ref}`About cloud-init <cloud-init>`
+
 
 ## Cloud images
 
@@ -38,19 +45,9 @@ For ease of reference, these links in the Public Cloud documentation will take y
 [Google Compute Engine (GCE)](https://documentation.ubuntu.com/gcp/google-how-to/gce/find-ubuntu-images/), and
 [Microsoft Azure](https://documentation.ubuntu.com/azure/azure-how-to/instances/find-ubuntu-images/).
 
-:::{toctree}
-:titlesonly:
-:hidden:
-
-Cloud images <find-cloud-images>
-:::
 
 ## OpenStack
 
 OpenStack is an open-source platform for building and managing private and public clouds.
 
-:::{toctree}
-:titlesonly:
-
-about-openstack
-:::
+* {ref}`about-openstack`

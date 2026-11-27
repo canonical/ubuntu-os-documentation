@@ -18,34 +18,46 @@ Virtual machines (VMs) emulate complete computers, letting you run other operati
 A look at the VM tools available in the Ubuntu ecosystem.
 
 :::{toctree}
+:hidden:
 :titlesonly:
-
-vm-tools-in-the-ubuntu-space
-:::
-
-### VMs in Ubuntu
-
-Create and run VMs using Multipass, UVtool, LXD and QEMU.
-
-:::{toctree}
-:titlesonly:
+:caption: How-to
 
 multipass
 cloud-image-vms-with-uvtool
 lxd
 qemu
+enable-nested-virtualization
 :::
 
-## Using VMS
-
-Common tasks when working with VMs, including nested virtualization, microVMs, machine types and live migration.
-
 :::{toctree}
+:hidden:
 :titlesonly:
+:caption: Explanation
 
-enable-nested-virtualization
+vm-tools-in-the-ubuntu-space
 qemu-microvm
 qemu-machine-types
 live-migration
 :::
 
+* {ref}`vm-tools-in-the-ubuntu-space`
+
+
+### VMs in Ubuntu
+
+Create and run VMs using Multipass, UVtool, LXD and QEMU.
+
+* {ref}`multipass`
+* {ref}`cloud-image-vms-with-uvtool`
+* {ref}`lxd`
+* {ref}`qemu`
+
+
+## Using VMS
+
+Common tasks when working with VMs, including nested virtualization, microVMs, machine types and live migration.
+
+* {ref}`enable-nested-virtualization`
+* {ref}`qemu-microvm`
+* {ref}`qemu-machine-types`
+* {ref}`live-migration`

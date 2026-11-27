@@ -19,21 +19,9 @@ Kerberos is a network authentication protocol that can be used to authenticate u
 If you are new to Kerberos, start with our overview of how it works and the terms you'll encounter.
 
 :::{toctree}
+:hidden:
 :titlesonly:
-
-intro-to-kerberos
-:::
-
-## Set up Kerberos
-
-This section assumes you have some familiarity with the terms and concepts used in Kerberos.
-
-You will need a properly configured DNS server set up before you begin. See the {ref}`install-dns` page for instructions on how to set this up.
-
-We recommend following this set of how-to guides in the order presented for best results.
-
-:::{toctree}
-:titlesonly:
+:caption: How-to
 
 Install a Kerberos server <install-a-kerberos-server>
 Configure service principals <configure-service-principals>
@@ -43,3 +31,28 @@ Basic workstation authentication <basic-workstation-authentication>
 Kerberos with OpenLDAP backend <kerberos-with-openldap-backend>
 :::
 
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: Explanation
+
+intro-to-kerberos
+:::
+
+* {ref}`intro-to-kerberos`
+
+
+## Set up Kerberos
+
+This section assumes you have some familiarity with the terms and concepts used in Kerberos.
+
+You will need a properly configured DNS server set up before you begin. See the {ref}`install-dns` page for instructions on how to set this up.
+
+We recommend following this set of how-to guides in the order presented for best results.
+
+* {ref}`Install a Kerberos server <install-a-kerberos-server>`
+* {ref}`Configure service principals <configure-service-principals>`
+* {ref}`Kerberos encryption types <kerberos-encryption-types>`
+* {ref}`Set up secondary KDC <set-up-secondary-kdc>`
+* {ref}`Basic workstation authentication <basic-workstation-authentication>`
+* {ref}`Kerberos with OpenLDAP backend <kerberos-with-openldap-backend>`

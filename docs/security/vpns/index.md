@@ -18,10 +18,25 @@ VPNs are commonly used to provide encrypted, secure access to a network. Two of 
 
 
 :::{toctree}
-:titlesonly:
 :hidden:
+:titlesonly:
+:caption: How-to
+
+install-openvpn
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: Explanation
 
 openvpn-client-implementations
-install-openvpn
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: More
+
 wireguard-vpn/index
 :::

@@ -13,17 +13,18 @@ Ubuntu Server is often used to host network services.
 Set up a mail server to send and deliver email, using tools such as Postfix, Exim4, and Dovecot.
 
 :::{toctree}
-:maxdepth: 1
+:hidden:
+:titlesonly:
 
 mail-services/index
+web-services/index
 :::
+
+* {ref}`mail-services`
+
 
 ## Web services
 
 Serve web content and set up proxy servers using popular software such as Apache, nginx and Squid.
 
-:::{toctree}
-:maxdepth: 1
-
-web-services/index
-:::
+* {ref}`explanation-web-services`

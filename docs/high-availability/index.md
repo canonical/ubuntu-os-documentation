@@ -20,22 +20,42 @@ High Availability is a way to ensure minimal downtime if and when system failure
 If you are new to High Availability, start with our introduction for an overview of the important terminology and concepts.
 
 :::{toctree}
+:hidden:
 :titlesonly:
+:caption: How-to
+
+Install a Distributed Replicated Block Device (DRBD) <install-drbd>
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: Reference
+
+Migrate from crmsh to pcs <migrate-from-crmsh-to-pcs>
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: Explanation
 
 Introduction to High Availability <intro-to-high-availability>
+Pacemaker resource agents <pacemaker-resource-agents>
+Pacemaker fence agents <pacemaker-fence-agents>
 :::
+
+* {ref}`Introduction to High Availability <intro-to-high-availability>`
+
 
 
 ## Key concepts
 
 Pacemaker manages clustered services using agents. Learn more about the different agents and what they do.
 
-:::{toctree}
-:titlesonly:
+* {ref}`Pacemaker resource agents <pacemaker-resource-agents>`
+* {ref}`Pacemaker fence agents <pacemaker-fence-agents>`
 
-Pacemaker resource agents <pacemaker-resource-agents>
-Pacemaker fence agents <pacemaker-fence-agents>
-:::
 
 
 ## `crmsh` migration
@@ -44,18 +64,11 @@ In Ubuntu 23.04 (Lunar) and onward, `pcs` became the recommended and supported t
 
 To migrate from `crmsh` to `pcs`, refer to our reference table of {ref}`corresponding commands <migrate-from-crmsh-to-pcs>`.
 
-:::{toctree}
-:titlesonly:
+* {ref}`Migrate from crmsh to pcs <migrate-from-crmsh-to-pcs>`
 
-Migrate from crmsh to pcs <migrate-from-crmsh-to-pcs>
-:::
 
 ## DRBD
 
 Distributed Replicated Block Device (DRBD) mirrors block devices between multiple hosts. This guide shows how to install and configure a DRBD.
 
-:::{toctree}
-:titlesonly:
-
-Install a Distributed Replicated Block Device (DRBD) <install-drbd>
-:::
+* {ref}`Install a Distributed Replicated Block Device (DRBD) <install-drbd>`

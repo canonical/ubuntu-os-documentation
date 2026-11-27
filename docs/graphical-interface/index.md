@@ -9,11 +9,10 @@ Desktop
 These guides accompany you through the complete Ubuntu Desktop operations life cycle.
 
 :::{toctree}
+:hidden:
 :titlesonly:
+:caption: How-to
 
-about-ubuntu-desktop
-keyboard-navigation-shortcuts
-what-is-the-menu-key
 record-the-screen
 share-your-desktop-remotely
 access-a-remote-desktop
@@ -21,22 +20,53 @@ start-an-application-at-login
 change-the-default-terminal
 :::
 
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: Reference
+
+keyboard-navigation-shortcuts
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: Explanation
+
+about-ubuntu-desktop
+what-is-the-menu-key
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: More
+
+gpu-drivers/index
+troubleshoot/index
+:::
+
+## General
+
+* {ref}`about-ubuntu-desktop`
+* {ref}`keyboard-navigation-shortcuts`
+* {ref}`what-is-the-menu-key`
+* {ref}`record-the-screen`
+* {ref}`share-your-desktop-remotely`
+* {ref}`access-a-remote-desktop`
+* {ref}`start-an-application-at-login`
+* {ref}`change-the-default-terminal`
+
+
 ## GPU drivers
 
 Install and manage graphics drivers, including proprietary NVIDIA drivers.
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`gpu-drivers`
 
-gpu-drivers/index
-:::
 
 ## Troubleshooting
 
 Diagnose and fix common problems with Ubuntu Desktop.
 
-:::{toctree}
-:maxdepth: 1
-
-troubleshoot/index
-:::
+* {doc}`troubleshoot/index`

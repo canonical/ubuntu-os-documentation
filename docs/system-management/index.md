@@ -13,48 +13,52 @@ System management covers the day-to-day administration of your Ubuntu system, fr
 Understand how Ubuntu starts up, including the GRUB2 bootloader and its configuration.
 
 :::{toctree}
-:maxdepth: 1
+:hidden:
+:titlesonly:
+:caption: Explanation
+
+what-is-the-linux-kernel
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: More
 
 boot-process/index
+system-services/index
+releases-and-support/index
+system-utilities/index
+hardware/index
 :::
+
+* {ref}`boot-process`
+
 
 ## System services
 
 Manage background services with systemd, including controlling units and reading system logs.
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`system-services`
 
-system-services/index
-:::
 
 ## Releases and support
 
 Upgrade between Ubuntu releases and understand the LTS and interim release cycles.
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`releases-and-support`
 
-releases-and-support/index
-:::
 
 ## System utilities
 
 Everyday administration utilities, such as sudo-rs, the message-of-the-day system and language support.
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`system-utilities`
 
-system-utilities/index
-:::
 
 ## Hardware
 
 Learn about the Linux kernel and the hardware stack that supports your system.
 
-:::{toctree}
-:maxdepth: 1
-
-what-is-the-linux-kernel
-hardware/index
-:::
+* {ref}`what-is-the-linux-kernel`
+* {ref}`hardware`

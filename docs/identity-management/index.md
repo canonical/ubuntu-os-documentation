@@ -13,27 +13,26 @@ Enterprise environments often centralize user accounts and authentication. This 
 OpenLDAP is an open-source directory service for storing and managing user, group, and resource information.
 
 :::{toctree}
-:maxdepth: 1
+:hidden:
+:titlesonly:
 
 openldap/index
+kerberos/index
+sssd/index
 :::
+
+* {ref}`how-to-openldap`
+
 
 ## Kerberos
 
 Kerberos is a network authentication protocol that uses tickets to authenticate users and services securely across a network.
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`how-to-kerberos`
 
-kerberos/index
-:::
 
 ## Network user authentication
 
 SSSD connects remote identity providers such as Active Directory, LDAP and Kerberos.
 
-:::{toctree}
-:maxdepth: 1
-
-sssd/index
-:::
+* {ref}`network-user-authentication-with-sssd`

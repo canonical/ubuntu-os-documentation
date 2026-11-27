@@ -19,29 +19,28 @@ Getting the best performance from your system means understanding how it behaves
 Monitor your infrastructure and collect metrics on how your system is performing.
 
 :::{toctree}
-:maxdepth: 1
+:hidden:
+:titlesonly:
 
 observability/index
+optimization/index
+debugging/index
 :::
+
+* {ref}`how-to-observability`
+
 
 
 ## Optimization
 
 Tune your system and workloads for better latency, throughput or efficiency.
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`optimization`
 
-optimization/index
-:::
 
 
 ## Debugging
 
 Tools and techniques for deeper analysis and debugging of system behavior.
 
-:::{toctree}
-:maxdepth: 1
-
-debugging/index
-:::
+* {ref}`how-to-debugging`

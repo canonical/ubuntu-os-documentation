@@ -20,23 +20,23 @@ You can configure your graphics card (GPU), install drivers and monitor your GPU
 Install the proprietary NVIDIA GPU driver:
 
 :::{toctree}
+:hidden:
 :titlesonly:
+:caption: How-to
 
 install-nvidia-drivers
+build-your-own-nvidia-modules-using-the-dkms-package
+troubleshoot-nvidia
 :::
+
+* {ref}`install-nvidia-drivers`
+
 
 Install the DKMS packages if standards drivers are unavailable:
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`build-your-own-nvidia-modules-using-the-dkms-package`
 
-build-your-own-nvidia-modules-using-the-dkms-package
-:::
 
 Monitor your GPU and troubleshoot common issues:
 
-:::{toctree}
-:maxdepth: 1
-
-troubleshoot-nvidia
-:::
+* {ref}`troubleshoot-your-nvidia-gpu-and-drivers`

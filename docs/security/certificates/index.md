@@ -12,10 +12,18 @@ Cryptography
 * {ref}`Obtain TLS certificates <obtain-tls-certificates>` covers both Let's Encrypt (for internet-facing servers) and running your own Certificate Authority (CA) for internal networks
 
 :::{toctree}
-:titlesonly:
 :hidden:
+:titlesonly:
+:caption: How-to
 
-about-certificates
 install-a-root-ca-certificate-in-the-trust-store
 obtain-tls-certificates
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: Explanation
+
+about-certificates
 :::

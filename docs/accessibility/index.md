@@ -14,41 +14,48 @@ Ubuntu aims at making the operating system, and its derivatives, usable by as ma
 Tools and settings for visual accessibility, including the Orca screen reader, screen magnification, larger text and contrast adjustments.
 
 :::{toctree}
-:maxdepth: 1
+:hidden:
+:titlesonly:
+:caption: Explanation
+
+accessibility-stack
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: More
 
 visual-impairments/index
+hearing-impairments/index
+mobility-impairments/index
+dbus/index
 :::
+
+* {ref}`visual-impairments`
+
 
 ## Hearing accessibility
 
 Settings that provide visual alternatives to audio cues.
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`hearing-impairments`
 
-hearing-impairments/index
-:::
 
 ## Mobility accessibility
 
 Options to adapt the mouse, touchpad, and keyboard.
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`mobility-impairments`
 
-mobility-impairments/index
-:::
 
 ## Development reference
 
 Technical references for developers building or integrating assistive technologies, including the Ubuntu accessibility stack and the AT-SPI D-Bus interfaces.
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`accessibility-stack`
+* {ref}`at-spi-dbus-xml-interfaces`
 
-accessibility-stack
-dbus/index
-:::
 
 ## Additional resources
 

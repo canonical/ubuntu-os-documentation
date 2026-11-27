@@ -19,16 +19,37 @@ While a fresh Ubuntu installation is usually safe for immediate use, there are s
 ## General configuration
 
 :::{toctree}
-:titlesonly:
 :hidden:
+:titlesonly:
+:caption: How-to
 
-intro-to-security
-security-suggestions
 user-management
 firewalls
 apparmor
 console-security
 :::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: Explanation
+
+intro-to-security
+security-suggestions
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: More
+
+cryptography/index
+certificates/index
+ssh/index
+dnssec/index
+vpns/index
+:::
+
 
 * {ref}`Introduction to security <introduction-to-security>` for a high-level overview of security in Ubuntu
 * {ref}`security-suggestions` provides general recommendations for any Ubuntu system, from straightforward setups to more advanced and complex systems
@@ -40,11 +61,8 @@ console-security
 
 ## Cryptography
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`cryptography`
 
-cryptography/index
-:::
 
 * {ref}`Our cryptography section <explanation-cryptography>` explains in detail about the different cryptographic libraries and configurations you might encounter.
 
@@ -53,20 +71,14 @@ cryptography/index
 
 Digital certificates establish trust and enable encrypted connections. Learn how to obtain, install and manage TLS certificates.
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`certificates`
 
-certificates/index
-:::
 
 
 ## Secure Shell
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`openssh`
 
-ssh/index
-:::
 
 The Secure Shell (SSH) cryptographic protocol that provides secure channels on an unsecured network. In Ubuntu, OpenSSH is the most commonly used implementation of SSH. It provides a suite of utilities for encrypting data transfers and can also be used for remote login and authentication.
 
@@ -74,21 +86,11 @@ The Secure Shell (SSH) cryptographic protocol that provides secure channels on a
 
 The DNS Security Extensions (DNSSEC) add authentication to DNS, protecting against forged or tampered responses.
 
-:::{toctree}
-:maxdepth: 1
+* {ref}`dnssec`
 
-dnssec/index
-:::
 
 ## Virtual Private Network (VPN)
 
 Virtual Private Networks (VPNs) provide encrypted, secure access to a network. Ubuntu supports popular options such as OpenVPN and WireGuard.
 
-:::{toctree}
-:maxdepth: 1
-
-vpns/index
-:::
-
-
-
+* {ref}`vpns`

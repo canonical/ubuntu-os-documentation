@@ -27,6 +27,7 @@ and configure these database servers.
 :::{toctree}
 :hidden:
 :titlesonly:
+:caption: How-to
 
 install-mysql
 install-postgresql

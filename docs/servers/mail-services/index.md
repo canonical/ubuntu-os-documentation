@@ -39,19 +39,17 @@ On Ubuntu, [Postfix](https://www.postfix.org/) is the default supported MTA. It 
   
 :::{toctree}
 :hidden:
+:titlesonly:
+:caption: How-to
 
 Install Postfix <install-postfix>
 Install Exim4 <install-exim4>
+Install Dovecot <install-dovecot>
 :::
+
     
 ## Mail Delivery Agent
 
 [Dovecot](https://dovecot.org/) is an MDA written with security primarily in mind. It supports the [mbox](https://en.wikipedia.org/wiki/Mbox) and [Maildir](https://en.wikipedia.org/wiki/Maildir) mailbox formats. 
   
 * {ref}`Install Dovecot <install-dovecot>` explains how to set up Dovecot as an IMAP or POP3 server
-
-:::{toctree}
-:hidden:
-
-Install Dovecot <install-dovecot>
-:::

@@ -20,26 +20,34 @@ The System Security Services Daemon (SSSD) is a set of daemons that handle authe
 Understand what SSSD is, what it does, and how it works.
 
 :::{toctree}
+:hidden:
 :titlesonly:
-
-intro-to-sssd
-:::
-
-These guides will show you how to set up network user authentication with SSSD with...
-
-:::{toctree}
-:titlesonly:
+:caption: How-to
 
 SSSD with Active Directory <with-active-directory>
 SSSD with LDAP <with-ldap>
 SSSD with LDAP and Kerberos <with-ldap-and-kerberos>
-:::
-
-If you run into difficulties, refer to our troubleshooting guide.
-
-:::{toctree}
-:titlesonly:
-
 Troubleshooting SSSD <troubleshooting>
 :::
 
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: Explanation
+
+intro-to-sssd
+:::
+
+* {ref}`intro-to-sssd`
+
+
+These guides will show you how to set up network user authentication with SSSD with...
+
+* {ref}`SSSD with Active Directory <sssd-with-active-directory>`
+* {ref}`SSSD with LDAP <sssd-with-ldap>`
+* {ref}`SSSD with LDAP and Kerberos <sssd-with-ldap-and-kerberos>`
+
+
+If you run into difficulties, refer to our troubleshooting guide.
+
+* {ref}`Troubleshooting SSSD <troubleshooting-sssd>`
