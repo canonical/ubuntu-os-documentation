@@ -6,12 +6,14 @@ Installation
 (autoinstallation)=
 # Automatic Ubuntu installation
 
+<!--
 Placeholder for Subiquity docs
 :::{toctree}
 :hidden:
 :titlesonly:
 
 :::
+-->
 
 ## Automatic install
 
