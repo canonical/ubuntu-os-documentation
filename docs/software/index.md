@@ -13,7 +13,7 @@ Ubuntu provides various tools for finding, installing, configuring, and updating
 :titlesonly:
 :caption: Tutorial
 
-Tutorial <managing-software>
+managing-software
 :::
 
 :::{toctree}
@@ -28,7 +28,7 @@ updates/index
 
 ## Software management
 
-* {ref}`Tutorial <managing-software>`
+* {ref}`managing-software`
 * {ref}`packages`
 
 
