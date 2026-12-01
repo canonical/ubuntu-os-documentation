@@ -168,6 +168,12 @@ a.headerlink {
     border-left: 2px solid var(--color-brand-primary);
 }
 
+/** Keep nested toctree captions aligned with navigation items **/
+
+.sidebar-tree .toctree-caption .caption {
+    margin: 0;
+}
+
 /** Some tweaks for Sphinx tabs **/
 
 [role="tablist"] {
