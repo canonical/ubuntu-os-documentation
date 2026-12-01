@@ -87,6 +87,10 @@ def _insert_captions(app, pagename, navigation, includehidden):
         offset = 0
         for node, entries in groups:
             if node["caption"] and entries:
+                group_end = items[offset + len(entries) - 1]
+                group_end["class"] = group_end.get("class", []) + [
+                    "submenu-caption-group-end"
+                ]
                 caption_item = soup.new_tag("li", attrs={"class": "toctree-caption"})
                 caption = soup.new_tag(
                     "p", attrs={"class": "caption", "role": "heading"}
