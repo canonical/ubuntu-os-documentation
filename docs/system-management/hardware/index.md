@@ -14,6 +14,7 @@ Learn about the hardware stack that Ubuntu runs on.
 :caption: Explanation
 
 hardware-stack
+what-is-the-linux-kernel
 :::
 
 * {ref}`hardware-stack`

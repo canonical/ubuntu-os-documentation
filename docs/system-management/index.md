@@ -15,15 +15,6 @@ Understand how Ubuntu starts up, including the GRUB2 bootloader and its configur
 :::{toctree}
 :hidden:
 :titlesonly:
-:caption: Explanation
-
-what-is-the-linux-kernel
-:::
-
-:::{toctree}
-:hidden:
-:titlesonly:
-:caption: More
 
 boot-process/index
 system-services/index
