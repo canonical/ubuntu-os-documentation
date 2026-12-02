@@ -12,7 +12,6 @@ Ubuntu provides various tools for finding, installing, configuring, and updating
 :hidden:
 :titlesonly:
 
-introduction/index
 packages/index
 configuration-and-sources/index
 updates/index

@@ -11,6 +11,14 @@ Ubuntu software is distributed as snap and deb packages. These guides cover the 
 :::{toctree}
 :hidden:
 :titlesonly:
+:caption: Tutorial
+
+managing-software
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
 :caption: How-to
 
 package-management
