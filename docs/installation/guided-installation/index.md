@@ -1,0 +1,28 @@
+(guided-installation)=
+# Guided installation
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: Tutorial
+
+install-ubuntu-desktop
+install-ubuntu-server
+attach-your-ubuntu-pro-subscription
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: How-to
+
+create-a-bootable-usb-stick
+:::
+
+:::{toctree}
+:hidden:
+:titlesonly:
+:caption: Reference
+
+system-requirements
+:::

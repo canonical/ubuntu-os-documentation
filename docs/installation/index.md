@@ -11,34 +11,8 @@ This section covers installing Ubuntu, from creating installation media to encry
 :::{toctree}
 :hidden:
 :titlesonly:
-:caption: Tutorial
 
-install-ubuntu-desktop
-install-ubuntu-server
-attach-your-ubuntu-pro-subscription
-:::
-
-:::{toctree}
-:hidden:
-:titlesonly:
-:caption: How-to
-
-create-a-bootable-usb-stick
-:::
-
-:::{toctree}
-:hidden:
-:titlesonly:
-:caption: Reference
-
-system-requirements
-:::
-
-:::{toctree}
-:hidden:
-:titlesonly:
-:caption: More
-
+guided-installation/index
 disk-encryption/index
 dual-boot/index
 autoinstallation/index
