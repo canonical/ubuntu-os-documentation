@@ -11,24 +11,8 @@ Virtualization lets you run multiple isolated systems on a single machine. This 
 :::{toctree}
 :hidden:
 :titlesonly:
-:caption: How-to
 
-vGPU with QEMU/KVM <gpu-virtualization-with-qemu-kvm>
-:::
-
-:::{toctree}
-:hidden:
-:titlesonly:
-:caption: Explanation
-
-intro-to-virtualization
-:::
-
-:::{toctree}
-:hidden:
-:titlesonly:
-:caption: More
-
+introduction/index
 virtual-machines/index
 containers/index
 vm-tooling/index

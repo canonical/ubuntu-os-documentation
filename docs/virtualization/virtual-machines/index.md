@@ -27,6 +27,7 @@ cloud-image-vms-with-uvtool
 lxd
 qemu
 enable-nested-virtualization
+vGPU with QEMU/KVM <gpu-virtualization-with-qemu-kvm>
 :::
 
 :::{toctree}
