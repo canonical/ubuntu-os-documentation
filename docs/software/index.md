@@ -11,16 +11,8 @@ Ubuntu provides various tools for finding, installing, configuring, and updating
 :::{toctree}
 :hidden:
 :titlesonly:
-:caption: Tutorial
 
-managing-software
-:::
-
-:::{toctree}
-:hidden:
-:titlesonly:
-:caption: More
-
+introduction/index
 packages/index
 configuration-and-sources/index
 updates/index
