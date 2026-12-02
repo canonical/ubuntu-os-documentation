@@ -168,33 +168,6 @@ a.headerlink {
     border-left: 2px solid var(--color-brand-primary);
 }
 
-/** Style injected nested toctree captions and separate their groups **/
-
-.sidebar-tree .toctree-caption .caption {
-    color: color-mix(
-        in srgb,
-        var(--color-sidebar-caption-text) 85%,
-        var(--color-sidebar-background)
-    );
-    margin: 0;
-}
-
-.sidebar-tree li.toctree-caption:not(:first-child) {
-    margin-top: var(--sidebar-item-spacing-vertical);
-}
-
-.sidebar-tree li.submenu-caption-group-end::after {
-    background-color: var(--color-background-border);
-    bottom: 0;
-    content: "";
-    height: 1px;
-    left: var(--sidebar-item-spacing-horizontal);
-    pointer-events: none;
-    position: absolute;
-    right: var(--sidebar-item-spacing-horizontal);
-    z-index: 1;
-}
-
 /** Some tweaks for Sphinx tabs **/
 
 [role="tablist"] {

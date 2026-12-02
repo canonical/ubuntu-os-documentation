@@ -1,1 +1,0 @@
-# Uncaptioned leaf

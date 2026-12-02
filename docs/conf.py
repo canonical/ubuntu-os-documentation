@@ -1,10 +1,7 @@
 import datetime
 import os
-import sys
 import textwrap
 import yaml
-
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "_ext"))
 
 """
 Configuration for the Sphinx documentation builder.
@@ -342,7 +339,7 @@ extensions = [
     "sphinx_sitemap",
 # Custom extensions in this project
 # ---------------------------------
-    "submenu_captions",
+    "sphinx_subdivided_toctree",
     "myst_parser",
     "sphinx_tags",
     "sphinx.ext.extlinks",
