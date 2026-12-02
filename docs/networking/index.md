@@ -14,22 +14,12 @@ Networking
 
 If you are new to networking, start with our {ref}`intro-to-networking` and `networking-key-concepts` to understand the key terms and concepts.
 
-:::{toctree}
-:hidden:
-:titlesonly:
-:caption: Explanation
-
-intro-to-networking
-networking-key-concepts
-about-netplan
-configuring-networks
-:::
 
 :::{toctree}
 :hidden:
 :titlesonly:
-:caption: More
 
+introduction/index
 sharing/index
 time/index
 dhcp/index
