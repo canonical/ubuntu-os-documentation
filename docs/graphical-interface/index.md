@@ -33,7 +33,6 @@ keyboard-navigation-shortcuts
 :titlesonly:
 :caption: Explanation
 
-about-ubuntu-desktop
 what-is-the-menu-key
 :::
 
@@ -42,6 +41,7 @@ what-is-the-menu-key
 :titlesonly:
 :caption: More
 
+introduction/index
 gpu-drivers/index
 troubleshoot/index
 :::
