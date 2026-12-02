@@ -11,37 +11,12 @@ These guides accompany you through the complete Ubuntu Desktop operations life c
 :::{toctree}
 :hidden:
 :titlesonly:
-:caption: How-to
-
-record-the-screen
-share-your-desktop-remotely
-access-a-remote-desktop
-start-an-application-at-login
-change-the-default-terminal
-:::
-
-:::{toctree}
-:hidden:
-:titlesonly:
-:caption: Reference
-
-keyboard-navigation-shortcuts
-:::
-
-:::{toctree}
-:hidden:
-:titlesonly:
-:caption: Explanation
-
-what-is-the-menu-key
-:::
-
-:::{toctree}
-:hidden:
-:titlesonly:
 :caption: More
 
 introduction/index
+screen/index
+keyboard/index
+customization/index
 gpu-drivers/index
 troubleshoot/index
 :::
