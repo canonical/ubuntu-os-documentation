@@ -35,7 +35,8 @@ Treat the selection as authoritative. Move only the selected page entries, inclu
    - Remove any original toctree left empty by the move.
    - Add `<new-directory>/index` as the **first entry in the parent's `More` toctree**.
    - Do not put the new index entry in the original Diátaxis-captioned toctree.
-   - Preserve all unselected entries, their order, and their captions.
+   - If the `More` toctree is the parent's only remaining toctree after these edits, remove its `:caption: More` line. Keep the caption when any other toctree remains.
+   - Preserve all unselected entries, their order, and their captions, subject to the preceding rule.
 8. Leave the parent's body, including its in-page `{ref}` links, unchanged.
 
 If the parent has no `More` toctree, ask where to place the new index rather than inventing a different structure.
@@ -101,19 +102,31 @@ existing-section/index
 :::
 ```
 
+When the `More` toctree is the only one left on the parent index, remove its caption:
+
+```md
+:::{toctree}
+:hidden:
+:titlesonly:
+
+new-section/index
+existing-section/index
+:::
+```
+
 ## Boundaries
 
 - Do not move adjacent or unselected pages.
 - Do not edit the moved pages' contents.
 - Do not change named `{ref}` links; their anchors move with the pages.
 - Do not add redirects, tags, descriptions, or other extras unless the user asks.
-- Do not remove the parent's `More` caption or consolidate its toctrees unless the user asks.
+- Do not consolidate the parent's toctrees unless the user asks. Remove the `More` caption only when it is the parent's sole remaining toctree; otherwise, preserve it.
 - Do not stage or commit changes unless the user explicitly requests it.
 
 ## Validation
 
 1. Run `git --no-pager diff --check` from the repository root.
-2. Inspect the parent index and new index to confirm captions, entry order, and placement at the top of `More`.
+2. Inspect the parent index and new index to confirm captions, entry order, and placement at the top of `More`. Confirm that the parent's `More` caption is removed if and only if no other toctree remains.
 3. Check `git --no-optional-locks status --short` for unintended files.
 4. Search for references to the moved document names. Named `{ref}` links require no changes. Report any path-based `{doc}` or relative links affected by the move rather than silently making unrelated edits.
 5. Run the Sphinx build only when a working build environment is already available. Otherwise, state that the build was not run.
@@ -122,3 +135,4 @@ existing-section/index
 
 - `83ef589` shows the overall folder, page-move, and simple-index pattern.
 - `b0cad10` is authoritative for placing the new index entry at the top of the parent's `More` toctree rather than inside the original captioned toctree.
+- `bae2f9b` is authoritative for removing the `More` caption when it is the parent's only remaining toctree.
