@@ -11,7 +11,6 @@ These guides accompany you through the complete Ubuntu Desktop operations life c
 :::{toctree}
 :hidden:
 :titlesonly:
-:caption: More
 
 introduction/index
 screen/index
