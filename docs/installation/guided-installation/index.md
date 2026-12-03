@@ -8,7 +8,7 @@
 
 install-ubuntu-desktop
 install-ubuntu-server
-attach-your-ubuntu-pro-subscription
+Attach Ubuntu Pro <attach-your-ubuntu-pro-subscription>
 :::
 
 :::{toctree}

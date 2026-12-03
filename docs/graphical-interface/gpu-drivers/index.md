@@ -25,7 +25,7 @@ Install the proprietary NVIDIA GPU driver:
 :caption: How-to
 
 install-nvidia-drivers
-build-your-own-nvidia-modules-using-the-dkms-package
+Build dynamic NVIDIA modules <build-your-own-nvidia-modules-using-the-dkms-package>
 troubleshoot-nvidia
 :::
 

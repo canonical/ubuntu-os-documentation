@@ -14,7 +14,7 @@ This section covers installing Ubuntu, from creating installation media to encry
 
 guided-installation/index
 disk-encryption/index
-dual-boot/index
+Dual-boot <dual-boot/index>
 autoinstallation/index
 advanced-installation/index
 :::
