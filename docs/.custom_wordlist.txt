@@ -71,6 +71,7 @@ Conffiles
 configurability
 connectionless
 coordType
+Corosync
 cpupower
 CRLs
 crmsh
@@ -522,4 +523,3 @@ Zettabyte
 zfs
 zSeries
 zsh
-
