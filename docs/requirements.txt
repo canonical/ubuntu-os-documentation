@@ -33,7 +33,7 @@ vale==3.13.0.0
 sphinx-tags
 
 # Custom dependencies
-sphinx-subdivided-toctree @ git+https://github.com/msuchane/sphinx-subdivided-toctree.git@abd0ee124633cb5ae52086f343ed49a5d79d25b1
+sphinx-subdivided-toctree @ git+https://github.com/msuchane/sphinx-subdivided-toctree.git@8a02c1812ab83161903b76ce4ce39337b1e2b36d
 #GitPython
 #furo
 linkify-it-py
