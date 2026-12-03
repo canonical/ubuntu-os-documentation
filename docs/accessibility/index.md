@@ -16,20 +16,11 @@ Tools and settings for visual accessibility, including the Orca screen reader, s
 :::{toctree}
 :hidden:
 :titlesonly:
-:caption: Explanation
-
-accessibility-stack
-:::
-
-:::{toctree}
-:hidden:
-:titlesonly:
-:caption: More
 
 visual-impairments/index
 hearing-impairments/index
 mobility-impairments/index
-dbus/index
+Development <development/index>
 :::
 
 * {ref}`visual-impairments`

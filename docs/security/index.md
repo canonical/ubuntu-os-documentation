@@ -32,17 +32,9 @@ console-security
 :::{toctree}
 :hidden:
 :titlesonly:
-:caption: Explanation
-
-intro-to-security
-security-suggestions
-:::
-
-:::{toctree}
-:hidden:
-:titlesonly:
 :caption: More
 
+Introduction <introduction/index>
 cryptography/index
 certificates/index
 ssh/index
