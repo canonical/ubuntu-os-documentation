@@ -12,30 +12,10 @@ Your feedback is valuable to us. If you find any issues while looking around thi
 :hidden:
 :titlesonly:
 
-Try Ubuntu </installation/try-ubuntu-desktop>
-
-Installation </installation/index>
-Learn the command line </learn-cli/index>
-
-Graphical interface </graphical-interface/index>
-Software </software/index>
-System management </system-management/index>
-Storage </storage/index>
-Networking </networking/index>
-Authentication </authentication/index>
-
-Servers </servers/index>
-Virtualization </virtualization/index>
-
-Windows integration </windows-integration/index>
-
-Accessibility </accessibility/index>
-Security </security/index>
-Performance </performance/index>
-
-Identity management </identity-management/index>
-Clouds <clouds/index>
-High availability <high-availability/index>
+Tutorials </tutorial/index>
+How-to </how-to/index>
+Reference </reference/index>
+Explanation </explanation/index>
 :::
 
 :::{toctree}
@@ -250,7 +230,7 @@ Essential layers
   {ref}`multipath-configuration-examples` •
   {ref}`common-multipath-tasks-and-procedures`
 * **Databases:**
-  {ref}`introduction-to-databases` •
+  {ref}`databases` •
   {ref}`install-mysql` •
   {ref}`install-postgresql`
 * **Backups and version control:**
