@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: "Understand Profile-guided optimization (PGO) for improving application performance on Ubuntu Server through profiling-based compilation."
+    description: "Understand profile-guided optimization (PGO) for improving application performance on Ubuntu Server through profiling-based compilation."
 ---
 
 ```{tags}
