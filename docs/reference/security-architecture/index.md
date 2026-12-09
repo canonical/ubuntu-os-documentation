@@ -83,10 +83,10 @@ to the hardware. Each view has its own page with diagrams.
 ```{toctree}
 :hidden:
 
-security-architecture/system-context
-security-architecture/defense-in-depth-layers
-security-architecture/network-userspace-kernel-boundaries
-security-architecture/kernel-hardware-boundary
+system-context
+defense-in-depth-layers
+network-userspace-kernel-boundaries
+kernel-hardware-boundary
 ```
 
 (security-architecture-controls)=

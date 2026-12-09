@@ -4,7 +4,7 @@ myst:
     description: "Trust boundaries between an Ubuntu system, untrusted entities, and the external infrastructure services that Ubuntu relies on."
 ---
 
-(security-system-context)=
+(system-context)=
 # System context and external trust boundaries
 
 An Ubuntu system interacts with two kinds of external entities:

@@ -4,7 +4,7 @@ myst:
     description: "The four layers of security mechanisms in Ubuntu, from the network to the hardware, and which of them are enabled by default."
 ---
 
-(layered-defense-in-depth-architecture)=
+(defense-in-depth-layers)=
 # Layered defense-in-depth architecture
 
 Ubuntu protects the system with four layers of security mechanisms. Each layer
