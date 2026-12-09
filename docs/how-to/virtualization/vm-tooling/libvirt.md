@@ -403,7 +403,7 @@ With a 4 KB page size in the table, a large application (200 MB, for example) co
 
 To reduce this overhead, you can use huge pages, which increase the page size from 4 KB to larger sizes (e.g., 2 MB or 1 GB). This reduces the number of page table entries in the TLB, making lookups faster.
 
-Huge pages must typically be [pre-allocated](#huge-page-allocation) on the host for Libvirt to [map the VM's memory to the host](#huge-page-usage-in-libvirt). This is because VMs rely on two layers of address translation — one for the VM and one for the host — making memory lookups CPU-intensive.
+Huge pages must typically be {ref}`pre-allocated <huge-page-allocation>` on the host for Libvirt to {ref}`map the VM's memory to the host <huge-page-usage-in-libvirt>`. This is because VMs rely on two layers of address translation — one for the VM and one for the host — making memory lookups CPU-intensive.
 Since you can configure huge pages on Libvirt, the page table entries are reduced, speeding up memory access from the VM.
 
 It's now clear how huge pages can lessen page table entries and TLB overhead.
@@ -418,6 +418,7 @@ Huge pages are harder to manage (especially later in the system's lifetime if me
 When using device passthrough on very large guests, there is an extra benefit of using huge pages, as it is faster to do the initial memory clear on the VFIO {term}`DMA` pin.
 :::
 
+(huge-page-allocation)=
 ### Huge page allocation
 
 Huge pages come in different sizes. A *normal* page is usually 4k and huge pages are either 2M or 1G, but depending on the architecture, other options are possible.
@@ -509,6 +510,7 @@ A one-stop info for the overall huge page status of the system can be reported w
 hugeadm --explain
 ```
 
+(huge-page-usage-in-libvirt)=
 ### Huge page usage in libvirt
 
 With the above in place, libvirt can map guest memory to huge pages. In a guest definition add the most simple form of:

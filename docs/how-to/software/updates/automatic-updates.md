@@ -25,7 +25,7 @@ But as the name suggests, it can apply other types of updates, and with interest
 And more. Let's explore some of these options.
 
 :::{important}
-Just adding another package repository to an Ubuntu system WILL NOT make `unattended-upgrades` consider it for updates! This is explained in [where to pick updates from](#where-to-pick-updates-from) later in this document.
+Just adding another package repository to an Ubuntu system WILL NOT make `unattended-upgrades` consider it for updates! This is explained in {ref}`where to pick updates from <where-to-pick-updates-from>` later in this document.
 :::
 
 ## Configuration layout
@@ -82,6 +82,7 @@ Persistent=false
 
 With this change, the timer will trigger the service only on the next scheduled time. In other words, it won't catch up to the run it missed while the system was off. See the explanation for the *Persistent* option in {manpage}`systemd.timer(5)` manual page for more details.
 
+(where-to-pick-updates-from)=
 ## Where to pick updates from
 
 In `/etc/apt/apt.conf.d/50unattended-upgrades`, the `Allowed-Origins` section specifies which repositories will be used to gather updates from. See the [Ubuntu Project documentation](https://documentation.ubuntu.com/project/how-ubuntu-is-made/concepts/package-archive/#pockets) for additional information about each official repository that Ubuntu uses.
