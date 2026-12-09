@@ -54,7 +54,7 @@ There are platform specific how-to guides for installations on:
 
 ## Create a bootable USB
 
-There are many ways to boot the installer but the simplest and most common way is to [create a bootable USB stick](https://documentation.ubuntu.com/desktop/en/latest/how-to/create-a-bootable-usb-stick/) to boot from ([tutorials for other operating systems](https://ubuntu.com/search?q=%22create+a+bootable+USB+stick%22) are also available). 
+There are many ways to boot the installer but the simplest and most common way is to {ref}`create a bootable USB stick <create-a-bootable-usb-stick>`. 
 
 ## Boot the installer
 
@@ -62,7 +62,7 @@ Plug the USB stick into the system to be installed and start it.
 
 Most computers will automatically boot from USB or DVD, though in some cases manufacturers disable this feature to improve boot times. If you don't see the boot message and the "Welcome" screen which should appear after it, you will need to set your computer to boot from the install media.
 
-There should be an on-screen message when the computer starts telling you what key to press for settings or a boot menu. Depending on the manufacturer, this could be <kbd>Escape</kbd>, <kbd>F2</kbd>, <kbd>F10</kbd> or <kbd>F12</kbd>. Simply restart your computer and hold down this key until the boot menu appears, then select the drive with the Ubuntu install media.
+There should be an on-screen message when the computer starts telling you what key to press for settings or a boot menu. Depending on the manufacturer, this could be {kbd}`Escape`, {kbd}`F2`, {kbd}`F10` or {kbd}`F12`. Simply restart your computer and hold down this key until the boot menu appears, then select the drive with the Ubuntu install media.
 
 If you are still having problems, check out the [Ubuntu Community documentation on booting from
 CD/DVD](https://help.ubuntu.com/community/BootFromCD).
