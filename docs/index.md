@@ -457,6 +457,12 @@ Quality
   {ref}`certificates` •
   {ref}`obtain-tls-certificates` •
   {ref}`install-a-root-ca-certificate-in-the-trust-store`
+* **Ubuntu's security architecture:**
+  {ref}`security-architecture` •
+  {ref}`defense-in-depth-layers` •
+  {ref}`kernel-hardware-boundary` •
+  {ref}`network-userspace-kernel-boundaries` •
+  {ref}`system-context` •
 
 
 ### Performance

@@ -11,6 +11,7 @@ hardware/index
 storage/index
 command-line/index
 system-utilities/index
+Security architecture <security-architecture/index>
 Graphical interface <graphical-interface/index>
 High Availability <high-availability/index>
 :::
@@ -43,6 +44,14 @@ Text-based utilities that run on the command line provide various functionality 
 
 * {ref}`sudo-rs`
 * {ref}`pam-motd`
+
+## Security
+
+This section describes the security architecture of Ubuntu: its trust
+boundaries, the mechanisms that protect them, and which of those mechanisms are
+enabled by default.
+
+* {ref}`security-architecture`
 
 ## Graphical interface
 
