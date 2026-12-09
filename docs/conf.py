@@ -1,18 +1,20 @@
+# Default imports from the Sphinx Stack
 import datetime
 import os
 import textwrap
+
+# Custom imports in this project
 import yaml
 
 """
 Configuration for the Sphinx documentation builder.
-
 All configuration specific to your project should be done in this file.
 
 A complete list of built-in Sphinx configuration values:
 - https://www.sphinx-doc.org/en/master/usage/configuration.html
 
-The Sphinx Stack uses the Canonical Sphinx theme to keep all documentation consistent and on brand:
-- https://github.com/canonical/canonical-sphinx
+The Sphinx Stack uses the Ulwazi theme:
+https://github.com/canonical/ulwazi
 """
 
 #######################
@@ -20,7 +22,7 @@ The Sphinx Stack uses the Canonical Sphinx theme to keep all documentation consi
 #######################
 
 # Project name
-project = "Ubuntu OS"
+project = "Ubuntu OS documentation"
 
 # Author name; used in the default copyright statement in the page footer
 author = "Canonical Ltd."
@@ -30,7 +32,10 @@ copyright = f"{datetime.date.today().year}"
 
 # Sidebar documentation title
 # To disable the title, set it to an empty string.
-html_title = project + " documentation"
+html_title = project
+
+# Documentation website URL
+ogp_site_url = os.environ.get("READTHEDOCS_CANONICAL_URL", "/")
 
 # Preview name of the documentation website
 ogp_site_name = project
@@ -44,54 +49,35 @@ ogp_enable_meta_description = True
 # Product favicon; shown in bookmarks, browser tabs, etc. Only uncomment if you need a custom favicon.
 # html_favicon = "_static/favicon.png"
 
+# The theme for the HTML output
+html_theme = "ulwazi"
+
 # Dictionary of values to pass into the Sphinx context for all pages:
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#confval-html_context
 html_context = {
-    # Product page URL; can be different from product docs URL
-    "product_page": "ubuntu.com",
-
-    # Product tag image; the orange part of your logo, shown in the page header
-    # 'product_tag': '_static/tag.png',
-
-    # Your Discourse instance URL
-    # NOTE: If set, adding ':discourse: 123' to an .rst file will add a link to Discourse topic 123 at the bottom of the page.
-    "discourse": "https://discourse.ubuntu.com",
-
-    # Your Mattermost channel URL
-    # "mattermost": "",
-
-    # Your Matrix channel URL
-    "matrix": "https://matrix.to/#/#community:ubuntu.com",
-
-    # Your documentation GitHub repository URL.
-    # If set, links for viewing the documentation source files and creating GitHub issues are added at the bottom of each page.
+    # Community links for the 'Resources' dropdown menu.
+    "discourse": "",
+    "mattermost": "",
+    "matrix": "",
     "github_url": "https://github.com/canonical/ubuntu-os-documentation",
 
-    # Docs branch in the repo; used in links for viewing the source files
-    "repo_default_branch": "main",
+    # Feedback and edit/view links require a valid `github_url`.
+    "feedback": True,
 
-    # Docs location in the repo; used in links for viewing the source files
-    "repo_folder": "/docs/",
+    # Brand configuration for the leftmost entry in the banner
+    "logo_title": "Ubuntu",
+    "logo_link_URL": "https://ubuntu.com",
+    "logo_img_URL": "https://assets.ubuntu.com/v1/82818827-CoF_white.svg",
 
-    # TODO: To enable or disable the Previous / Next buttons at the bottom of pages
-    # Valid options: none, prev, next, both
-    # "sequential_nav": "both",
-
-    # TODO: To enable listing contributors on individual pages, set to True
-    "display_contributors": False,
-
-    # Required for feedback button
-    "github_issues": "enabled",
-
-    # Passes the top-level 'author' value to the theme
+    # License information to be rendered in the footer
     "author": author,
-
-    # Documentation license information
-    # For the name, we recommend using the standard shorthand identifier from https://spdx.org/licenses
     "license": {
+        # Specify your project's license.
+        # For the name, we recommend using the standard shorthand identifier from
+        # https://spdx.org/licenses
         "name": "CC-BY-SA-4.0",
-        # TODO: Link directly to your project's license statement.
-        "url": "",
+        # Link directly to your project's license statement.
+        "url": "https://github.com/canonical/ubuntu-os-documentation/blob/main/LICENSE",
     },
 
     # Links for the "Ubuntu docs" dropdown in the site header
@@ -103,16 +89,21 @@ html_context = {
         {"title": "Ubuntu project",        "url": "https://ubuntu.com/project/docs"},
         {"title": "Ubuntu Pro",            "url": "https://documentation.ubuntu.com/pro/"},
     ],
+
+    "repo_branch": "main",
+    "repo_folder": "/docs/",
+    "default_source_extension": ".md",
+
+    "help_links": {
+        "title": "Get help",
+        "links": [
+            {"text": "Ask on the forum", "url": "https://discourse.ubuntu.com"},
+            {"text": "Chat to our community", "url": "https://matrix.to/#/#community:ubuntu.com"},
+            {"text": "Report a doc issue", "url": "https://github.com/canonical/ubuntu-os-documentation/issues"},
+        ],
+    },
 }
 
-# To enable the edit button on pages, uncomment and change the link to a  public repository on GitHub or Launchpad.
-html_theme_options = {
-    "source_edit_link": "https://github.com/canonical/ubuntu-os-documentation",
-}
-
-# Project slug
-# If your documentation is hosted on https://documentation.ubuntu.com/,  uncomment and set to the RTD slug.
-slug = "os/docs"
 
 # By default, the documentation includes a feedback button at the top.
 # We disable it because we have a custom feedback button that works with our issue template.
@@ -124,25 +115,15 @@ disable_feedback_button = True
 #######################
 
 # Use RTD canonical URL to ensure duplicate pages have a specific canonical URL
-
-# html_baseurl = os.environ.get("READTHEDOCS_CANONICAL_URL", "/")
-rtd_version = f"{os.environ.get('READTHEDOCS_VERSION', 'local')}"
-rtd_language = f"{os.environ.get('READTHEDOCS_LANGUAGE', 'local')}"
-
-html_baseurl = f"https://ubuntu.com/os/docs/{rtd_version}/"
-ogp_site_url = f"https://ubuntu.com/os/docs/{rtd_version}/"
+html_baseurl = os.environ.get("READTHEDOCS_CANONICAL_URL", "/")
 
 # sphinx-sitemap uses html_baseurl to generate the full URL for each page:
-#sitemap_url_scheme = '{link}'
-
-# This was used before the domain migration:
-sitemap_url_scheme = "{version}{link}"
+sitemap_url_scheme = "{link}"
 
 # Include `lastmod` dates in the sitemap:
 sitemap_show_lastmod = True
 
-# TODO: Exclude pages that aren't user-facing from the sitemap (e.g., module pages generated by autodoc).
-# Pages excluded from the sitemap:
+# Exclude pages that aren't user-facing from the sitemap (e.g., module pages generated by autodoc).
 sitemap_excludes = [
     "404/",
     "genindex/",
@@ -160,21 +141,11 @@ sitemap_filename = "doc-sitemap.xml"
 #######################
 
 html_static_path = ["_static"]
-templates_path = ["_templates"]
+#templates_path = ["_templates"]
 
 #############
 # Redirects #
 #############
-
-# To set up redirects to external projects:
-# https://documatt.gitlab.io/sphinx-reredirects/usage.html
-# For example: "explanation/old-name.html": "../how-to/prettify.html",
-
-# NOTE: If undefined, set to None, or empty, the sphinx_reredirects extension will be disabled.
-redirects = {
-    "how-to/containers/lxc-containers": "https://linuxcontainers.org/lxc/documentation/",
-    "reference/backups/basic-backup-shell-script": "https://discourse.ubuntu.com/t/basic-backup-shell-script/36419"
-}
 
 # Add redirects to the 'redirects.txt' file
 # https://sphinxext-rediraffe.readthedocs.io/en/latest/
@@ -192,18 +163,21 @@ rediraffe_dir_only = True
 # sphinx-llm configuration #
 ############################
 
-# This description is included in llms.txt to provide some initial context for your
-# product docs.
-# TODO: Add a description in the form "This is the documentation for <product name>,
-# <first sentence of home page>".
+# This description is included in llms.txt to provide some initial context for your product docs.
 llms_txt_description = textwrap.dedent(
     """\
     This is the documentation for Ubuntu, an open-source operating system powering millions of PCs, laptops, and servers around the world.
     """
 )
 
+# Generate an 'llms-full.txt' file containing all of the documentation content
+llms_txt_full_build = True
+
 # This makes `sphinx-llm` wait until the primary build finishes before starting its markdown subprocess, preventing a race condition with `sphinx-tags`.
 llms_txt_build_parallel = False
+
+# Suppress warnings from upstream markdown builder
+llms_txt_suppress_unknown_node_warnings = True
 
 # The base URL for references built by sphinx-markdown-builder.
 if os.environ.get("READTHEDOCS"):
@@ -216,16 +190,11 @@ if os.environ.get("READTHEDOCS"):
 # A regex list of URLs that are ignored by 'make linkcheck'
 linkcheck_ignore = [
     "http://127.0.0.1:8000",
-    "https://github.com",
-    # The link checker tries to treat the part after # as an anchor and fails.
-    "https://matrix.to/.*",
+    "https://github.com/*",
+    "https://matrix.to/*",
     "https://example.com",
-    # SourceForge domains often block linkcheck
-    "https://.*\.sourceforge\.(net|io)/.*",
-    # Rate-limited domains that cause delays
-    "http://www\.gnu\.org/software/.*",
-    "https://github\.com/.*/blob/.*",
-    "http://127.0.0.1:8000",
+    r"https://.*\.sourceforge\.(net|io)/.*",
+    r"http://www\.gnu\.org/software/.*",
     "https://manpages.ubuntu.com/*",
     "https://calendar.google.com/*",
     "http://localhost:3000",
@@ -296,13 +265,6 @@ linkcheck_workers = 20
 # Configuration extras #
 ########################
 
-# Custom MyST syntax extensions; see
-# https://myst-parser.readthedocs.io/en/latest/syntax/optional.html
-# NOTE: By default, the following MyST extensions are enabled:
-#   - substitution
-#   - deflist
-#   - linkify
-
 myst_enable_extensions = {
     "colon_fence",
     "dollarmath",
@@ -315,35 +277,30 @@ myst_enable_extensions = {
 # Custom Sphinx extensions; see
 # https://www.sphinx-doc.org/en/master/usage/extensions/index.html
 extensions = [
-# Included in the Starter Pack
+# Included in the Sphinx Stack
 # ----------------------------
-    "canonical_sphinx", # REQUIRED for the Starter Pack
-    "notfound.extension",
+    "ulwazi",
+    "myst_parser",
     "sphinx_design",
-    "sphinx_reredirects",
-#    "sphinx_tabs.tabs",
+    "sphinx_rerediraffe",
     "sphinxcontrib.jquery",
     "sphinxext.opengraph",
     "sphinx_config_options",
-    "sphinx_contributor_listing",
-    "sphinx_filtered_toctree",
     "sphinx_llm.txt",
+    "sphinx_modern_pdf_style",
     "sphinx_related_links",
     "sphinx_roles",
     "sphinx_terminal",
-    "sphinx_ubuntu_images",
 #    "sphinx_youtube_links",
     "sphinxcontrib.cairosvgconverter",
-    "sphinx_last_updated_by_git",
     "sphinx.ext.intersphinx",
     "sphinx_sitemap",
-# Custom extensions in this project
+ 
+#  Custom extensions in this project
 # ---------------------------------
-    "myst_parser",
     "sphinx_tags",
     "sphinx.ext.extlinks",
     "hoverxref.extension",
-    "sphinxext.rediraffe",
     "sphinxcontrib.mermaid",
     "sphinx_copybutton",
     "sphinx_structured_toc",
@@ -359,11 +316,15 @@ exclude_patterns = [
     "README.md",
 ]
 
+# Suppress specific warnings
+suppress_warnings = [
+    'myst.glossary',  # Suppress glossary-related warnings from MyST parser
+]
+
 # Adds custom CSS files, located remotely or in 'html_static_path'.
 html_css_files = [
     # For Google Analytics:
-    # "https://assets.ubuntu.com/v1/d86746ef-cookie_banner.css",
-    "cookie-banner.css",
+    "https://assets.ubuntu.com/v1/d86746ef-cookie_banner.css",
     # GitHub issue template linked to feedback button
     "css/github_issue_links.css",
     "css/header.css",
@@ -375,27 +336,23 @@ html_css_files = [
 # Adds custom JavaScript files, located remotely or in 'html_static_path'.
 html_js_files = [
     # For Google Analytics:
-    # "https://assets.ubuntu.com/v1/287a5e8f-bundle.js",
-    "js/bundle.js",
+    "https://assets.ubuntu.com/v1/287a5e8f-bundle.js",
     # GitHub issue template linked to feedback button
     "js/github_issue_links.js",
     "js/overwrite_links.js",
     "js/footer.js",
 ]
 
-# Feedback button at the top; enabled by default
-# TODO: Disable the button if your project is unsuitable for public feedback.
-# disable_feedback_button = True
+# Appends extra markup to the end of every document written in reST
+# rst_epilog = """
+# """
 
-myst_heading_anchors = 3
+# Project slug
+# If your docs were hosted at https://canonical.com/juju/docs/ops, you'd set this to "juju/docs/ops".
+slug = "os/docs/latest/"
 
-source_suffix = {
-    ".md": "markdown",
-}
-# Suppress specific warnings
-suppress_warnings = [
-    'myst.glossary',  # Suppress glossary-related warnings from MyST parser
-]
+# Apply modern PDF styling and configuration
+set_modern_pdf_config = True
 
 #########################
 # Manpages auto-linking #
