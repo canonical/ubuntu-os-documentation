@@ -12,7 +12,6 @@ Virtualization
 ```
 
 (cloud-init)=
-
 # Introduction to cloud-init
 
 Managing and configuring cloud instances and servers can be a complex and
