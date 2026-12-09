@@ -82,6 +82,8 @@ crypto
 cryptographically
 css
 Ctrl
+Cyber
+Cybersecurity
 Danika
 Datagram
 datasource
@@ -201,6 +203,7 @@ kexec
 keycode
 keypair
 keypairs
+keyrings
 keysalt
 keyserver
 keyservers
@@ -312,6 +315,7 @@ passcodes
 passthrough
 passwordless
 PCIe
+PCRs
 pcs
 PDF
 PEM
