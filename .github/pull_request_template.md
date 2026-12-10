@@ -39,9 +39,9 @@ If you used AI to assist you in the creation of this PR, please let us know:
 
 ### Checklist
 
-- [ ] I have read and followed the [contributing guide](https://documentation.ubuntu.com/ubuntu-os/latest/contributing/).
-- [ ] My pull request is linked to an existing issue (if applicable).
-- [ ] I have tested my changes, and they work as expected.
+- [ ] I have read and followed the [contributing guide](https://ubuntu.com/os/docs/latest/contributing/)
+- [ ] My pull request is linked to an existing issue (if applicable)
+- [ ] I have tested my changes, and they work as expected
 - [ ] I have disclosed my usage of AI
 
 ---

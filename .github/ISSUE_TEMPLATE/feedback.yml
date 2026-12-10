@@ -16,7 +16,7 @@ body:
     attributes:
       label: Page URL
       description: Please enter the URL of the page you had problems with.
-      placeholder: https://documentation.ubuntu.com/ubuntu-os/latest/
+      placeholder: https://ubuntu.com/os/docs/latest/
     validations:
       required: true
   - type: checkboxes
