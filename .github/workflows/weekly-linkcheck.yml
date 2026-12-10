@@ -2,7 +2,7 @@ name: Weekly link check
 
 on:
   schedule:
-    - cron: "0 1 * * 4" # Runs at 01:00 AM on every Wednesday
+    - cron: "0 1 * * 4" # Runs at 01:00 AM on every Thursday
   workflow_call:
     outputs:
       linkcheck-result:

@@ -9,7 +9,7 @@ myst:
 
 Contributing to documentation can be a fantastic way to get started as a contributor to open source projects, no matter your level of experience!
 
-The Ubuntu Operating System (OS) documentation is [hosted in GitHub](https://github.com/canonical/ubuntu-os-documentation) and [rendered on Read the Docs](https://documentation.ubuntu.com/ubuntu-os/latest/). It is a
+The Ubuntu Operating System (OS) documentation is [hosted in GitHub](https://github.com/canonical/ubuntu-os-documentation) and [rendered on Read the Docs](https://ubuntu.com/os/docs/latest/). It is a
 collaborative effort between Canonical and the Ubuntu community. There are many ways to contribute to the Ubuntu OS documentation, including many {ref}`options that don't require any coding <contrib-types>`.
 
 We hope to make it as easy as possible to contribute. If you need help at all with the contribution process, {ref}`please let us know <get-help>`!
@@ -85,6 +85,8 @@ We want to be open and transparent with our users about the way in which AI is o
 
 4. **Responsibility**: Make sure that even if you use AI, you are still adding value based on your own personal skills and competency. You must understand what you're submitting, even if you used an LLM to help you.
 
+We have provided some {ref}`AI tooling <ai-tools-in-this-project>` which we hope will aid contributors in using AI in accordance with this AI policy.
+
 ## Thank you!
 
 Lastly, we would like to thank you for spending your time to help make the Ubuntu documentation better. Every step in the right direction is a step worth taking, no matter how large or small.
@@ -99,6 +101,7 @@ self
 contrib-types
 local-development
 writing-guidance
+ai-tools-in-this-project
 get-help
 contributors
 :::

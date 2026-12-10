@@ -62,7 +62,7 @@ issue, you have two options:
 
 For small and straightforward contributions that don't need local testing, such as typos or minor corrections, it can be convenient to edit pages directly through [GitHub's web interface](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files). This approach is valid whether you are fixing a single typo, or making multiple changes to a single file.
 
-1. Navigate to the page you want to edit [in the documentation](https://documentation.ubuntu.com/ubuntu-os/latest/)
+1. Navigate to the page you want to edit [in the documentation](https://ubuntu.com/os/docs/latest/)
 1. Click the "Edit on GitHub" button (pencil icon) at the top of the page (you will be prompted to create a GitHub account if you don't already have one)
 1. Make your changes in the GitHub web editor and save them
 1. Select "Create a new branch for this commit and start a pull request"
@@ -235,7 +235,7 @@ redirects = {
 }
 ```
 
-When you set up a redirect in this way, the path of the source file you're redirecting from should include everything *after* the base URL (https://documentation.ubuntu.com/ubuntu-os/latest/).
+When you set up a redirect in this way, the path of the source file you're redirecting from should include everything *after* the base URL (https://ubuntu.com/os/docs/latest/).
 
 (submit-work)=
 ## Submitting your pull request
