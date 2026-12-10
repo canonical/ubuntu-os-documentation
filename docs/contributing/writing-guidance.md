@@ -69,8 +69,7 @@ Add alternative text to all images. For details on how to do this, [go to Images
 
 Acronyms should always be capitalised.
 
-They should always be expanded the first time they appear on a page, and then can be used as acronyms after that. E.g. YAML should be shown as Yet Another Markup Language (YAML), and then can be referred to as YAML for the rest of the
-page.
+They should always be expanded the first time they appear on a page, and then can be used as acronyms after that. E.g. YAML should be shown as Yet Another Markup Language (YAML), and then can be referred to as YAML for the rest of the page.
 
 All acronyms should also be in our glossary -- you can add the term to the glossary if it is not present.
 
@@ -187,9 +186,9 @@ output
 Use the options to customize the displayed options as follows:
 
 * `:copy:` allows the command to be copied using the "copy" button. By default, the terminal directive excludes the output and the command prompt from the copied command.
-* `:user:` specify a username to display
-* `:host:` specify the hostname to display
-* `:dir:` specify the directory to be shown before the command prompt
+* `:user:` specify a username to display.
+* `:host:` specify the hostname to display.
+* `:dir:` specify the directory to be shown before the command prompt.
 
 Here's an example:
 
@@ -264,9 +263,10 @@ Some code block here
 ```
 ````
 
-Code blocks can be used to display blocks of code, example scripts, etc. Use the language after the triple backticks to enable syntax highlighting.
+Code blocks can be used to display blocks of code, example scripts, etc. Include the language after the triple backticks to enable syntax highlighting.
 
-Use a single backtick to mark inline commands and other string literals, like `paths/to/files`.
+Use a single backtick to mark inline commands and other string literals, like
+`paths/to/files`.
 
 ### Admonition blocks
 
