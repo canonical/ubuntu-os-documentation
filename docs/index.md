@@ -3,7 +3,7 @@
 Ubuntu is an open-source operating system powering millions of PCs, laptops and servers around the world.
 
 :::{important}
-We appreciate your patience as we bring together the Ubuntu Operating System documentation. This documentation set is still under construction. For the most up-to-date and accurate information, please continue to use the [Ubuntu Desktop](https://ubuntu.com/desktop/docs/en/latest/) and [Ubuntu Server](https://ubuntu.com/server/docs/) documentation.
+We appreciate your patience as we bring together the Ubuntu Operating System documentation, which is still under construction. The documentation was most recently synced with the [Ubuntu Desktop](https://ubuntu.com/desktop/docs/en/latest/) and [Ubuntu Server](https://ubuntu.com/server/docs/) docs between 9th and 11th December 2026 and the contents are now up-to-date and accurate.
 
 Your feedback is valuable to us. If you find any issues while looking around this documentation, please use the "Give feedback" button above to file an issue and bring it to our attention. We look forward to hearing from you!
 :::
