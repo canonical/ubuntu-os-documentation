@@ -311,7 +311,7 @@ lxc config device add c1 eth1 none
 
 ## Nesting
 
-Containers all share the same host kernel. This means that there is always an inherent trade-off between features exposed to the container and host security from malicious containers. Containers by default are therefore restricted from features needed to nest child containers. In order to run LXC or LXD containers under an LXD container, the `security.nesting` feature must be set to true:
+Containers all share the same host kernel. This means that there is always an inherent trade-off between features exposed to the container and host security from malicious containers. Containers by default are therefore restricted from features needed to nest child containers. In order to run LXC or LXD containers under a LXD container, the `security.nesting` feature must be set to true:
 
 ```{terminal}
 :copy:

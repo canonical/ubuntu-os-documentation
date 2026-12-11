@@ -14,10 +14,6 @@ Virtualization
 
 Containers are a lightweight, portable virtualization technology. They package software together with its dependencies so that applications can run consistently even across different environments.
 
-## Overview
-
-A high-level view of the container tools available in the Ubuntu ecosystem.
-
 ## LXD containers
 
 LXD provides system containers that behave like lightweight virtual machines.
@@ -36,6 +32,16 @@ Run and manage application containers with Docker, including storage, networking
 :titlesonly:
 
 docker-for-system-admins
+:::
+
+## Skopeo containers
+
+Handle container images and image registries with Skopeo.
+
+:::{toctree}
+:titlesonly:
+
+Skopeo for sysadmins <skopeo>
 :::
 
 ## Rocks
