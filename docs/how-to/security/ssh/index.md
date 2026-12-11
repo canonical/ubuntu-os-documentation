@@ -12,6 +12,7 @@ OpenSSH is the most widely used implementation of the Secure Shell (SSH) protoco
 :titlesonly:
 
 openssh-server
+openssh-gssapi
 two-factor-authentication-with-totp-or-hotp
 two-factor-authentication-with-u2f-or-fido
 :::

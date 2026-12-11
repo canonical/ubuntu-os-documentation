@@ -238,12 +238,78 @@ Canonical also provides a [Docker snap](https://snapcraft.io/docker). This guide
   ]
   ```
 
-### Choosing the right storage drivers
+### Choosing the right containerd snapshotter
 
 Before changing the configuration and restarting the daemon, make sure that the specified filesystem (zfs, btrfs, or device mapper) is mounted at `/var/lib/docker`.
 Otherwise, if you configure the Docker daemon to use a storage driver different from the filesystem mounted at `/var/lib/docker`, a failure will happen. The Docker daemon expects that `/var/lib/docker` is correctly set up when it starts.
 
-- Check the current storage driver
+- Ensure the required filesystem is available. We will be using the ZFS filesystem.
+
+  Set the default mount point:
+
+  ```{terminal}
+  :copy:
+  :user:
+  :host:
+  :dir:
+  export MOUNT_POINT="/var/lib/containerd/io.containerd.snapshotter.v1.zfs"
+  ```
+
+  Install ZFS:
+
+  ```{terminal}
+  :copy:
+  :user:
+  :host:
+  :dir:
+  apt install zfsutils-linux -y
+  ```
+
+  Create a 5GB file to use as a ZFS pool:
+
+  ```{terminal}
+  :copy:
+  :user:
+  :host:
+  :dir:
+  fallocate -l 5G /zfs-pool.img
+  ```
+
+  Create the pool:
+
+  ```{terminal}
+  :copy:
+  :user:
+  :host:
+  :dir:
+  sudo zpool create mypool /zfs-pool.img
+  ```
+
+  Create the ZFS dataset and mount it to your chosen mount point:
+
+  ```{terminal}
+  :copy:
+  :user:
+  :host:
+  :dir:
+  sudo zfs create -o mountpoint=$MOUNT_POINT mypool/docker
+  ```
+
+  Verify that it mounted successfully:
+
+  ```{terminal}
+  :copy:
+  :user:
+  :host:
+  :dir:
+  sudo zfs list
+ 
+  NAME            USED  AVAIL  REFER  MOUNTPOINT
+  mypool          162K  4.36G    24K  /mypool
+  mypool/docker    39K  4.36G    39K  /var/lib/containerd/io.containerd.snapshotter.v1.zfs
+  ```
+
+- Check the existing snapshotter.
 
   ```{terminal}
   :copy:
@@ -254,50 +320,17 @@ Otherwise, if you configure the Docker daemon to use a storage driver different 
 
   Storage Driver: overlayfs
   ```
+  ```{terminal}
+  :copy:
+  :user:
+  :host:
+  :dir:
+  docker info | grep "driver-type"
 
-- Ensure the required filesystem is available. We will be using the ZFS filesystem.
-
-  ```{terminal}
-  :copy:
-  :user:
-  :host:
-  :dir:
-  apt install zfsutils-linux -y # Install ZFS
-  ```
-  ```{terminal}
-  :copy:
-  :user:
-  :host:
-  :dir:
-  fallocate -l 5G /zfs-pool.img  # Create a 5GB file
-  ```
-  ```{terminal}
-  :copy:
-  :user:
-  :host:
-  :dir:
-  zpool create mypool /zfs-pool.img  # Create a ZFS pool
-  ```
-  ```{terminal}
-  :copy:
-  :user:
-  :host:
-  :dir:
-  zfs create -o mountpoint=/var/lib/docker mypool/docker # Create a ZFS dataset and mount it to dockers directory, "/var/lib/docker".
-  ```
-  ```{terminal}
-  :copy:
-  :user:
-  :host:
-  :dir:
-  zfs list # Verify that it mounted successfully
-
-  NAME            USED  AVAIL  REFER  MOUNTPOINT
-  mypool          162K  4.36G    24K  /mypool
-  mypool/docker    39K  4.36G    39K  /var/lib/docker
+    driver-type: io.containerd.snapshotter.v1
   ```
 
-- Change the storage driver
+- Change the snapshotter
 
   1.  Stop the docker daemon
 
@@ -309,15 +342,16 @@ Otherwise, if you configure the Docker daemon to use a storage driver different 
       systemctl stop docker
       ```
 
-  1.  Edit `/etc/docker/daemon.json` using your favorite editor, then update the storage driver value to `zfs`.
+  1.  If you're using a non-default mount point, set that in `/etc/containerd/config.toml` to configure the snapshotter:
 
-      ```{terminal}
-      :copy:
-      :user:
-      :host:
-      :dir:
-      vim /etc/docker/daemon.json
+      ```toml
+      [plugins."io.containerd.snapshotter.v1.zfs"]
+      root_path = "/my/cool/new/mount/point.zfs"
+      ```
 
+  1.  Edit the docker config itself at `/etc/docker/daemon.json`:
+
+      ```json
       {
         "storage-driver": "zfs"
       }
@@ -341,8 +375,16 @@ Otherwise, if you configure the Docker daemon to use a storage driver different 
   :host:
   :dir:
   docker info | grep "Storage Driver"
-
   Storage Driver: zfs
+  ```
+  ```{terminal}
+  :copy:
+  :user:
+  :host:
+  :dir:
+  docker info | grep "driver-type"
+
+    driver-type: io.containerd.snapshotter.v1
   ```
 
 ## Configuring networking
@@ -761,6 +803,197 @@ The option `cache-disabled` is used to disable the “dual logging” feature. I
 docker logs web-server
 
 Error response from daemon: configured logging driver does not support reading
+```
+
+## Rootless Docker
+
+Starting in Ubuntu 26.04 (package version `docker.io-app_29.1.3-0ubuntu4`), Docker supports running both containers and the Docker daemon itself as a non-root user. This is a useful way to provide extra security if it is not desirable to run the Docker daemon as root. As long as the prerequisites are all met, you do not need root privileges to convert a rootful Docker installation into a rootless one.
+
+### Prerequisites
+
+Install the following packages:
+
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+sudo apt install rootlesskit uidmap slirp4netns fuse-overlayfs
+```
+
+- `rootlesskit`: A tool for running rootless containers.
+- `uidmap`: Provides `newuidmap` and `newgidmap` commands for managing UID and GID mappings.
+- `slirp4netns`: Required for user-mode networking in rootless containers.
+- `fuse-overlayfs`: User-space overlay filesystem for rootless containers.
+
+Ensure that the user in question has at least 65,536 subordinate UIDs and GIDs. To check this, consult the `/etc/subuid` and `/etc/subgid` files:
+
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+grep ^$(whoami): /etc/subuid
+```
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+grep ^$(whoami): /etc/subgid
+```
+
+Each of these should output a line like
+
+```{terminal}
+:output-only:
+yourusername:XXXXXX:65536
+```
+
+The second number is the number of subordinate UIDs or GIDs that the user has available. This value should be at least 65,536. If it is not, edit the `/etc/subuid` and `/etc/subgid` files to increase it.
+
+
+### Installation
+
+::::{note}
+
+If you are already running the rootful Docker daemon, disable it before proceeding:
+
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+sudo systemctl disable --now docker.service docker.socket
+```
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+sudo rm /var/run/docker.sock
+```
+::::
+
+Ubuntu installs the scripts related to rootless Docker in `/usr/share/docker.io/contrib`. Run `dockerd-rootless-setuptool.sh` **as a non-root user** to install the rootless daemon:
+
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+/usr/share/docker.io/contrib/dockerd-rootless-setuptool.sh install
+```
+
+This command also shows help if any of the prerequisites are not met.
+
+After completing the installation, confirm Docker is running in rootless mode with `docker info` and checking the context:
+
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+docker info | grep Context
+
+Context: rootless
+```
+
+### Persisting the rootless daemon
+
+If you want to persist the rootless daemon across reboots and user logouts, enable the `docker` systemd user service and enable linger for your user:
+
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+systemctl --user enable docker
+```
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+loginctl enable-linger $(whoami)
+```
+
+### Expose Docker API socket
+
+Exposing the Docker API Socket allows you to control the rootless Docker daemon from another machine. After connecting to a remote host, commands such as `docker ps` or `docker compose` will execute there. This could be useful if you, for instance, have a powerful server and a weak laptop, and you want to run containers on the server while controlling them from the laptop.
+
+#### Over SSH (recommended)
+
+Ensure `$DOCKER_HOST` is set:
+
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+ssh -l <REMOTEUSER> <REMOTEHOST> 'echo $DOCKER_HOST'
+unix:///run/user/1001/docker.sock
+```
+
+Run `docker` with `-H` set to the SSH connection string:
+
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+docker -H ssh://<REMOTEUSER>@<REMOTEHOST> run ...
+```
+
+You can also create a Docker context to avoid specifying the remote host for every command:
+
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+docker context create remote --docker "host=ssh://<REMOTEUSER>@<REMOTEHOST>"
+```
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+docker context use remote
+```
+
+#### Over TCP
+
+Run `docker-rootless.sh` with `DOCKERD_ROOTLESS_ROOTLESSKIT_FLAGS="-p 0.0.0.0:2376:2376/tcp"` and the following flags:
+
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+DOCKERD_ROOTLESS_ROOTLESSKIT_FLAGS="-p 0.0.0.0:2376:2376/tcp" /usr/share/docker.io/contrib/docker-rootless.sh \
+   -H tcp://0.0.0.0:2376 \
+   --tlsverify --tlscacert=ca.pem --tlscert=cert.pem --tlskey=key.pem
+```
+
+
+### Expose privileged ports
+
+To expose ports less than 1024 (e.g 22 for SSH), set `CAP_NET_BIND_SERVICE` on the `rootlesskit` binary and restart the daemon:
+
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+sudo setcap cap_net_bind_service=ep /usr/bin/rootlesskit
+```
+```{terminal}
+:copy:
+:user:
+:host:
+:dir:
+systemctl --user restart docker
 ```
 
 ## Further reading
