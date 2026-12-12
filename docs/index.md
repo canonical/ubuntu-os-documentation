@@ -10,6 +10,7 @@ Your feedback is valuable to us. If you find any issues while looking around thi
 
 :::{toctree}
 :hidden:
+:caption: Ubuntu OS documentation
 :titlesonly:
 
 Tutorials </tutorial/index>

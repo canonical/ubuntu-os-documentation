@@ -12,7 +12,7 @@
             "enabled": true
         },
         "blanks-around-headings": {
-            "enabled": false
+            "enabled": true
         },
         "heading-start-left": {
             "enabled": true
@@ -22,7 +22,7 @@
             "punctuation": ".,;。，；"
         },
         "blanks-around-fences": {
-            "enabled": false,
+            "enabled": true,
             "list_items": false
         },
         "blanks-around-lists": {
