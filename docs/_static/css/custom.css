@@ -217,7 +217,6 @@ body[data-theme="dark"] .sphinx-tabs-tab {
 }
 
 h1 {
-    display: flex;
     clear: both;
     width: 100%;
     margin-top: 10px;
