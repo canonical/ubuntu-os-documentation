@@ -142,7 +142,8 @@ This usually works fine for e.g. network cards, but some other devices like GPUs
 echo "blacklist nouveau" | sudo tee /etc/modprobe.d/blacklist-nouveau.conf          
 echo "options nouveau modeset=0" | sudo tee -a /etc/modprobe.d/blacklist-nouveau.conf
 sudo update-initramfs -u
-sudo reboot                                                      ```
+sudo reboot
+```
 
 You can check which kernel modules are loaded and available via `lspci -v`:
 
@@ -160,7 +161,8 @@ Kernel modules: nvidiafb, nouveau
 
 If the configuration did not work instead it would show:
 
-```text
+```{terminal}
+:output-only:
 Kernel driver in use: nouveau
 ```
 
