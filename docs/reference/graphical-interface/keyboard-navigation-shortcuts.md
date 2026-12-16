@@ -88,12 +88,10 @@ If you cannot use a pointing device like a mouse, you can control the mouse poin
 * - {kbd}`Super+Tab`
   - Quickly switch between windows. Hold down {kbd}`Shift` for reverse order.
 
-* - ```{eval-rst}
-    :kbd:`Super+``
-    ```
+* - {kbd}`Super`+{kbd}`` ` ``
   - Switch between windows from the same application, or from the selected application after {kbd}`Super+Tab`.
 
-    This shortcut uses **\`** on US keyboards, where the **\`** key is above {kbd}`Tab`. On all other keyboards, the shortcut is {kbd}`Super` plus the key above {kbd}`Tab`.
+    This shortcut uses {kbd}`` ` `` on US keyboards, where the {kbd}`` ` `` key is above {kbd}`Tab`. On all other keyboards, the shortcut is {kbd}`Super` plus the key above {kbd}`Tab`.
 
 * - {kbd}`Ctrl+Alt+Tab`
   - Give keyboard focus to the top bar. In the Activities overview, switch keyboard focus between the top bar, dash, windows overview, applications list, and search field. Use the arrow keys to navigate.
@@ -103,7 +101,7 @@ If you cannot use a pointing device like a mouse, you can control the mouse poin
   - Switch between workspaces.
 
 * - {kbd}`Alt+F6`
-  - Cycle through windows in the same application. Hold down the {kbd}`Alt` key and press {kbd}`F6` until the window you want is highlighted, then release {kbd}`Alt`. This is similar to the {kbd}`Alt`+**\`** feature.
+  - Cycle through windows in the same application. Hold down the {kbd}`Alt` key and press {kbd}`F6` until the window you want is highlighted, then release {kbd}`Alt`. This is similar to the {kbd}`Alt`+{kbd}`` ` `` feature.
 
 * - {kbd}`Alt+Esc`
   - Cycle through all open windows on a workspace.
