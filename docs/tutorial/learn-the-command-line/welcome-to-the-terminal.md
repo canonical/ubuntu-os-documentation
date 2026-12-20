@@ -331,7 +331,7 @@ cd ..
 
 Using `cd ..` will take us back up one directory -- in our case, from `third-level` back to the `second-level`. The `..` dots represent one folder level, and we could go back any number of levels we like using forward slashes (`/`) as separators between the dots. For example, starting from `third-level`, using `cd ../..` would take us back two levels, to `my-folder`, and `cd ../../..` takes us back three levels, to our home directory.
 
-If we know we want to go back to the home directory, though, we could could also use `cd ~` to skip back there directly.
+If we know we want to go back to the home directory, though, we could also use `cd ~` to skip back there directly.
 
 ```{terminal}
 :copy:
