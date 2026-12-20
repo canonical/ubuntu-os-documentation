@@ -458,6 +458,8 @@ echo -n dWJ1bnR1c2VjcmV0 | base64 -d; echo
 ubuntusecret
 ```
 
+:::
+
 To test the `PLAIN` mechanism, add the `-m plain` command-line option:
 
 ```{terminal}
