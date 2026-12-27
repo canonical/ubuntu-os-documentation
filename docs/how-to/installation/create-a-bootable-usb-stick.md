@@ -295,9 +295,9 @@ The Disk Utility is preinstalled on macOS and you can use it to write any image 
     Select {guilabel}`Eject` and remove the USB device. Don't select {guilabel}`Initialize`.
 -->
 
-### Using balenaEtcher
+### Using Etcher
 
-You can create a bootable USB stick using [balenaEtcher](https://etcher.balena.io/), a free and open source USB stick writing tool.
+You can create a bootable USB stick using [Etcher](https://etcher.io/), a free and open source USB stick writing tool.
 
 <!--
 The docs/reuse/usb-using-balena-etcher-on-macos.txt file is reused between the live system tutorial, the installation tutorial and the bootable USB how-to guide.
@@ -443,9 +443,9 @@ Ventoy 1.1.11 (released Apr 2026) has a [known issue](https://github.com/ventoy/
 :::
 
 (image-writers-etcher)=
-### balenaEtcher
+### Etcher by Balena
 
-[balenaEtcher](https://etcher.balena.io/) is a simple open-source USB stick writing tool. It's available for Windows, macOS and Linux.
+[Etcher](https://etcher.io/) is a simple open-source USB stick writing tool. It's available for Windows, macOS and Linux.
 
 See the documentation at [etcher-docs.balena.io](https://etcher-docs.balena.io/).
 

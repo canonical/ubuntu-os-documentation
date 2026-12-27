@@ -28,7 +28,6 @@ backported
 backtrace
 Bacula
 Balena
-balenaEtcher
 bitmask
 blocklisted
 blockquotes
@@ -141,6 +140,7 @@ ERDs
 Esc
 eSpeak
 ESXi
+Etcher
 etckeeper
 eventName
 failover
