@@ -32,11 +32,11 @@ Write the Ubuntu image to the USB stick:
 
 1. Insert the USB stick.
 
-1. At the [balenaEtcher website](https://etcher.balena.io/), download **Etcher for macOS (arm64)** if you're using an Apple Silicon machine, or download **Etcher for macOS** if you're using an Intel Mac.
+1. At the [Etcher by Balena website](https://etcher.io/), download the appropriate macOS version for your **Apple Silicon** or **Intel** Mac.
 
     ![The Download Etcher page](/images/download-etcher.png)
 
-1. Install and open balenaEtcher.
+1. Install and open Etcher.
 
 1. Click {guilabel}`Flash from file` and select the downloaded Ubuntu image.
 
